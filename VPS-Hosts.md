@@ -1,4 +1,4 @@
-_date - vm - disk - by_
+_date - vm plan - author_
 
 ### [DigitalOcean](https://www.digitalocean.com/pricing)
 
