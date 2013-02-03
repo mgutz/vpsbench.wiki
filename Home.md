@@ -1,1 +1,3 @@
-Welcome to the vpsbench wiki!
+Welcome to the vpsbench!
+
+[[VPS Hosts]]
