@@ -70,3 +70,32 @@ System uptime:   18:11,
 I/O speed:  443 MB/s
 Bzip 25MB: 5.82s
 ```
+
+### [BudgetVM](http://www.budgetvm.com/)
+
+_2013/02/03 - Xen 768MB - Arch Linux 32-bit - nponeccop_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2620 0 @ 2.00GHz
+Number of cores: 3
+CPU frequency:  2000.040 MHz
+Total amount of RAM: 749 MB
+Total amount of swap: 1535 MB
+System uptime:   48 days, 2:42,
+I/O speed:  336 MB/s
+Bzip 25MB: 11.23s
+```
+
+
+### [Rackspace Cloud](http://www.rackspace.com/)
+
+_2013/02/03 - 256MB old gen - Arch Linux 64-bit - nponeccop_
+```
+CPU model:  Quad-Core AMD Opteron(tm) Processor 2374 HE
+Number of cores: 4
+CPU frequency:  2200.088 MHz
+Total amount of RAM: 241 MB
+Total amount of swap: 509 MB
+System uptime:   11 days, 3 min,
+I/O speed:  20.6 MB/s
+Bzip 25MB: 9.74s
+```
