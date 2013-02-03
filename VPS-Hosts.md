@@ -1,4 +1,4 @@
-_date - vm plan - author_
+_date - vm plan - datacenter - author_
 
 ### [DigitalOcean](https://www.digitalocean.com/pricing)
 
@@ -16,7 +16,7 @@ I/O speed:  105 MB/s
 
 ### [Linode](http://linode.com)
 
-_2013/02/12 - 1024MB - mgutz_
+_2013/02/12 - 1024MB - Fremont CA - mgutz_
 ```
 CPU model:  Intel(R) Xeon(R) CPU           L5520  @ 2.27GHz
 Number of cores: 4
