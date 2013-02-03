@@ -1,17 +1,32 @@
 _date - vm plan - datacenter - author_
 
+### Localhost
+
+_2013/02/02 - VMware 9 - Samsung 830 SSD - mgutz_
+```
+CPU model:  Intel(R) Core(TM) i7-3770 CPU @ 3.40GHz
+Number of cores: 4
+CPU frequency:  3417.879 MHz
+Total amount of RAM: 3265 MB
+Total amount of swap: 1021 MB
+System uptime:   1:09,       
+I/O speed:  431 MB/s
+Bzip 25MB: 4.73s
+```
+
+
 ### [DigitalOcean](https://www.digitalocean.com/pricing)
 
 _2013/02/02 - 512MB - mgutz_
-
 ```
 CPU model:  QEMU Virtual CPU version 1.0
 Number of cores: 1
 CPU frequency:  2260.998 MHz
 Total amount of RAM: 496 MB
 Total amount of swap: 0 MB
-System uptime:   7 days, 23:26,       
-I/O speed:  105 MB/s
+System uptime:   8 days, 1:29,       
+I/O speed:  89.3 MB/s
+Bzip 25MB: 8.84s
 ```
 
 ### [Linode](http://linode.com)
@@ -23,21 +38,22 @@ Number of cores: 4
 CPU frequency:  2260.998 MHz
 Total amount of RAM: 1003 MB
 Total amount of swap: 255 MB
-System uptime:   108 days, 6:01,       
-I/O speed:  73.2 MB/s
+System uptime:   108 days, 7:51,       
+I/O speed:  80.3 MB/s
+Bzip 25MB: 15.83s
 ```
 
 
 ### [RamNode](http://www.ramnode.com/)
 
 _2013/02/02 - KVM 1024MB SSD - mgutz_
-
 ```
 CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
 Number of cores: 4
 CPU frequency:  3400.022 MHz
 Total amount of RAM: 1001 MB
 Total amount of swap: 0 MB
-System uptime:   16:06,       
-I/O speed:  479 MB/s
+System uptime:   18:11,       
+I/O speed:  443 MB/s
+Bzip 25MB: 5.82s
 ```
