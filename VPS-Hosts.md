@@ -1,8 +1,8 @@
-_date - vm plan - datacenter - author_
+_date - vm plan - datacenter - OS - author_
 
 ### Localhost
 
-_2013/02/02 - VMware 9 - Samsung 830 SSD - mgutz_
+_2013/02/02 - VMware 9 - Samsung 830 SSD - Ubuntu 12.04 32-bit - mgutz_
 ```
 CPU model:  Intel(R) Core(TM) i7-3770 CPU @ 3.40GHz
 Number of cores: 4
@@ -16,7 +16,7 @@ Bzip 25MB: 4.73s
 
 ### [Amazon EC2](http://aws.amazon.com/)
 
-_2013/02/02 - t1.micro - mgutz_
+_2013/02/02 - t1.micro - Ubuntu 12.04 32-bit - mgutz_
 ```
 CPU model:  Intel(R) Xeon(R) CPU           E5430  @ 2.66GHz
 Number of cores: 1
@@ -30,7 +30,7 @@ Bzip 25MB: 11.84s
 
 ### [DigitalOcean](https://www.digitalocean.com/pricing)
 
-_2013/02/02 - 512MB - mgutz_
+_2013/02/02 - 512MB - Ubuntu 12.04 32-bit - mgutz_
 ```
 CPU model:  QEMU Virtual CPU version 1.0
 Number of cores: 1
@@ -44,7 +44,7 @@ Bzip 25MB: 8.84s
 
 ### [Linode](http://linode.com)
 
-_2013/02/12 - 1024MB - Fremont CA - mgutz_
+_2013/02/12 - 1024MB - Fremont CA - Ubuntu 12.04 32-bit - mgutz_
 ```
 CPU model:  Intel(R) Xeon(R) CPU           L5520  @ 2.27GHz
 Number of cores: 4
@@ -59,7 +59,7 @@ Bzip 25MB: 15.83s
 
 ### [RamNode](http://www.ramnode.com/)
 
-_2013/02/02 - KVM 1024MB SSD - mgutz_
+_2013/02/02 - KVM 1024MB SSD - Ubuntu 12.04 32-bit - mgutz_
 ```
 CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
 Number of cores: 4
