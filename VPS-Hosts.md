@@ -14,6 +14,19 @@ I/O speed:  431 MB/s
 Bzip 25MB: 4.73s
 ```
 
+### [Amazon EC2](http://aws.amazon.com/)
+
+_2013/02/02 - t1.micro - mgutz_
+```
+CPU model:  Intel(R) Xeon(R) CPU           E5430  @ 2.66GHz
+Number of cores: 1
+CPU frequency:  2659.998 MHz
+Total amount of RAM: 595 MB
+Total amount of swap: 0 MB
+System uptime:   14 min,       
+I/O speed:  32.8 MB/s
+Bzip 25MB: 11.84s
+```
 
 ### [DigitalOcean](https://www.digitalocean.com/pricing)
 
