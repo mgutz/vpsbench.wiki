@@ -18,6 +18,8 @@ I/O speed:  105 MB/s
 
 _2013/02/12 - 1024MB - mgutz_
 ```
+CPU model:  Intel(R) Xeon(R) CPU           L5520  @ 2.27GHz
+Number of cores: 4
 CPU frequency:  2260.998 MHz
 Total amount of RAM: 1003 MB
 Total amount of swap: 255 MB
