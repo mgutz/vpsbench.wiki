@@ -71,6 +71,19 @@ I/O speed:  443 MB/s
 Bzip 25MB: 5.82s
 ```
 
+_02/13/2013 - KVM 2GB SSD - Atlanta - Ubuntu 12.04 32-bit - mgutz_
+```
+CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
+Number of cores: 4
+CPU frequency:  3400.022 MHz
+Total amount of RAM: 2013 MB
+Total amount of swap: 3023 MB
+System uptime:   1 min,       
+I/O speed:  569 MB/s
+Bzip 25MB: 6.07s
+Download 100MB file: 19.1MB/s
+```
+
 ### [BudgetVM](http://www.budgetvm.com/)
 
 _2013/02/03 - Xen 768MB - Arch Linux 32-bit - nponeccop_
