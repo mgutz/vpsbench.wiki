@@ -98,7 +98,6 @@ I/O speed:  336 MB/s
 Bzip 25MB: 11.23s
 ```
 
-
 ### [Rackspace Cloud](http://www.rackspace.com/)
 
 _2013/02/03 - 256MB old gen - Arch Linux 64-bit - nponeccop_
@@ -111,4 +110,19 @@ Total amount of swap: 509 MB
 System uptime:   11 days, 3 min,
 I/O speed:  20.6 MB/s
 Bzip 25MB: 9.74s
+```
+
+### [VPSCheap] (http://vpscheap.net/)
+
+_2013/02/11 - OpenVZ 768MB - Ubuntu 12.04.2 LTS - zam89_
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1270 V2 @ 3.50GHz
+Number of cores: 4
+CPU frequency:  3500.204 MHz
+Total amount of RAM: 768 MB
+Total amount of swap: 768 MB
+System uptime:   1 day, 53 min,
+I/O speed:  30.6 MB/s
+Bzip 25MB: 0:07.96S
+Download 100MB file: 3.37MB/s
 ```
