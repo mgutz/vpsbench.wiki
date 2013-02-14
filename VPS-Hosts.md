@@ -84,6 +84,19 @@ Bzip 25MB: 6.07s
 Download 100MB file: 19.1MB/s
 ```
 
+_2013/02/14 - OpenVZ 512MB SSD - Ubuntu 12.04.2 LTS - zam89_
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1240 V2 @ 3.40GHz
+Number of cores: 2
+CPU frequency:  3400.139 MHz
+Total amount of RAM: 512 MB
+Total amount of swap: 512 MB
+System uptime:   51 days, 1:36,
+I/O speed:  274 MB/s
+Bzip 25MB: 0:07.30S
+Download 100MB file: 47.0MB/s
+```
+
 ### [BudgetVM](http://www.budgetvm.com/)
 
 _2013/02/03 - Xen 768MB - Arch Linux 32-bit - nponeccop_
@@ -114,7 +127,7 @@ Bzip 25MB: 9.74s
 
 ### [VPSCheap] (http://vpscheap.net/)
 
-_2013/02/11 - OpenVZ 768MB - Ubuntu 12.04.2 LTS - zam89_
+_2013/02/14 - OpenVZ 768MB - Ubuntu 12.04.2 LTS - zam89_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E3-1270 V2 @ 3.50GHz
 Number of cores: 4
