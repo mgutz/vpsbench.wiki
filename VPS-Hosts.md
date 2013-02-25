@@ -139,3 +139,18 @@ I/O speed:  30.6 MB/s
 Bzip 25MB: 0:07.96S
 Download 100MB file: 3.37MB/s
 ```
+
+### [Audefy] (https://my.audefy.com/cart.php?a=confproduct&i=0)
+
+_02/25/2013 - Audefy Xen VPS Red - Arch Linux i686 - nponeccop_
+```
+CPU model:  Intel(R) Xeon(R) CPU           E5620  @ 2.40GHz
+Number of cores: 4
+CPU frequency:  2400.084 MHz
+Total amount of RAM: 496 MB
+Total amount of swap: 0 MB
+System uptime:   1 day, 14:21,
+I/O speed:  290 MB/s
+Bzip 25MB: 8.65s
+Download 100MB file: 20.7MB/s
+```
