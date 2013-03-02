@@ -25,6 +25,7 @@ System uptime:   38 min,
 I/O speed:  11.8 MB/s
 Bzip 25MB: 22.31s
 Download 100MB file: 6.44MB/s
+```
 
 ### [Amazon EC2](http://aws.amazon.com/)
 
