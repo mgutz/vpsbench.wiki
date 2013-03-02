@@ -14,6 +14,18 @@ I/O speed:  431 MB/s
 Bzip 25MB: 4.73s
 ```
 
+_03/01/2013 - Samsung ARM Chromebook - LXDE (Crouton) - mgutz_
+```
+CPU model: 
+Number of cores: 
+CPU frequency:  MHz
+Total amount of RAM: 2019 MB
+Total amount of swap: 0 MB
+System uptime:   38 min,       
+I/O speed:  11.8 MB/s
+Bzip 25MB: 22.31s
+Download 100MB file: 6.44MB/s
+
 ### [Amazon EC2](http://aws.amazon.com/)
 
 _2013/02/02 - t1.micro - Ubuntu 12.04 32-bit - mgutz_
