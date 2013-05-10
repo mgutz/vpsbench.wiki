@@ -55,6 +55,20 @@ I/O speed:  89.3 MB/s
 Bzip 25MB: 8.84s
 ```
 
+_05/10/2013 - 512MB - New York 1 - Ubuntu 12.10 x86_64 - ceit_
+```
+CPU model:  QEMU Virtual CPU version 1.0
+Number of cores: 1
+CPU frequency:  2300.000 MHz
+Total amount of RAM: 491 MB
+Total amount of swap: 511 MB
+System uptime:   5 days, 4:00,
+I/O speed:  133 MB/s
+Bzip 25MB: 15.95s
+Download 100MB file: 17.8MB/s
+```
+
+
 ### [Linode](http://linode.com)
 
 _2013/02/12 - 1024MB - Fremont CA - Ubuntu 12.04 32-bit - mgutz_
@@ -82,6 +96,19 @@ Total amount of swap: 0 MB
 System uptime:   18:11,       
 I/O speed:  443 MB/s
 Bzip 25MB: 5.82s
+```
+
+_05/10/2013 - KVM 512MB SSD - Atlanta - openSUSE 12.2 x86_64 - ceit_
+```
+CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
+Number of cores: 2
+CPU frequency:  3400.022 MHz
+Total amount of RAM: 491 MB
+Total amount of swap: 0 MB
+System uptime:   15 days 19:24,
+I/O speed:  732 MB/s
+Bzip 25MB: 7.12s
+Download 100MB file: 44.4MB/s
 ```
 
 _02/13/2013 - KVM 2GB SSD - Atlanta - Ubuntu 12.04 32-bit - mgutz_
