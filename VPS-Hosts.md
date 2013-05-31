@@ -194,3 +194,17 @@ I/O speed:  290 MB/s
 Bzip 25MB: 8.65s
 Download 100MB file: 20.7MB/s
 ```
+
+### [NodeDeploy] (https://nodedeploy.com/clients/cart.php?a=add&pid=6)
+_05/31/2013 - OpenVZ 512MB - Ubuntu 12.04.2 LTS - zam89_
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1230 V2 @ 3.30GHz
+Number of cores: 2
+CPU frequency:  3300.048 MHz
+Total amount of RAM: 512 MB
+Total amount of swap: 256 MB
+System uptime:   51 min,
+I/O speed:  119 MB/s
+Bzip 25MB: 6.06s
+Download 100MB file: 76.6MB/s
+```
