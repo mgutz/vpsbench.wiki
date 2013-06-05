@@ -208,3 +208,17 @@ I/O speed:  119 MB/s
 Bzip 25MB: 6.06s
 Download 100MB file: 76.6MB/s
 ```
+
+### [VPSRoom] (http://www.vpsroom.com/)
+_2013/06/05 - Linux VPS/VDS Basic Plan - Ubuntu 12.04.2 LTS - zam89_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5310  @ 1.60GHz
+Number of cores: 1
+CPU frequency:  1596.056 MHz
+Total amount of RAM: 2048 MB
+Total amount of swap: 0 MB
+System uptime:   10:08,
+I/O speed:  128 MB/s
+Bzip 25MB: 18.38s
+Download 100MB file: 891KB/s
+```
