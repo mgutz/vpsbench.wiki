@@ -43,7 +43,7 @@ Bzip 25MB: 11.84s
 
 ### [DigitalOcean](https://www.digitalocean.com/pricing)
 
-_07/06/2013 - 1024MB - NY1 - CentOS 6.4 x32 - jshanley_
+_07/06/2013 - 1024MB - NY1 - CentOS 6.4 x32 - jamyn_
 ```
 CPU model:  QEMU Virtual CPU version 1.0
 Number of cores: 1
