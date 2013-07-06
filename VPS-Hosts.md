@@ -43,6 +43,19 @@ Bzip 25MB: 11.84s
 
 ### [DigitalOcean](https://www.digitalocean.com/pricing)
 
+_07/06/2013 - 1024MB - NY1 - CentOS 6.4 x32 - jshanley_
+```
+CPU model:  QEMU Virtual CPU version 1.0
+Number of cores: 1
+CPU frequency:  2299.998 MHz
+Total amount of RAM: 1006 MB
+Total amount of swap: 0 MB
+System uptime:   1:02,
+I/O speed:  13.7 MB/s
+Bzip 25MB: 9.08s
+Download 100MB file: 27.7MB/s
+```
+
 _2013/02/02 - 512MB - Ubuntu 12.04 32-bit - mgutz_
 ```
 CPU model:  QEMU Virtual CPU version 1.0
