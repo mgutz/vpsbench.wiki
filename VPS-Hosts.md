@@ -81,6 +81,18 @@ Bzip 25MB: 15.95s
 Download 100MB file: 17.8MB/s
 ```
 
+_07/13/2013 - 512MB - San Francisco - Archlinux i686 - Lance_
+```
+CPU model:  QEMU Virtual CPU version 1.0
+Number of cores: 1 
+CPU frequency:  2299.998 MHz
+Total amount of RAM: 499 MB
+Total amount of swap: 1023 MB
+System uptime:   9:33,       
+I/O speed:  187 MB/s
+Bzip 25MB: 12.10s
+Download 100MB file: 31.7MB/s
+```
 
 ### [Linode](http://linode.com)
 
