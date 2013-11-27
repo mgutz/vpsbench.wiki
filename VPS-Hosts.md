@@ -260,3 +260,17 @@ I/O speed:  128 MB/s
 Bzip 25MB: 18.38s
 Download 100MB file: 891KB/s
 ```
+
+### [PaulVPS] (http://www.paulvps.com/)
+_11/27/2013 - Dove 512M - ArchLinux i686 - nponeccop_
+```
+CPU model:  Intel(R) Core(TM) i7-3770 CPU @ 3.40GHz
+Number of cores: 4
+CPU frequency:  3392.378 MHz
+Total amount of RAM: 496 MB
+Total amount of swap: 511 MB
+System uptime:   14:20,
+I/O speed:  132 MB/s
+Bzip 25MB: 5.01s
+Download 100MB file: 8.66MB/s
+```
