@@ -94,6 +94,19 @@ Bzip 25MB: 12.10s
 Download 100MB file: 31.7MB/s
 ```
 
+_11/27/2013 - 512MB - AMS1 - Archlinux i686 - nponeccop_
+```
+CPU model:  QEMU Virtual CPU version 1.0
+Number of cores: 1
+CPU frequency:  1999.999 MHz
+Total amount of RAM: 499 MB
+Total amount of swap: 0 MB
+System uptime:   49 days, 12:14,
+I/O speed:  377 MB/s
+Bzip 25MB: 19.44s
+Download 100MB file: 33.3MB/s
+```
+
 ### [Linode](http://linode.com)
 
 _2013/02/12 - 1024MB - Fremont CA - Ubuntu 12.04 32-bit - mgutz_
