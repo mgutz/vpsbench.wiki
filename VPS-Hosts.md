@@ -274,3 +274,17 @@ I/O speed:  132 MB/s
 Bzip 25MB: 5.01s
 Download 100MB file: 8.66MB/s
 ```
+
+### [CloudVPS] (http://www.cloudvps.nl//)
+_12/28/2013 - VPS3 - Equinix - Ubuntu 10.04 - Nozzzie_
+```
+CPU model:  Xen Virtual CPU
+Number of cores: 2
+CPU frequency:  2294.520 MHz
+Total amount of RAM: 4003 MB
+Total amount of swap: 4095 MB
+System uptime:   115 days, 2:00,
+I/O speed:  318 MB/s
+Bzip 25MB: 1.18s
+Download 100MB file: 47.5MB/s
+```
