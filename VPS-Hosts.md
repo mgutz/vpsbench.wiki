@@ -276,7 +276,7 @@ Download 100MB file: 8.66MB/s
 ```
 
 ### [CloudVPS] (http://www.cloudvps.nl//)
-_12/28/2013 - VPS3 - Equinix - Ubuntu 10.04 - Nozzzie_
+_12/28/2013 - VPS3 - Equinix (Amsterdam) - Ubuntu 10.04 - Nozzzie_
 ```
 CPU model:  Xen Virtual CPU
 Number of cores: 2
