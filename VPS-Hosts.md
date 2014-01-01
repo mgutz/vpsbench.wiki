@@ -288,3 +288,17 @@ I/O speed:  318 MB/s
 Bzip 25MB: 1.18s
 Download 100MB file: 47.5MB/s
 ```
+
+### [BlueVM] (https://bluevm.com/)
+_01/01/2014 - BLUE2 - Chicago, Illinois - Debian 7 (32 bit) - joshluongo_
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1240 v3 @ 3.40GHz
+Number of cores: 2
+CPU frequency:  3400.104 MHz
+Total amount of RAM: 512 MB
+Total amount of swap: 512 MB
+System uptime:   18 min,       
+I/O speed:  232 MB/s
+Bzip 25MB: 6.71s
+Download 100MB file: 59.6MB/s
+```
