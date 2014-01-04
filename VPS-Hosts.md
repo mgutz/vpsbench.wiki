@@ -1,5 +1,20 @@
 _date - vm plan - datacenter - OS - author_
 
+### [123 Systems](http://123systems.net)
+
+_01/03/2014 - VMPLAN - DATACENTER - OS - AUTHOR_
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1270 V2 @ 3.50GHz
+Number of cores: 4
+CPU frequency:  3500.092 MHz
+Total amount of RAM: 2048 MB
+Total amount of swap: 2000 MB
+System uptime:   14 min,
+I/O speed:  141 MB/s
+Bzip 25MB: 8.03s
+Download 100MB file: 39.9MB/s
+```
+
 ### Localhost
 
 _2013/02/02 - VMware 9 - Samsung 830 SSD - Ubuntu 12.04 32-bit - mgutz_
