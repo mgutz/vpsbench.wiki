@@ -2,7 +2,7 @@ _date - vm plan - datacenter - OS - author_
 
 ### [123 Systems](http://123systems.net)
 
-_01/03/2014 - VMPLAN - DATACENTER - OS - AUTHOR_
+_01/03/2014 - OVZ2GB - Ubuntu 13.04 - joshumax_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E3-1270 V2 @ 3.50GHz
 Number of cores: 4
