@@ -56,7 +56,7 @@ I/O speed:  32.8 MB/s
 Bzip 25MB: 11.84s
 ```
 
-_01/22/2014 - m2.medium - US-West-2 (Oregon) - Ubuntu 12.04 32-bit - chathuraw_
+_01/22/2014 - m2.medium - US-West-2 (Oregon) - Ubuntu 12.04 64-bit - chathuraw_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2650 0 @ 2.00GHz
 Number of cores: 1
