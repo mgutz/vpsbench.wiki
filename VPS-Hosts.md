@@ -151,7 +151,7 @@ Bzip 25MB: 15.83s
 ```
 
 
-_01/22/2014 - 1024MB - Fremont CA - Ubuntu 12.04 64-bit - chathuraw
+_01/22/2014 - 1024MB - Fremont CA - Ubuntu 12.04 64-bit - chathuraw_
 ```
 CPU model:  Intel(R) Xeon(R) CPU           L5520  @ 2.27GHz
 Number of cores: 8
