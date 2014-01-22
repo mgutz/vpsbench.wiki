@@ -136,6 +136,21 @@ I/O speed:  80.3 MB/s
 Bzip 25MB: 15.83s
 ```
 
+### [Linode](http://linode.com)
+
+_01/22/2014 - 1024MB - Fremont CA - Ubuntu 12.04 64-bit - chathuraw
+```
+CPU model:  Intel(R) Xeon(R) CPU           L5520  @ 2.27GHz
+Number of cores: 8
+CPU frequency:  2266.788 MHz
+Total amount of RAM: 989 MB
+Total amount of swap: 255 MB
+System uptime:   11 days, 21 min,       
+I/O speed:  73.9 MB/s
+Bzip 25MB: 8.40s
+Download 100MB file: 51.6MB/s
+```
+
 
 ### [RamNode](http://www.ramnode.com/)
 
@@ -346,4 +361,3 @@ I/O speed:  78.2 MB/s
 Bzip 25MB: 8.59s
 Download 100MB file: 77.0MB/s
 ```
-
