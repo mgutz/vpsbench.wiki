@@ -317,3 +317,33 @@ I/O speed:  232 MB/s
 Bzip 25MB: 6.71s
 Download 100MB file: 59.6MB/s
 ```
+
+
+### [BuyVM] (http://buyvm.net/)
+_01/22/2014 - LV BuyVM-128MB - Las Vegas, Nevada - Ubuntu 12.04 (x64) - chathuraw
+```
+CPU model:  Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz
+Number of cores: 1
+CPU frequency:  2266.746 MHz
+Total amount of RAM: 128 MB
+Total amount of swap: 128 MB
+System uptime:   1 day, 23:24,       
+I/O speed:  254 MB/s
+Bzip 25MB: 9.87s
+Download 100MB file: 29.0MB/s
+```
+
+### [HostUS] (http://hostus.us/)
+_01/22/2014 - OVZ2 - Atlanta, GA, Ubuntu 12.04 (x64) - chathuraw
+```
+CPU model:  Intel(R) Xeon(R) CPU           L5639  @ 2.13GHz
+Number of cores: 4
+CPU frequency:  1600.000 MHz
+Total amount of RAM: 1024 MB
+Total amount of swap: 1024 MB
+System uptime:   31 days, 10:09,       
+I/O speed:  78.2 MB/s
+Bzip 25MB: 8.59s
+Download 100MB file: 77.0MB/s
+```
+
