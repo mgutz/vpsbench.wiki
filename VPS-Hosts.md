@@ -56,6 +56,20 @@ I/O speed:  32.8 MB/s
 Bzip 25MB: 11.84s
 ```
 
+_01/22/2014 - m2.medium - US-West-2 (Oregon) - Ubuntu 12.04 32-bit - chathuraw_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2650 0 @ 2.00GHz
+Number of cores: 1
+CPU frequency:  1799.999 MHz
+Total amount of RAM: 3750 MB
+Total amount of swap: 0 MB
+System uptime:   89 days, 8:35,       
+I/O speed:  22.1 MB/s
+Bzip 25MB: 7.86s
+Download 100MB file: 29.8MB/s
+```
+
+
 ### [DigitalOcean](https://www.digitalocean.com/pricing)
 
 _07/06/2013 - 1024MB - NY1 - CentOS 6.4 x32 - jamyn_
@@ -334,7 +348,7 @@ Download 100MB file: 59.6MB/s
 
 
 ### [BuyVM] (http://buyvm.net/)
-_01/22/2014 - LV BuyVM-128MB - Las Vegas, Nevada - Ubuntu 12.04 (x64) - chathuraw
+_01/22/2014 - LV BuyVM-128MB - Las Vegas, Nevada - Ubuntu 12.04 (x64) - chathuraw_
 ```
 CPU model:  Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz
 Number of cores: 1
@@ -348,7 +362,7 @@ Download 100MB file: 29.0MB/s
 ```
 
 ### [HostUS] (http://hostus.us/)
-_01/22/2014 - OVZ2 - Atlanta, GA, Ubuntu 12.04 (x64) - chathuraw
+_01/22/2014 - OVZ2 - Atlanta, GA, Ubuntu 12.04 (x64) - chathuraw_
 ```
 CPU model:  Intel(R) Xeon(R) CPU           L5639  @ 2.13GHz
 Number of cores: 4
