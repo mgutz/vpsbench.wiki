@@ -136,7 +136,6 @@ I/O speed:  80.3 MB/s
 Bzip 25MB: 15.83s
 ```
 
-### [Linode](http://linode.com)
 
 _01/22/2014 - 1024MB - Fremont CA - Ubuntu 12.04 64-bit - chathuraw
 ```
