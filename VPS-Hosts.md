@@ -136,6 +136,19 @@ Bzip 25MB: 19.44s
 Download 100MB file: 33.3MB/s
 ```
 
+_02/24/2014 - 1024MB - SGP1 - Debian 7 - TuanNH_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2630L 0 @ 2.00GHz
+Number of cores: 1
+CPU frequency:  1999.999
+Total amount of RAM: 1024MB
+Total amount of swap: 2048MB
+System uptime:   4 days, 22:47,
+I/O speed:  413 MB/s
+Bzip 25MB: 8.2s
+Download 100MB file: 22.0 MB/s
+```
+
 ### [Linode](http://linode.com)
 
 _2013/02/12 - 1024MB - Fremont CA - Ubuntu 12.04 32-bit - mgutz_
