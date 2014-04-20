@@ -151,6 +151,19 @@ Download 100MB file: 22.0 MB/s
 
 ### [Linode](http://linode.com)
 
+_04/19/2014 - 2048MB - Fremont CA - Debian 7.4 64-bit - scottlinux
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
+Number of cores: 2
+CPU frequency:  2800.056 MHz
+Total amount of RAM: 1993 MB
+Total amount of swap: 255 MB
+System uptime:   1 day, 22:27,       
+I/O speed:  675 MB/s
+Bzip 25MB: 4.84s
+Download 100MB file: 144MB/s
+```
+
 _2013/02/12 - 1024MB - Fremont CA - Ubuntu 12.04 32-bit - mgutz_
 ```
 CPU model:  Intel(R) Xeon(R) CPU           L5520  @ 2.27GHz
