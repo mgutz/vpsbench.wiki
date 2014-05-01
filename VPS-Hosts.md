@@ -72,6 +72,19 @@ Download 100MB file: 29.8MB/s
 
 ### [DigitalOcean](https://www.digitalocean.com/pricing)
 
+_05/01/2014 - 2048MB - NY1 - CentOS 6.5 x64
+```
+CPU model:  QEMU Virtual CPU version 1.0
+Number of cores: 2
+CPU frequency:  1999.997 MHz
+Total amount of RAM: 2006 MB
+Total amount of swap: 0 MB
+System uptime:   42 days, 23:21,
+I/O speed:  138 MB/s
+Bzip 25MB: 6.15s
+Download 100MB file: 56.7MB/s
+```
+
 _07/06/2013 - 1024MB - NY1 - CentOS 6.4 x32 - jamyn_
 ```
 CPU model:  QEMU Virtual CPU version 1.0
