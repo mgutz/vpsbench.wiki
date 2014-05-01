@@ -72,7 +72,7 @@ Download 100MB file: 29.8MB/s
 
 ### [DigitalOcean](https://www.digitalocean.com/pricing)
 
-_05/01/2014 - 2048MB - NY1 - CentOS 6.5 x64
+_05/01/2014 - 2048MB - NY1 - CentOS 6.5 x64 - theyak_
 ```
 CPU model:  QEMU Virtual CPU version 1.0
 Number of cores: 2
