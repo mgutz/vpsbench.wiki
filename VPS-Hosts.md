@@ -69,6 +69,20 @@ Bzip 25MB: 7.86s
 Download 100MB file: 29.8MB/s
 ```
 
+### [CloudAtCost](https://www.cloudatcost.com/)
+
+_07/18/2014 - BigDog1 - ? - Centos 6.5 x64 - nerdzeu
+```
+CPU model:  Intel(R) Xeon(R) CPU           L5520  @ 2.27GHz
+Number of cores: 4
+CPU frequency:  2266.747 MHz
+Total amount of RAM: 3832 MB
+Total amount of swap: 3967 MB
+System uptime:   1:32,
+I/O speed:  52.5 MB/s
+Bzip 25MB: 6.48s
+Download 100MB file: 62.7MB/s
+```
 
 ### [DigitalOcean](https://www.digitalocean.com/pricing)
 
