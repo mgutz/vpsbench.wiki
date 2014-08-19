@@ -1,5 +1,19 @@
 _date - vm plan - datacenter - OS - author_
 
+### [WeLoveServers](http://www.weloveservers.net)
+_08/19/2014 - LEB 1GB - Orlando - Ubuntu 12.04 - fdiazsav_
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1270 V2 @ 3.50GHz
+Number of cores: 4
+CPU frequency:  3500.024 MHz
+Total amount of RAM: 1024 MB
+Total amount of swap: 1280 MB
+System uptime:   20:15,
+I/O speed:  108 MB/s
+Bzip 25MB: 13.79s
+Download 100MB file: 4.38MB/s
+```
+
 ### [123 Systems](http://123systems.net)
 
 _01/03/2014 - OVZ2GB - Ubuntu 13.04 - joshumax_
