@@ -1,7 +1,7 @@
 _date - vm plan - datacenter - OS - author_
 
 ### [Ytalk.us](http://ytalk.us)
-_08/30/2014 - VPS 1gbit package - France - Debian 7.6 (wheezy)_
+_08/30/2014 - VPS 1gbit package - France - Debian 7.6 (wheezy) - toysareforboys_
  Using [THIS](http://freevps.us/downloads/bench.sh) script:
 
 ```
