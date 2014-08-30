@@ -1,5 +1,29 @@
 _date - vm plan - datacenter - OS - author_
 
+### [Ytalk.us](http://ytalk.us)
+_08/30/2014 - VPS 1gbit package - France - Debian 7.6 (wheezy)_
+ Using [THIS](http://freevps.us/downloads/bench.sh) script:
+
+```
+CPU model :  Intel(R) Xeon(R) CPU E31220 @ 3.10GHz
+Number of cores : 4
+CPU frequency :  1600.000 MHz
+Total amount of ram : 1024 MB
+Total amount of swap : 1024 MB
+System uptime :   10:09,
+Download speed from CacheFly: 78.4MB/s
+Download speed from Coloat, Atlanta GA: 15.7MB/s
+Download speed from Softlayer, Dallas, TX: 17.1MB/s
+Download speed from Linode, Tokyo, JP: 7.30MB/s
+Download speed from i3d.net, Rotterdam, NL: 66.5MB/s
+Download speed from Leaseweb, Haarlem, NL: 79.8MB/s
+Download speed from Softlayer, Singapore: 8.02MB/s
+Download speed from Softlayer, Seattle, WA: 12.7MB/s
+Download speed from Softlayer, San Jose, CA: 13.0MB/s
+Download speed from Softlayer, Washington, DC: 25.2MB/s
+I/O speed :  1.3 GB/s
+```
+
 ### [WeLoveServers](http://www.weloveservers.net)
 _08/19/2014 - LEB 1GB - Orlando - Ubuntu 12.04 - fdiazsav_
 ```
