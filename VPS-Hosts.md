@@ -465,3 +465,17 @@ I/O speed:  78.2 MB/s
 Bzip 25MB: 8.59s
 Download 100MB file: 77.0MB/s
 ```
+
+### [Mihosnet] (http://www.mihosnet.nl/)
+_10/25/2014 - 2GB/2proc - Amsterdam - Ubuntu 12.04 (x64) - hongaar_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2620 v2 @ 2.10GHz
+Number of cores: 2
+CPU frequency:  2100.098 MHz
+Total amount of RAM: 2048 MB
+Total amount of swap: 0 MB
+System uptime:   8:03,
+I/O speed:  84.5 MB/s
+Bzip 25MB: 6.49s
+Download 100MB file: 9.51MB/s
+```
