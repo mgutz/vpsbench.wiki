@@ -479,3 +479,18 @@ I/O speed:  84.5 MB/s
 Bzip 25MB: 6.49s
 Download 100MB file: 9.51MB/s
 ```
+
+### [Host1Plus] (http://www.host1plus.com/)
+_11/27/2014 - 256MB - Brazil - Ubuntu 12.04 (x64) - joubertredrat
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2440 0 @ 2.40GHz
+Number of cores: 1
+CPU frequency:  1200.026 MHz
+Total amount of RAM: 256 MB
+Total amount of swap: 128 MB
+System uptime:   13 days, 1:02,       
+I/O speed:  333 MB/s
+Bzip 25MB: 17.30s
+Download 100MB file: 5,97MB/s
+
+```
