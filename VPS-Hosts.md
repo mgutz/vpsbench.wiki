@@ -481,7 +481,7 @@ Download 100MB file: 9.51MB/s
 ```
 
 ### [Host1Plus] (http://www.host1plus.com/)
-_11/27/2014 - 256MB - Brazil - Ubuntu 12.04 (x64) - joubertredrat
+11/27/2014 - 256MB - Brazil - Ubuntu 12.04 (x64) - joubertredrat
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2440 0 @ 2.40GHz
 Number of cores: 1
