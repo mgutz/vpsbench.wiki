@@ -106,6 +106,31 @@ I/O speed:  22.1 MB/s
 Bzip 25MB: 7.86s
 Download 100MB file: 29.8MB/s
 ```
+_01/20/2015 - t2.small - EU-West (Ireland) - Ubuntu 14.04 64-bit - hansjorg
+```
+CPU model: Intel(R) Xeon(R) CPU E5-2670 v2 @ 2.50GHz
+Number of cores: 1
+CPU frequency: 2500.052 MHz
+Total amount of RAM: 2000 MB
+Total amount of swap: 0 MB
+System uptime: 4 min,
+I/O speed: 57.7 MB/s
+Bzip 25MB: 4.59s
+Download 100MB file: 31.1MB/s
+```
+
+_01/20/2015 - t2.medium - EU-West (Ireland) - Ubuntu 14.04 64-bit - hansjorg
+```
+CPU model: Intel(R) Xeon(R) CPU E5-2670 v2 @ 2.50GHz
+Number of cores: 2
+CPU frequency: 2500.068 MHz
+Total amount of RAM: 3951 MB
+Total amount of swap: 0 MB
+System uptime: 5 min,
+I/O speed: 57.1 MB/s
+Bzip 25MB: 4.37s
+Download 100MB file: 9.48MB/s
+```
 
 ### [CloudAtCost](https://www.cloudatcost.com/)
 
@@ -493,4 +518,19 @@ I/O speed:  333 MB/s
 Bzip 25MB: 17.30s
 Download 100MB file: 5,97MB/s
 
+```
+
+
+### [Waveride (Edis)] (http://www.waveride.at/)
+01/20/2015 - AMS-NL-MEGA-12GB - Amsterdam - Ubuntu 14.04 64bit - hansjorg
+```
+CPU model: Intel(R) Xeon(R) CPU E5649 @ 2.53GHz
+Number of cores: 4
+CPU frequency: 1709.565 MHz
+Total amount of RAM: 12288 MB
+Total amount of swap: 1024 MB
+System uptime: 59 days, 15:31,
+I/O speed: 211 MB/s
+Bzip 25MB: 6.70s
+Download 100MB file: 51,1MB/s
 ```
