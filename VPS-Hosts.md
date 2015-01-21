@@ -534,3 +534,18 @@ I/O speed: 211 MB/s
 Bzip 25MB: 6.70s
 Download 100MB file: 51,1MB/s
 ```
+
+### [Hosthatch] (https://hosthatch.com/)
+
+01/21/2015 - KVM-SSD #2 - Stockholm, SE - Ubuntu 14.04 x86_64 - Svedin
+```
+CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
+Number of cores: 2
+CPU frequency:  3499.998 MHz
+Total amount of RAM: 993 MB
+Total amount of swap: 127 MB
+System uptime:   14 min,
+I/O speed:  359 MB/s
+Bzip 25MB: 6.51s
+Download 100MB file: 25.3MB/s
+```
