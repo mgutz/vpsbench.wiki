@@ -200,7 +200,7 @@ Bzip 25MB: 15.95s
 Download 100MB file: 17.8MB/s
 ```
 
-_02/14/2015 - 1GB - NYC 1 - Debian 7 - cprompt
+_02/14/2015 - 1GB - NYC 3 - Debian 7 - cprompt
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz
 Number of cores: 1
