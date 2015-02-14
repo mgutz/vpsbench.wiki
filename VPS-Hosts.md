@@ -200,6 +200,19 @@ Bzip 25MB: 15.95s
 Download 100MB file: 17.8MB/s
 ```
 
+_02/14/2015 - 1GB - NYC 1 - Debian 7 - cprompt
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz
+Number of cores: 1
+CPU frequency:  2400.080 MHz
+Total amount of RAM: 990 MB
+Total amount of swap: 0 MB
+System uptime:   4:22,       
+I/O speed:  415 MB/s
+Bzip 25MB: 8.69s
+Download 100MB file: 13.3MB/s
+```
+
 _07/13/2013 - 512MB - San Francisco - Archlinux i686 - Lance_
 ```
 CPU model:  QEMU Virtual CPU version 1.0
