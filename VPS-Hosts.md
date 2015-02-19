@@ -294,6 +294,20 @@ Download 100MB file: 51.6MB/s
 ```
 
 
+_02/19/2015 - 1024MB - Tokyo JP - Debian 7.8 x86_64 - zlm2012_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
+Number of cores: 1
+CPU frequency:  2800.096 MHz
+Total amount of RAM: 991 MB
+Total amount of swap: 511 MB
+System uptime:   34 days, 2:51,       
+I/O speed:  590 MB/s
+Bzip 25MB: 7.46s
+Download 100MB file: 54.2MB/s
+```
+
+
 ### [RamNode](http://www.ramnode.com/)
 
 _2013/02/02 - KVM 1024MB SSD - Ubuntu 12.04 32-bit - mgutz_
@@ -561,4 +575,19 @@ System uptime:   14 min,
 I/O speed:  359 MB/s
 Bzip 25MB: 6.51s
 Download 100MB file: 25.3MB/s
+```
+
+### [ABLENET] (http://www.ablenet.jp/vps/)
+
+_02/19/2015 - V1 - Osaka, Japan - Debian 7.8 x86_64 - zlm2012_
+```
+CPU model:  QEMU Virtual CPU version 1.1.0
+Number of cores: 2
+CPU frequency:  2099.998 MHz
+Total amount of RAM: 1504 MB
+Total amount of swap: 4766 MB
+System uptime:   1 day, 19:35,       
+I/O speed:  93.2 MB/s
+Bzip 25MB: 7.03s
+Download 100MB file: 28.2MB/s
 ```
