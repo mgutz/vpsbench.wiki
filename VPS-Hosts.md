@@ -591,3 +591,17 @@ I/O speed:  93.2 MB/s
 Bzip 25MB: 7.03s
 Download 100MB file: 28.2MB/s
 ```
+
+### [Vultr] (https://www.vultr.com/pricing/)
+_06/17/2015 - 768mb ram - NJ - Ubuntu 14.04 x64  - fkumro_
+```
+CPU model:  Vultr Virtual CPU 2
+Number of cores: 1
+CPU frequency:  3500.014 MHz
+Total amount of RAM: 741 MB
+Total amount of swap: 0 MB
+System uptime:   95 days, 2:01,       
+I/O speed:  140 MB/s
+Bzip 25MB: 3.33s
+Download 100MB file: 89.3MB/s
+```
