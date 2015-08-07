@@ -605,3 +605,17 @@ I/O speed:  140 MB/s
 Bzip 25MB: 3.33s
 Download 100MB file: 89.3MB/s
 ```
+
+### [DigitalOcean](https://www.digitalocean.com/pricing)
+_08/07/2015 - 512MB - SG1 - Debian 8.1 - jembit_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz
+Number of cores: 1
+CPU frequency:  2399.998 MHz
+Total amount of RAM: 500 MB
+Total amount of swap: 0 MB
+System uptime:   2 days, 13 min,
+I/O speed:  226 MB/s
+Bzip 25MB: 8.19s
+Download 100MB file: 20.3MB/s
+```
