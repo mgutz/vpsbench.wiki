@@ -619,3 +619,17 @@ I/O speed:  226 MB/s
 Bzip 25MB: 8.19s
 Download 100MB file: 20.3MB/s
 ```
+
+### [Profvds](https://profvds.com)
+_09/16/2015 - 256VDS - SPB - CentOS 6 - bytestore_
+```
+CPU model:  AMD FX(tm)-4170 Quad-Core Processor
+Number of cores: 1
+CPU frequency:  4228.402 MHz
+Total amount of RAM: 484 MB
+Total amount of swap: 991 MB
+System uptime:   1 min,
+I/O speed:  34.9 MB/s
+Bzip 25MB: 5.73s
+Download 100MB file: 8.29MB/s
+```
