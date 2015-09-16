@@ -621,7 +621,7 @@ Download 100MB file: 20.3MB/s
 ```
 
 ### [Profvds](https://profvds.com)
-_09/16/2015 - 256VDS - SPB - CentOS 6 - bytestore_
+_09/16/2015 - 512VDS - SPB - CentOS 6 - bytestore_
 ```
 CPU model:  AMD FX(tm)-4170 Quad-Core Processor
 Number of cores: 1
