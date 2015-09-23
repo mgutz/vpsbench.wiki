@@ -633,3 +633,17 @@ I/O speed:  34.9 MB/s
 Bzip 25MB: 5.73s
 Download 100MB file: 8.29MB/s
 ```
+
+### [e2enetworks](https://www.e2enetworks.com/)
+_09/23/2015 - VPS-SSD-A-S - Noida, India - Ubuntu 14.04 - rahul286_
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1231 v3 @ 3.40GHz
+Number of cores: 1
+CPU frequency:  3392.194 MHz
+Total amount of RAM: 1946 MB
+Total amount of swap: 0 MB
+System uptime:   19:51,       
+I/O speed:  480 MB/s
+Bzip 25MB: 3.27s
+Download 100MB file: 9.51MB/s
+```
