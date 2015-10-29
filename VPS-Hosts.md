@@ -1,7 +1,7 @@
 _date - vm plan - datacenter - OS - author_
 
 ### [Hetzner](https://www.hetzner.de/)
-_10/29/2015 - CX30 - Germany - Debian 8 - 0xbb
+10/29/2015 - CX30 - Germany - Debian 8 - 0xbb
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-26xx (Sandy Bridge)
 Number of cores: 2
@@ -13,7 +13,7 @@ I/O speed:  514 MB/s
 Bzip 25MB: 9.81s
 Download 100MB file: 45.2MB/s
 ```
-_10/29/2015 - VX11 - Germany - Debian 8 - 0xbb
+10/29/2015 - VX11 - Germany - Debian 8 - 0xbb
 ```
 CPU model:  Intel(R) Core(TM)2 Duo CPU     T7700  @ 2.40GHz
 Number of cores: 2
