@@ -1,30 +1,5 @@
 _date - vm plan - datacenter - OS - author_
 
-### [Hetzner](https://www.hetzner.de/)
-10/29/2015 - CX30 - Germany - Debian 8 - 0xbb
-```
-CPU model:  Intel(R) Xeon(R) CPU E5-26xx (Sandy Bridge)
-Number of cores: 2
-CPU frequency:  1999.999 MHz
-Total amount of RAM: 3965 MB
-Total amount of swap: 0 MB
-System uptime:   2:20,       
-I/O speed:  514 MB/s
-Bzip 25MB: 9.81s
-Download 100MB file: 45.2MB/s
-```
-10/29/2015 - VX11 - Germany - Debian 8 - 0xbb
-```
-CPU model:  Intel(R) Core(TM)2 Duo CPU     T7700  @ 2.40GHz
-Number of cores: 2
-CPU frequency:  3400.022 MHz
-Total amount of RAM: 2010 MB
-Total amount of swap: 2047 MB
-System uptime:   15:51,       
-I/O speed:  58.9 MB/s
-Bzip 25MB: 4.27s
-Download 100MB file: 10.3MB/s
-```
 
 ### [Ytalk.us](http://ytalk.us)
 _08/30/2014 - VPS 1gbit - France - Debian 7.6 - toysareforboys_
@@ -672,4 +647,30 @@ System uptime:   19:51,
 I/O speed:  480 MB/s
 Bzip 25MB: 3.27s
 Download 100MB file: 9.51MB/s
+```
+
+### [Hetzner](https://www.hetzner.de/)
+10/29/2015 - CX30 - Germany - Debian 8 - 0xbb
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-26xx (Sandy Bridge)
+Number of cores: 2
+CPU frequency:  1999.999 MHz
+Total amount of RAM: 3965 MB
+Total amount of swap: 0 MB
+System uptime:   2:20,       
+I/O speed:  514 MB/s
+Bzip 25MB: 9.81s
+Download 100MB file: 45.2MB/s
+```
+10/29/2015 - VX11 - Germany - Debian 8 - 0xbb
+```
+CPU model:  Intel(R) Core(TM)2 Duo CPU     T7700  @ 2.40GHz
+Number of cores: 2
+CPU frequency:  3400.022 MHz
+Total amount of RAM: 2010 MB
+Total amount of swap: 2047 MB
+System uptime:   15:51,       
+I/O speed:  58.9 MB/s
+Bzip 25MB: 4.27s
+Download 100MB file: 10.3MB/s
 ```
