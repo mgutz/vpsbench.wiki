@@ -1,5 +1,18 @@
 _date - vm plan - datacenter - OS - author_
 
+### [OVH](https://www.ovh.com/)
+_2015-11-28 - Classic 1024MB - Roubaix, FR - Ubuntu Server 14.04 x86_64 - [lcafaro](https://github.com/lcafaro)_
+```
+CPU model:  AMD Opteron(tm) Processor 4386                 
+Number of cores: 1
+CPU frequency:  3100.000 MHz
+Total amount of RAM: 1024 MB
+Total amount of swap: 128 MB
+System uptime:   46 days, 12:35,       
+I/O speed:  32.0 MB/s
+Bzip 25MB: 8.58s
+Download 100MB file: 15.1MB/s
+```
 
 ### [Ytalk.us](http://ytalk.us)
 _08/30/2014 - VPS 1gbit - France - Debian 7.6 - toysareforboys_
@@ -309,7 +322,7 @@ Bzip 25MB: 7.46s
 Download 100MB file: 54.2MB/s
 ```
 
-_2015-11-28 - 1024MB - Frankfurt, DE (frankfurt6/KVM) - Ubuntu Server 14.04 - [lcafaro](https://github.com/lcafaro)_
+_2015-11-28 - 1024MB - Frankfurt, DE (frankfurt6/KVM) - Ubuntu Server 14.04 x86_64 - [lcafaro](https://github.com/lcafaro)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz
 Number of cores: 1
@@ -591,7 +604,7 @@ Bzip 25MB: 6.51s
 Download 100MB file: 25.3MB/s
 ```
 
-_2015-11-28 - KVM-Storage #1 - Amsterdam, NL - Debian 8 x64 - [lcafaro](https://github.com/lcafaro)_
+_2015-11-28 - KVM-Storage #1 - Amsterdam, NL - Debian 8 x86_64 - [lcafaro](https://github.com/lcafaro)_
 ```
 CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
 Number of cores: 1
