@@ -255,6 +255,7 @@ Download 100MB file: 22.0 MB/s
 
 ### [Linode](http://linode.com)
 
+
 _04/19/2014 - 2048MB - Fremont CA - Debian 7.4 64-bit - scottlinux
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
@@ -308,6 +309,18 @@ Bzip 25MB: 7.46s
 Download 100MB file: 54.2MB/s
 ```
 
+_2015-11-28 - 1024MB - Frankfurt, DE (frankfurt6/KVM) - Ubuntu Server 14.04 - [lcafaro](https://github.com/lcafaro)_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz
+Number of cores: 1
+CPU frequency:  2499.980 MHz
+Total amount of RAM: 991 MB
+Total amount of swap: 255 MB
+System uptime:   78 days, 11:23,       
+I/O speed:  741 MB/s
+Bzip 25MB: 5.40s
+Download 100MB file: 71.9MB/s
+```
 
 ### [RamNode](http://www.ramnode.com/)
 
