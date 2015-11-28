@@ -565,7 +565,7 @@ Download 100MB file: 51,1MB/s
 
 ### [Hosthatch] (https://hosthatch.com/)
 
-01/21/2015 - KVM-SSD #2 - Stockholm, SE - Ubuntu 14.04 x86_64 - Svedin
+_01/21/2015 - KVM-SSD #2 - Stockholm, SE - Ubuntu 14.04 x86_64 - Svedin_
 ```
 CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
 Number of cores: 2
@@ -576,6 +576,19 @@ System uptime:   14 min,
 I/O speed:  359 MB/s
 Bzip 25MB: 6.51s
 Download 100MB file: 25.3MB/s
+```
+
+_2015-11-28 - KVM-Storage #1 - Amsterdam, NL - Debian 8 x64 - [lcafaro](https://github.com/lcafaro)_
+```
+CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
+Number of cores: 1
+CPU frequency:  2399.996 MHz
+Total amount of RAM: 494 MB
+Total amount of swap: 511 MB
+System uptime:   2:20,       
+I/O speed:  39.6 MB/s
+Bzip 25MB: 7.51s
+Download 100MB file: 56.4MB/s
 ```
 
 ### [ABLENET] (http://www.ablenet.jp/vps/)
