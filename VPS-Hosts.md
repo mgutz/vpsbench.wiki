@@ -701,7 +701,7 @@ I/O speed:  529 MB/s
 Bzip 25MB: 6.22s
 Download 100MB file: 21.3MB/s
 ```
-10/29/2015 - CX30 - Germany - Debian 8 - 0xbb
+_10/29/2015 - CX30 - Germany - Debian 8 - 0xbb_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-26xx (Sandy Bridge)
 Number of cores: 2
@@ -713,7 +713,7 @@ I/O speed:  514 MB/s
 Bzip 25MB: 9.81s
 Download 100MB file: 45.2MB/s
 ```
-10/29/2015 - VX11 - Germany - Debian 8 - 0xbb
+_10/29/2015 - VX11 - Germany - Debian 8 - 0xbb_
 ```
 CPU model:  Intel(R) Core(TM)2 Duo CPU     T7700  @ 2.40GHz
 Number of cores: 2
