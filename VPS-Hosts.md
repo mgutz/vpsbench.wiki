@@ -689,6 +689,18 @@ Download 100MB file: 9.51MB/s
 ```
 
 ### [Hetzner](https://www.hetzner.de/)
+12/03/2015 - CX10 - Germany - Debian 8 - tigarsys
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-26xx (Sandy Bridge)
+Number of cores: 1
+CPU frequency:  2099.998 MHz
+Total amount of RAM: 1000 MB
+Total amount of swap: 0 MB
+System uptime:   2:52,
+I/O speed:  529 MB/s
+Bzip 25MB: 6.22s
+Download 100MB file: 21.3MB/s
+```
 10/29/2015 - CX30 - Germany - Debian 8 - 0xbb
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-26xx (Sandy Bridge)
@@ -712,4 +724,16 @@ System uptime:   15:51,
 I/O speed:  58.9 MB/s
 Bzip 25MB: 4.27s
 Download 100MB file: 10.3MB/s
+```
+12/03/2015 - VQ7 - Germany - Debian 6 - tigarsys
+```
+CPU model:  QEMU Virtual CPU version 1.0
+Number of cores: 1
+CPU frequency:  3400.022 MHz
+Total amount of RAM: 496 MB
+Total amount of swap: 2046 MB
+System uptime:   22 days, 11:25,
+I/O speed:  60.9 MB/s
+Bzip 25MB: 3.68s
+Download 100MB file: 9.46MB/s
 ```
