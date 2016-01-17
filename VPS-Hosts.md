@@ -1,5 +1,19 @@
 _date - vm plan - datacenter - OS - author_
 
+### [CONTABO](https://contabo.com) 
+_01/17/2016 - VPS M SSD - Nuremberg, Germany - Debian 8 - oriste_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz
+Number of cores: 2
+CPU frequency:  2399.994 MHz
+Total amount of RAM: 8004 MB
+Total amount of swap: 0 MB
+System uptime:   5:30,       
+I/O speed:  90.2 MB/s
+Bzip 25MB: 5.44s
+Download 100MB file: 12.0MB/s
+```
+
 ### [OVH](https://www.ovh.com/)
 _2015-11-28 - Classic 1024MB - Roubaix, FR - Ubuntu Server 14.04 x86_64 - [lcafaro](https://github.com/lcafaro)_
 ```
