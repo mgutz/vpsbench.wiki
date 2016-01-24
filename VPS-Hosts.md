@@ -751,3 +751,17 @@ I/O speed:  60.9 MB/s
 Bzip 25MB: 3.68s
 Download 100MB file: 9.46MB/s
 ```
+
+### [BinaryLane](https://www.binarylane.com.au/)
+_01/25/2016 - BinaryLane - Sydney, Australia - Ubuntu 14.4 LTS - bbabich_
+```
+CPU model:  Common KVM processor
+Number of cores: 1
+CPU frequency:  2599.846 MHz
+Total amount of RAM: 490 MB
+Total amount of swap: 2047 MB
+System uptime:   52 days, 15:38,       
+I/O speed:  275 MB/s
+Bzip 25MB: 6.22s
+Download 100MB file: 7.82MB/s
+```
