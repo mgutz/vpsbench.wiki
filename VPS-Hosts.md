@@ -177,6 +177,19 @@ Download 100MB file: 62.7MB/s
 
 ### [DigitalOcean](https://www.digitalocean.com/pricing)
 
+_01/24/2016 - 512MB - Frankfurt 1 - Ubuntu 14.04 - davidak_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2650L v3 @ 1.80GHz
+Number of cores: 1
+CPU frequency:  1797.917 MHz
+Total amount of RAM: 490 MB
+Total amount of swap: 0 MB
+System uptime:   51 min,
+I/O speed:  545 MB/s
+Bzip 25MB: 6.43s
+Download 100MB file: 73.6MB/s
+```
+
 _05/01/2014 - 2048MB - NY1 - CentOS 6.5 x64 - theyak_
 ```
 CPU model:  QEMU Virtual CPU version 1.0
