@@ -1,5 +1,20 @@
 _date - vm plan - datacenter - OS - author_
 
+### [netcup](https://www.netcup.de/)
+
+_02/02/2016 - Root-Server M SSD v6a2 12M - Ubuntu 14.04 - davidak_
+```
+CPU model:  Westmere E56xx/L56xx/X56xx (Nehalem-C)
+Number of cores: 2
+CPU frequency:  1995.190 MHz
+Total amount of RAM: 5969 MB
+Total amount of swap: 952 MB
+System uptime:   90 days, 48 min,
+I/O speed:  318 MB/s
+Bzip 25MB: 8.43s
+Download 100MB file: 46,2MB/s
+```
+
 ### [CONTABO](https://contabo.com) 
 _01/17/2016 - VPS M SSD - Nuremberg, Germany - Debian 8 - oriste_
 ```
