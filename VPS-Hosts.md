@@ -177,6 +177,19 @@ Download 100MB file: 9.48MB/s
 
 ### [CloudAtCost](https://www.cloudatcost.com/)
 
+_02/04/2016 - 4 Core 2 GB RAM 40 GB SSD - DC1 - Ubuntu 14.04.1 - davidak_
+```
+CPU model:  Intel(R) Xeon(R) CPU           L5520  @ 2.27GHz
+Number of cores: 4
+CPU frequency:  2266.747 MHz
+Total amount of RAM: 2001 MB
+Total amount of swap: 953 MB
+System uptime:   7 min,
+I/O speed:  6.3 MB/s
+Bzip 25MB: 17.96s
+Download 100MB file: 4.78MB/s
+```
+
 _07/18/2014 - BigDog1 - ? - Centos 6.5 x64 - nerdzeu
 ```
 CPU model:  Intel(R) Xeon(R) CPU           L5520  @ 2.27GHz
