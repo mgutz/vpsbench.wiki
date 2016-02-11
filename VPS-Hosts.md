@@ -2,7 +2,7 @@ _date - vm plan - datacenter - OS - author_
 
 ### [netcup](https://www.netcup.de/)
 
-_02/02/2016 - Root-Server M SSD v6a2 12M - Ubuntu 14.04 - davidak_
+_02/02/2016 - Root-Server M SSD v6a2 12M - Ubuntu 14.04 - [davidak](https://github.com/davidak)_
 ```
 CPU model:  Westmere E56xx/L56xx/X56xx (Nehalem-C)
 Number of cores: 2
@@ -177,7 +177,19 @@ Download 100MB file: 9.48MB/s
 
 ### [CloudAtCost](https://www.cloudatcost.com/)
 
-_02/04/2016 - 4 Core 2 GB RAM 40 GB SSD - DC1 - Ubuntu 14.04.1 - davidak_
+_02/11/2016 - 4 Core 2 GB RAM 40 GB SSD - DC2 - Ubuntu 14.04.3 - [davidak](https://github.com/davidak)_
+```
+CPU model:  Intel(R) Xeon(R) CPU           E7450  @ 2.40GHz
+Number of cores: 4
+CPU frequency:  2393.890 MHz
+Total amount of RAM: 2001 MB
+Total amount of swap: 953 MB
+System uptime:   4 min,
+I/O speed:  22.5 MB/s
+Bzip 25MB: 9.92s
+Download 100MB file: 1.68MB/s
+```
+_02/04/2016 - 4 Core 2 GB RAM 40 GB SSD - DC1 - Ubuntu 14.04.1 - [davidak](https://github.com/davidak)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU           L5520  @ 2.27GHz
 Number of cores: 4
@@ -205,7 +217,7 @@ Download 100MB file: 62.7MB/s
 
 ### [DigitalOcean](https://www.digitalocean.com/pricing)
 
-_01/24/2016 - 512MB - Frankfurt 1 - Ubuntu 14.04 - davidak_
+_01/24/2016 - 512MB - Frankfurt 1 - Ubuntu 14.04 - [davidak](https://github.com/davidak)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2650L v3 @ 1.80GHz
 Number of cores: 1
