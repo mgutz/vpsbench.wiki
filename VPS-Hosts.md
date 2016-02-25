@@ -1,3 +1,17 @@
+### [netcup](https://www.netcup.de/)
+_02/25/2016 - Root-Server M 6GB RAM/120GB SSD - Karlsruhe/DE - Arch Linux - klingt.net
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz
+Number of cores: 2
+CPU frequency:  2397.222 MHz
+Total amount of RAM: 5972 MB
+Total amount of swap:  MB
+System uptime:   3:16,       
+I/O speed:  1.6 GB/s
+Bzip 25MB: 5.56s
+Download 100MB file: 81.8MB/s
+```
+
 _date - vm plan - datacenter - OS - author_
 
 ### [netcup](https://www.netcup.de/)
