@@ -418,6 +418,19 @@ Download 100MB file: 71.9MB/s
 
 ### [RamNode](http://www.ramnode.com/)
 
+_02/29/2016 - KVM Standard 1024MB SSD - Seattle - Ubuntu 14.04 LTS - pacificsky_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2630 v2 @ 2.60GHz
+Number of cores: 2
+CPU frequency:  2599.988 MHz
+Total amount of RAM: 993 MB
+Total amount of swap: 1019 MB
+System uptime:   23:45,
+I/O speed:  632 MB/s
+Bzip 25MB: 6.68s
+Download 100MB file: 76.0MB/s
+```
+
 _2013/02/02 - KVM 1024MB SSD - Ubuntu 12.04 32-bit - mgutz_
 ```
 CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
