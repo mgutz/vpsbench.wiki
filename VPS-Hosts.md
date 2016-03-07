@@ -1,6 +1,6 @@
 ### [OVH](https://www.ovh.com/)
 
-_03/07/2016 - VPS SSD 1 - Gravelines, France - Debian 8.3 - keranoz_
+_03/07/2016 (MM/DD/YYYY) - VPS SSD 1 - Gravelines, France - Debian 8.3 - keranoz_
 ```
 CPU model:  Intel Xeon E312xx (Sandy Bridge) (EDIT: CPU model incorrect because of QEMU, according to OVH website)
 Number of cores: 1
