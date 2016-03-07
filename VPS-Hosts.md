@@ -1,3 +1,33 @@
+### [OVH](https://www.ovh.com/)
+
+_03/07/2016 - VPS SSD 1 - Gravelines, France - Debian 8.3 - keranoz_
+```
+CPU model:  Intel Xeon E312xx (Sandy Bridge) (EDIT: CPU model incorrect because of QEMU, according to OVH website)
+Number of cores: 1
+CPU frequency:  2394.470 MHz
+Total amount of RAM: 1962 MB
+Total amount of swap:  MB
+System uptime:   2:25,
+I/O speed:  447 MB/s
+Bzip 25MB: 4.81s
+Download 100MB file: 10.9MB/s
+```
+
+### [OVH](https://www.ovh.com/)
+
+_03/07/2016 - VPS Cloud 1 - Gravelines, France - Debian 8.3 - keranoz_
+```
+CPU model:  Intel Xeon E312xx (Sandy Bridge) (EDIT: CPU model incorrect because of QEMU, according to OVH website)
+Number of cores: 1
+CPU frequency:  3092.828 MHz
+Total amount of RAM: 1962 MB
+Total amount of swap:  MB
+System uptime:   45 min,
+I/O speed:  102 MB/s
+Bzip 25MB: 4.01s
+Download 100MB file: 11.0MB/s
+```
+
 ### [netcup](https://www.netcup.de/)
 
 _02/25/2016 - Root-Server M 6GB RAM/120GB SSD - Karlsruhe/DE - Arch Linux - klingt.net
