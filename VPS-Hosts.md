@@ -1,4 +1,4 @@
-### [Scaleway](https://www.ovh.com/)
+### [Scaleway](https://www.scaleway.com//)
 
 _03/12/2016 - VC1 - Paris, France - Ubuntu 14.04 x64 - Marvin Roger_
 ```
