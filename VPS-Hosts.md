@@ -1,3 +1,16 @@
+### [HostUS](https://www.hostus.us/)
+_04/01/2016 - VMPLAN - DATACENTER - OS - AUTHOR_
+```
+CPU model:  Intel(R) Xeon(R) CPU D-1540 @ 2.00GHz
+Number of cores: 1
+CPU frequency:  1999.862 MHz
+Total amount of RAM: 768 MB
+Total amount of swap: 768 MB
+System uptime:   3 days, 16:41,
+I/O speed:  914 MB/s
+Bzip 25MB: /dev/fd/63: line 29: /usr/bin/time: No such file or directory
+Download 100MB file: 12.7MB/s
+```
 ### [Scaleway](https://www.scaleway.com/)
 
 _04/01/2016 - C1 - Paris, France - armv7l-ubuntu-trusty-2016-03-17_16:43 - Marvin Roger_
