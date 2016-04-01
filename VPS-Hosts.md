@@ -1,6 +1,6 @@
 ### [Scaleway](https://www.scaleway.com/)
 
-_04/01/2016 - C1 - Paris, France - Ubuntu 14.04 x64 - Marvin Roger_
+_04/01/2016 - C1 - Paris, France - armv7l-ubuntu-trusty-2016-03-17_16:43 - Marvin Roger_
 ```
 CPU model:
 Number of cores:
@@ -15,7 +15,7 @@ Download 100MB file: 75.2MB/s
 
 ### [Scaleway](https://www.scaleway.com/)
 
-_04/01/2016 - VC1S - Paris, France - Ubuntu 14.04 x64 - Marvin Roger_
+_04/01/2016 - VC1S - Paris, France - x86_64-ubuntu-trusty-2016-03-17_16:41 - Marvin Roger_
 ```
 CPU model:  Intel(R) Atom(TM) CPU  C2750  @ 2.40GHz
 Number of cores: 2
