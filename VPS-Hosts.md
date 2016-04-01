@@ -276,6 +276,32 @@ Download 100MB file: 62.7MB/s
 
 ### [DigitalOcean](https://www.digitalocean.com/pricing)
 
+_03/31/2016 - 2 Core 2 GB RAM - Frankfurt 1 - Ubuntu 14.04 - [davidak](https://github.com/davidak)_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2650L v3 @ 1.80GHz
+Number of cores: 2
+CPU frequency:  1797.917 MHz
+Total amount of RAM: 2001 MB
+Total amount of swap: 0 MB
+System uptime:   7 min,
+I/O speed:  476 MB/s
+Bzip 25MB: 6.69s
+Download 100MB file: 87.1MB/s
+```
+
+_03/31/2016 - 4 Cores 4 GB RAM - Frankfurt 1 - Ubuntu 14.04 - [davidak](https://github.com/davidak)_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2650L v3 @ 1.80GHz
+Number of cores: 2
+CPU frequency:  1797.916 MHz
+Total amount of RAM: 3953 MB
+Total amount of swap: 0 MB
+System uptime:   0 min,
+I/O speed:  325 MB/s
+Bzip 25MB: 6.80s
+Download 100MB file: 91.3MB/s
+```
+
 _01/24/2016 - 512MB - Frankfurt 1 - Ubuntu 14.04 - [davidak](https://github.com/davidak)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2650L v3 @ 1.80GHz
