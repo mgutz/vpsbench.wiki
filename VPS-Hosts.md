@@ -6,10 +6,10 @@ Number of cores: 1
 CPU frequency:  1999.862 MHz
 Total amount of RAM: 768 MB
 Total amount of swap: 768 MB
-System uptime:   3 days, 16:41,
-I/O speed:  914 MB/s
-Bzip 25MB: /dev/fd/63: line 29: /usr/bin/time: No such file or directory
-Download 100MB file: 12.7MB/s
+System uptime:   3 days, 17:02,
+I/O speed:  121 MB/s
+Bzip 25MB: 11.54s
+Download 100MB file: 10.4MB/s
 ```
 ### [Scaleway](https://www.scaleway.com/)
 
