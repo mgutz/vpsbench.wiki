@@ -1,16 +1,31 @@
 ### [Scaleway](https://www.scaleway.com/)
 
-_03/12/2016 - VC1 - Paris, France - Ubuntu 14.04 x64 - Marvin Roger_
+_04/01/2016 - C1 - Paris, France - Ubuntu 14.04 x64 - Marvin Roger_
+```
+CPU model:
+Number of cores:
+CPU frequency:  MHz
+Total amount of RAM: 2023 MB
+Total amount of swap: 0 MB
+System uptime:   6 min,
+I/O speed:  111 MB/s
+Bzip 25MB: 29.10s
+Download 100MB file: 75.2MB/s
+```
+
+### [Scaleway](https://www.scaleway.com/)
+
+_04/01/2016 - VC1S - Paris, France - Ubuntu 14.04 x64 - Marvin Roger_
 ```
 CPU model:  Intel(R) Atom(TM) CPU  C2750  @ 2.40GHz
 Number of cores: 2
 CPU frequency:  2393.902 MHz
 Total amount of RAM: 2003 MB
 Total amount of swap: 0 MB
-System uptime:   14:49,
-I/O speed:  171 MB/s
-Bzip 25MB: 10.85s
-Download 100MB file: 97.2MB/s
+System uptime:   1 min,
+I/O speed:  76.8 MB/s
+Bzip 25MB: 12.11s
+Download 100MB file: 73.3MB/s
 ```
 
 ### [OVH](https://www.ovh.com/)
