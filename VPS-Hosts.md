@@ -1,3 +1,18 @@
+### [ChicagoVPS] (https://Chicagovps.net)
+_04/05/2016 - Smart Dedicated SSD - NYC- Debian 8 - [Pooya Parsa] (https://github.com/pi0)
+```
+CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
+Number of cores: 2
+CPU frequency:  3400.014 MHz
+Total amount of RAM: 7988 MB
+Total amount of swap: 4095 MB
+System uptime:   11 days, 9:04,
+I/O speed:  286 MB/s
+Bzip 25MB: 3.46s
+Download 100MB file: 30.7MB/s
+```
+
+
 ### [HostUS](https://www.hostus.us/)
 _04/01/2016 - VMPLAN - DATACENTER - OS - AUTHOR_
 ```
