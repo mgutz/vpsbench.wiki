@@ -1,3 +1,18 @@
+### [OVH] ()
+
+_04/07/2016 - Enterprise SP-64 - 64G E5-1630v3 Server - CA- Debian 8.4 - [Pooya Parsa] (https://github.com/pi0)
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-1630 v3 @ 3.70GHz
+Number of cores: 8
+CPU frequency:  1201.921 MHz
+Total amount of RAM: 64374 MB
+Total amount of swap: 1021 MB
+System uptime:   3 min,
+I/O speed:  354 MB/s
+Bzip 25MB: 3.43s
+Download 100MB file: 102MB/s
+```
+
 ### [ChicagoVPS] (https://Chicagovps.net)
 _04/05/2016 - Smart Dedicated SSD - NYC- Debian 8 - [Pooya Parsa] (https://github.com/pi0)
 ```
