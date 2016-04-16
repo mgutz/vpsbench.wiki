@@ -56,8 +56,6 @@ Bzip 25MB: 29.10s
 Download 100MB file: 75.2MB/s
 ```
 
-### [Scaleway](https://www.scaleway.com/)
-
 _04/16/2016 - VC1S - Paris, France - x86_64-debian-jessie-2016-03-16_17:04 - tux-00
 ```
 CPU model:  Intel(R) Atom(TM) CPU  C2750  @ 2.40GHz
@@ -70,8 +68,6 @@ I/O speed:  165 MB/s
 Bzip 25MB: 11.93s
 Download 100MB file: 71.0MB/s
 ```
-
-### [Scaleway](https://www.scaleway.com/)
 
 _04/01/2016 - VC1S - Paris, France - x86_64-ubuntu-trusty-2016-03-17_16:41 - Marvin Roger_
 ```
