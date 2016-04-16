@@ -1,4 +1,4 @@
-### [OVH] ()
+### [OVH](https://www.ovh.com/)
 
 _04/07/2016 - Enterprise SP-64 - 64G E5-1630v3 Server - CA- Debian 8.4 - [Pooya Parsa] (https://github.com/pi0)
 ```
@@ -11,6 +11,45 @@ System uptime:   3 min,
 I/O speed:  354 MB/s
 Bzip 25MB: 3.43s
 Download 100MB file: 102MB/s
+```
+
+_03/07/2016 (MM/DD/YYYY) - VPS SSD 1 - Gravelines, France - Debian 8.3 - keranoz_
+```
+CPU model:  Intel Xeon E312xx (Sandy Bridge) (EDIT: CPU model incorrect because of QEMU, according to OVH website)
+Number of cores: 1
+CPU frequency:  2394.470 MHz
+Total amount of RAM: 1962 MB
+Total amount of swap:  MB
+System uptime:   2:25,
+I/O speed:  447 MB/s
+Bzip 25MB: 4.81s
+Download 100MB file: 10.9MB/s
+```
+
+_03/07/2016 (MM/DD/YYYY) - VPS Cloud 1 - Gravelines, France - Debian 8.3 - keranoz_
+```
+CPU model:  Intel Xeon E312xx (Sandy Bridge) (EDIT: CPU model incorrect because of QEMU, according to OVH website)
+Number of cores: 1
+CPU frequency:  3092.828 MHz
+Total amount of RAM: 1962 MB
+Total amount of swap:  MB
+System uptime:   45 min,
+I/O speed:  102 MB/s
+Bzip 25MB: 4.01s
+Download 100MB file: 11.0MB/s
+```
+
+_2015-11-28 - Classic 1024MB - Roubaix, FR - Ubuntu Server 14.04 x86_64 - [lcafaro](https://github.com/lcafaro)_
+```
+CPU model:  AMD Opteron(tm) Processor 4386                 
+Number of cores: 1
+CPU frequency:  3100.000 MHz
+Total amount of RAM: 1024 MB
+Total amount of swap: 128 MB
+System uptime:   46 days, 12:35,       
+I/O speed:  32.0 MB/s
+Bzip 25MB: 8.58s
+Download 100MB file: 15.1MB/s
 ```
 
 ### [ChicagoVPS] (https://Chicagovps.net)
@@ -82,36 +121,6 @@ Bzip 25MB: 12.11s
 Download 100MB file: 73.3MB/s
 ```
 
-### [OVH](https://www.ovh.com/)
-
-_03/07/2016 (MM/DD/YYYY) - VPS SSD 1 - Gravelines, France - Debian 8.3 - keranoz_
-```
-CPU model:  Intel Xeon E312xx (Sandy Bridge) (EDIT: CPU model incorrect because of QEMU, according to OVH website)
-Number of cores: 1
-CPU frequency:  2394.470 MHz
-Total amount of RAM: 1962 MB
-Total amount of swap:  MB
-System uptime:   2:25,
-I/O speed:  447 MB/s
-Bzip 25MB: 4.81s
-Download 100MB file: 10.9MB/s
-```
-
-### [OVH](https://www.ovh.com/)
-
-_03/07/2016 (MM/DD/YYYY) - VPS Cloud 1 - Gravelines, France - Debian 8.3 - keranoz_
-```
-CPU model:  Intel Xeon E312xx (Sandy Bridge) (EDIT: CPU model incorrect because of QEMU, according to OVH website)
-Number of cores: 1
-CPU frequency:  3092.828 MHz
-Total amount of RAM: 1962 MB
-Total amount of swap:  MB
-System uptime:   45 min,
-I/O speed:  102 MB/s
-Bzip 25MB: 4.01s
-Download 100MB file: 11.0MB/s
-```
-
 ### [netcup](https://www.netcup.de/)
 
 _02/25/2016 - Root-Server M 6GB RAM/120GB SSD - Karlsruhe/DE - Arch Linux - klingt.net
@@ -155,20 +164,6 @@ System uptime:   5:30,
 I/O speed:  90.2 MB/s
 Bzip 25MB: 5.44s
 Download 100MB file: 12.0MB/s
-```
-
-### [OVH](https://www.ovh.com/)
-_2015-11-28 - Classic 1024MB - Roubaix, FR - Ubuntu Server 14.04 x86_64 - [lcafaro](https://github.com/lcafaro)_
-```
-CPU model:  AMD Opteron(tm) Processor 4386                 
-Number of cores: 1
-CPU frequency:  3100.000 MHz
-Total amount of RAM: 1024 MB
-Total amount of swap: 128 MB
-System uptime:   46 days, 12:35,       
-I/O speed:  32.0 MB/s
-Bzip 25MB: 8.58s
-Download 100MB file: 15.1MB/s
 ```
 
 ### [Ytalk.us](http://ytalk.us)
