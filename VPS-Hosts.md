@@ -1,6 +1,21 @@
+### [TransIP BladeVPS](https://www.transip.eu/)
+
+_05/05/2016 - PureSSD X1 - Amsterdam, NL - CoreOS + stock Debian 8.4 container - [curry684](https://github.com/curry684)_
+```
+CPU model:  Westmere E56xx/L56xx/X56xx (Nehalem-C)
+Number of cores: 1
+CPU frequency:  2593.992 MHz
+Total amount of RAM: 997 MB
+Total amount of swap: 0 MB
+System uptime:   5:32,
+I/O speed:  585 MB/s
+Bzip 25MB: 4.68s
+Download 100MB file: 93.0MB/s
+```
+
 ### [OVH](https://www.ovh.com/)
 
-_04/07/2016 - Enterprise SP-64 - 64G E5-1630v3 Server - CA- Debian 8.4 - [Pooya Parsa] (https://github.com/pi0)
+_04/07/2016 - Enterprise SP-64 - 64G E5-1630v3 Server - CA- Debian 8.4 - [Pooya Parsa] (https://github.com/pi0)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-1630 v3 @ 3.70GHz
 Number of cores: 8
