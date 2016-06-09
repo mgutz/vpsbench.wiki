@@ -110,6 +110,18 @@ Bzip 25MB: 29.10s
 Download 100MB file: 75.2MB/s
 ```
 
+_04/09/2016 - C2S - Paris, France - x86_64-debian-jessie-2016-03-16_17:04 - jmelett_
+```
+CPU model:  Intel(R) Atom(TM) CPU  C2550  @ 2.40GHz
+Number of cores: 4
+CPU frequency:  2393.902 MHz
+Total amount of RAM: 7940 MB
+Total amount of swap: 0 MB
+System uptime:   6 min,
+I/O speed:  153 MB/s
+Bzip 25MB: 10.17s
+Download 100MB file: 106MB/s
+```
 _04/16/2016 - VC1S - Paris, France - x86_64-debian-jessie-2016-03-16_17:04 - tux-00
 ```
 CPU model:  Intel(R) Atom(TM) CPU  C2750  @ 2.40GHz
