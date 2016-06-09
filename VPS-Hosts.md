@@ -110,7 +110,7 @@ Bzip 25MB: 29.10s
 Download 100MB file: 75.2MB/s
 ```
 
-_04/09/2016 - C2S - Paris, France - x86_64-debian-jessie-2016-03-16_17:04 - [jmelett]
+_04/09/2016 - C2S - Paris, France - x86_64-debian-jessie-2016-03-16_17:04 - [jmelett](https://github.com/jmelett)_
 ```
 CPU model:  Intel(R) Atom(TM) CPU  C2550  @ 2.40GHz
 Number of cores: 4
