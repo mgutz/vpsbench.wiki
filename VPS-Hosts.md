@@ -327,7 +327,7 @@ Download 100MB file: 9.48MB/s
 
 ### [CloudAtCost](https://www.cloudatcost.com/)
 
-_07/03/2016 - 6 Core 6 GB RAM 80 GB SSD(?) - DC3 - Ubuntu 16.04 - [pi0](https://github.com/pi0)_
+_07/03/2016 - 6 Core 5 GB RAM 80 GB HDD - DC3 - Ubuntu 16.04 - [pi0](https://github.com/pi0)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E7- 4850  @ 2.00GHz
 Number of cores: 6
