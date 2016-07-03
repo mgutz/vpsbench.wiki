@@ -15,7 +15,7 @@ Download 100MB file: 93.0MB/s
 
 ### [OVH](https://www.ovh.com/)
 
-_04/07/2016 - Enterprise SP-64 - 64G E5-1630v3 Server - CA- Debian 8.4 - [Pooya Parsa] (https://github.com/pi0)_
+_04/07/2016 - Enterprise SP-64 - 64G E5-1630v3 Server - CA- Debian 8.4 - [pi0] (https://github.com/pi0)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-1630 v3 @ 3.70GHz
 Number of cores: 8
@@ -68,7 +68,7 @@ Download 100MB file: 15.1MB/s
 ```
 
 ### [ChicagoVPS] (https://Chicagovps.net)
-_04/05/2016 - Smart Dedicated SSD - NYC- Debian 8 - [Pooya Parsa] (https://github.com/pi0)
+_04/05/2016 - Smart Dedicated SSD - NYC- Debian 8 - [pi0] (https://github.com/pi0)
 ```
 CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
 Number of cores: 2
@@ -327,6 +327,20 @@ Download 100MB file: 9.48MB/s
 
 ### [CloudAtCost](https://www.cloudatcost.com/)
 
+_07/03/2016 - 6 Core 6 GB RAM 80 GB SSD(?) - DC3 - Ubuntu 16.04 - [pi0](https://github.com/pi0)_
+```
+CPU model:  Intel(R) Xeon(R) CPU E7- 4850  @ 2.00GHz
+Number of cores: 6
+CPU frequency:  1995.000 MHz
+Total amount of RAM: 4959 MB
+Total amount of swap:  MB
+System uptime:   9 min,
+I/O speed:  130 MB/s
+Bzip 25MB: 11.91s
+Download 100MB file: 7.89MB/s
+```
+
+
 _02/11/2016 - 4 Core 2 GB RAM 40 GB SSD - DC2 - Ubuntu 14.04.3 - [davidak](https://github.com/davidak)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU           E7450  @ 2.40GHz
@@ -339,6 +353,7 @@ I/O speed:  22.5 MB/s
 Bzip 25MB: 9.92s
 Download 100MB file: 1.68MB/s
 ```
+
 _02/04/2016 - 4 Core 2 GB RAM 40 GB SSD - DC1 - Ubuntu 14.04.1 - [davidak](https://github.com/davidak)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU           L5520  @ 2.27GHz
