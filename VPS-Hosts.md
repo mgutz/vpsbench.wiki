@@ -1,3 +1,33 @@
+### [SSDnodes](https://www.ssdnodes.com/)
+
+_08/02/2016 - Startup - LEB X-Large - Canada - Ubuntu 16.04 - [illustris](https://github.com/illustris)_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-1660 v3 @ 3.00GHz
+Number of cores: 4
+CPU frequency:  2999.962 MHz
+Total amount of RAM: 8192 MB
+Total amount of swap:  MB
+System uptime:   34 min,
+I/O speed:  638 MB/s
+Bzip 25MB: 5.79s
+Download 100MB file: 32.9MB/s
+```
+
+### [DirectSpace](https://directspace.net/)
+
+_08/02/2016 - OVZ.2 - Portland - CentOS 6 64-bit + KloxoMR Control Panel - [illustris](https://github.com/illustris)_
+```
+CPU model:  Intel(R) Xeon(R) CPU           X5650  @ 2.67GHz
+Number of cores: 4
+CPU frequency:  1600.000 MHz
+Total amount of RAM: 2048 MB
+Total amount of swap:  MB
+System uptime:   90 days, 19:06,
+I/O speed:  201 MB/s
+Bzip 25MB: 5.52s
+Download 100MB file: 5.42MB/s
+```
+
 ### [TransIP BladeVPS](https://www.transip.eu/)
 
 _05/05/2016 - PureSSD X1 - Amsterdam, NL - CoreOS + stock Debian 8.4 container - [curry684](https://github.com/curry684)_
