@@ -1,3 +1,33 @@
+### [Google Compute Engine](https://cloud.google.com/compute/)
+
+preemptible
+
+_09/03/2016 - n1-standard-1 (10GB SSD disk) - us-central1-b - Ubuntu 16.04.1 LTS - [ZE3kr](https://github.com/ZE3kr)_
+```
+CPU model:  Intel(R) Xeon(R) CPU @ 2.30GHz
+Number of cores: 1
+CPU frequency:  2300.000 MHz
+Total amount of RAM: 3699 MB
+Total amount of swap:  MB
+System uptime:   0 min,       
+I/O speed:  71.0 MB/s
+Bzip 25MB: 4.90s
+Download 100MB file: 126MB/s
+```
+
+_09/03/2016 - f1-micro (10GB Standard disk) - asia-east1-b - Ubuntu 16.04.1 LTS - [ZE3kr](https://github.com/ZE3kr)_
+```
+CPU model:  Intel(R) Xeon(R) CPU @ 2.50GHz
+Number of cores: 1
+CPU frequency:  2499.998 MHz
+Total amount of RAM: 588 MB
+Total amount of swap:  MB
+System uptime:   3 days, 17:32,       
+I/O speed:  37.8 MB/s
+Bzip 25MB: 6.28s
+Download 100MB file: 14.6MB/s
+```
+
 ### [SSDnodes](https://www.ssdnodes.com/)
 
 _08/02/2016 - Startup - LEB X-Large - Canada - Ubuntu 16.04 - [illustris](https://github.com/illustris)_
