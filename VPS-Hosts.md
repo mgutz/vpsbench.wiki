@@ -1,7 +1,5 @@
 ### [Google Compute Engine](https://cloud.google.com/compute/)
 
-preemptible
-
 _09/03/2016 - n1-standard-1 (10GB SSD disk) - us-central1-b - Ubuntu 16.04.1 LTS - [ZE3kr](https://github.com/ZE3kr)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU @ 2.30GHz
