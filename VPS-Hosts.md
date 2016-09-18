@@ -206,6 +206,19 @@ Bzip 25MB: 12.11s
 Download 100MB file: 73.3MB/s
 ```
 
+_09/18/2016 - VC1L - Paris, France - x86_64 debian jessie - @glogiotatidis_
+```
+CPU model:  Intel(R) Atom(TM) CPU  C2750  @ 2.40GHz
+Number of cores: 6
+CPU frequency:  2393.902 MHz
+Total amount of RAM: 7977 MB
+Total amount of swap: 511 MB
+System uptime:   155 days, 20:53,       
+I/O speed:  165 MB/s
+Bzip 25MB: 12.67s
+Download 100MB file: 80.4MB/s
+```
+
 ### [netcup](https://www.netcup.de/)
 
 _02/25/2016 - Root-Server M 6GB RAM/120GB SSD - Karlsruhe/DE - Arch Linux - klingt.net
