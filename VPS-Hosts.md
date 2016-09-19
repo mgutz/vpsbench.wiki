@@ -1095,7 +1095,7 @@ Download 100MB file: 7.82MB/s
 ```
 
 ### [Virtual Machine Solutions] (https://virmach.com/manage/cart.php?gid=1)
-_19/09/2016 - Budget+ - Frankfurt, Germany- Ubuntu 14.04 x86 - [Baton34] (https://github.com/Baton34)
+19/09/2016 - Budget+ - Frankfurt, Germany- Ubuntu 14.04 x86 - [Baton34] (https://github.com/Baton34)
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2620 v4 @ 2.10GHz
 Number of cores: 1
