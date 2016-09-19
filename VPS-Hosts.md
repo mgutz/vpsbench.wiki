@@ -1093,3 +1093,17 @@ I/O speed:  275 MB/s
 Bzip 25MB: 6.22s
 Download 100MB file: 7.82MB/s
 ```
+
+### [Virtual Machine Solutions] (https://virmach.com/manage/cart.php?gid=1)
+_19/09/2016 - Budget+ - Frankfurt, Germany- Ubuntu 14.04 x86 - [Baton34] (https://github.com/Baton34)
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2620 v4 @ 2.10GHz
+Number of cores: 1
+CPU frequency:  1050.500 MHz
+Total amount of RAM: 256 MB
+Total amount of swap: 0 MB
+System uptime:   19:49,
+I/O speed:  423 MB/s
+Bzip 25MB: 15.80s
+Download 100MB file: 61,5MB/s
+```
