@@ -58,6 +58,19 @@ Download 100MB file: 5.42MB/s
 
 ### [TransIP BladeVPS](https://www.transip.eu/)
 
+_2016/09/29 - PureSSD X1 - Amsterdam, NL - Ubuntu 16.04 LTS - [yholkamp](https://github.com/yholkamp)_
+```
+CPU model:  Westmere E56xx/L56xx/X56xx (Nehalem-C)
+Number of cores: 1
+CPU frequency:  2394.454 MHz
+Total amount of RAM: 992 MB
+Total amount of swap:  MB
+System uptime:   9 min,
+I/O speed:  581 MB/s
+Bzip 25MB: 4.41s
+Download 100MB file: 109MB/s
+```
+
 _05/05/2016 - PureSSD X1 - Amsterdam, NL - CoreOS + stock Debian 8.4 container - [curry684](https://github.com/curry684)_
 ```
 CPU model:  Westmere E56xx/L56xx/X56xx (Nehalem-C)
