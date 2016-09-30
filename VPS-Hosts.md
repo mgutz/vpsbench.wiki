@@ -1120,3 +1120,18 @@ I/O speed:  423 MB/s
 Bzip 25MB: 15.80s
 Download 100MB file: 61,5MB/s
 ```
+
+### Networking4all
+
+_09/30/2016 - VPS2 - GlobalSwitch - Debian 8 - [binaryfigments] (https://github.com/binaryfigments)_
+```
+CPU model:  Intel(R) Xeon(R) CPU           E5640  @ 2.67GHz
+Number of cores: 2
+CPU frequency:  2660.102 MHz
+Total amount of RAM: 2379 MB
+Total amount of swap: 3355 MB
+System uptime:   6 days, 10:52,
+I/O speed:  62.6 MB/s
+Bzip 25MB: 6.54s
+Download 100MB file: 109MB/s
+```
