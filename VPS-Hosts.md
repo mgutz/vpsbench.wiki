@@ -263,6 +263,21 @@ Bzip 25MB: 8.43s
 Download 100MB file: 46,2MB/s
 ```
 
+### [netcup](https://www.netcup.de/)
+
+_2016-10-05 - Root-Server M SSD v6a2 6M - Debian GNU/Linux 8 - [n1trux](https://github.com/n1trux)_
+```
+CPU model:  QEMU Virtual CPU version 1.1.2
+Number of cores: 2
+CPU frequency:  1995.189 MHz
+Total amount of RAM: 5983 MB
+Total amount of swap: 1806 MB
+System uptime:   185 days, 19:26,       
+I/O speed:  315 MB/s
+Bzip 25MB: 9.29s
+Download 100MB file: 60.6MB/s
+```
+
 ### [CONTABO](https://contabo.com) 
 _01/17/2016 - VPS M SSD - Nuremberg, Germany - Debian 8 - oriste_
 ```
