@@ -758,6 +758,19 @@ Bzip 25MB: 0:07.30S
 Download 100MB file: 47.0MB/s
 ```
 
+_2016/10/21 - OpenVZ 256MB SSD - Ubuntu 14.04 LTS - mansoormajeed_
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1240 v5 @ 3.50GHz
+Number of cores: 1
+CPU frequency:  3504.028 MHz
+Total amount of RAM: 256 MB
+Total amount of swap: 128 MB
+System uptime:   153 days, 8:56,
+I/O speed:  166 MB/s
+Bzip 25MB: 4.48s
+Download 100MB file: 110MB/s
+```
+
 ### [BudgetVM](http://www.budgetvm.com/)
 
 _2013/02/03 - Xen 768MB - Arch Linux 32-bit - nponeccop_
