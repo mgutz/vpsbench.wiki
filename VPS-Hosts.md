@@ -1163,3 +1163,18 @@ I/O speed:  62.6 MB/s
 Bzip 25MB: 6.54s
 Download 100MB file: 109MB/s
 ```
+
+### PCExtreme Aurora
+
+_01/23/2017 - Agile|512MB|20GB - AMS-east - Ubuntu 16.04 LTS - [yholkamp](https://github.com/yholkamp)_
+```
+CPU model:  Common KVM processor
+Number of cores: 1
+CPU frequency:  2399.996 MHz
+Total amount of RAM: 488 MB
+Total amount of swap:  MB
+System uptime:   15:56,
+I/O speed:  397 MB/s
+Bzip 25MB: 5.47s
+Download 100MB file: 51.4MB/s
+```
