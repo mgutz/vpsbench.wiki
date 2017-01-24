@@ -28,7 +28,7 @@ Download 100MB file: 14.6MB/s
 
 ### [Fuga.io](https://fuga.io)
 
-_01/24/2017 - OpenStack c1.medium - Amsterdam - Ubuntu 16.04.1 LTS - [gawin](https://github.com/gawin)
+_01/24/2017 - OpenStack c1.medium - Amsterdam - Ubuntu 16.04.1 LTS - [gawin](https://github.com/gawin)_
 ```
 CPU model:  Intel Xeon E3-12xx v2 (Ivy Bridge)
 Number of cores: 2
