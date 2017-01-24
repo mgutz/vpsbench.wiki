@@ -26,6 +26,21 @@ Bzip 25MB: 6.28s
 Download 100MB file: 14.6MB/s
 ```
 
+### [Fuga.io](https://fuga.io)
+
+_01/24/2017 - OpenStack c1.medium - Amsterdam - Ubuntu 16.04.1 LTS - [gawin](https://github.com/gawin)
+```
+CPU model:  Intel Xeon E3-12xx v2 (Ivy Bridge)
+Number of cores: 2
+CPU frequency:  2800.000 MHz
+Total amount of RAM: 3951 MB
+Total amount of swap:  MB
+System uptime:   89 days, 4:14,
+I/O speed:  447 MB/s
+Bzip 25MB: 4.47s
+Download 100MB file: 245MB/s
+```
+
 ### [SSDnodes](https://www.ssdnodes.com/)
 
 _08/02/2016 - Startup - LEB X-Large - Canada - Ubuntu 16.04 - [illustris](https://github.com/illustris)_
