@@ -1099,6 +1099,20 @@ I/O speed:  529 MB/s
 Bzip 25MB: 6.22s
 Download 100MB file: 21.3MB/s
 ```
+
+_02/02/2017 - CX20 - Germany - Debian 8 - davidak_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-26xx (Sandy Bridge)
+Number of cores: 2
+CPU frequency:  1999.999 MHz
+Total amount of RAM: 2010 MB
+Total amount of swap: 0 MB
+System uptime:   5:40,       
+I/O speed:  403 MB/s
+Bzip 25MB: 6.68s
+Download 100MB file: 112MB/s
+```
+
 _10/29/2015 - CX30 - Germany - Debian 8 - 0xbb_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-26xx (Sandy Bridge)
