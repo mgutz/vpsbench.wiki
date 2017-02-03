@@ -1217,8 +1217,8 @@ Number of cores: 1
 CPU frequency:  2397.078 MHz
 Total amount of RAM: 1024 MB
 Total amount of swap:  MB
-System uptime:   2 days, 16:55,
-I/O speed:  61.0 MB/s
-Bzip 25MB: /dev/fd/63: line 29: /usr/bin/time: No such file or directory
-Download 100MB file: 2.52MB/s
+System uptime:   2 days, 17:04,
+I/O speed:  59.0 MB/s
+Bzip 25MB: 5.30s
+Download 100MB file: 2.50MB/s
 ```
