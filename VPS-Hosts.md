@@ -1208,9 +1208,9 @@ Bzip 25MB: 5.47s
 Download 100MB file: 51.4MB/s
 ```
 
-### Time4VPS.eu
+### [Time4VPS.eu] (https://www.time4vps.eu/)
 
-_02/02/2017 - VMPLAN - DATACENTER - OS - [fi0](https://github.com/fi0)_
+_02/02/2017 - OpenVZ S Plan 1GB RAM - Lithuania - Ubuntu 16.04 - [fi0](https://github.com/fi0)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2630 v3 @ 2.40GHz
 Number of cores: 1
