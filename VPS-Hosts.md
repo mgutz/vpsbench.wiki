@@ -1207,3 +1207,18 @@ I/O speed:  397 MB/s
 Bzip 25MB: 5.47s
 Download 100MB file: 51.4MB/s
 ```
+
+### Time4VPS.eu
+
+_02/02/2017 - VMPLAN - DATACENTER - OS - [fi0](https://github.com/fi0)_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2630 v3 @ 2.40GHz
+Number of cores: 1
+CPU frequency:  2397.078 MHz
+Total amount of RAM: 1024 MB
+Total amount of swap:  MB
+System uptime:   2 days, 16:55,
+I/O speed:  61.0 MB/s
+Bzip 25MB: /dev/fd/63: line 29: /usr/bin/time: No such file or directory
+Download 100MB file: 2.52MB/s
+```
