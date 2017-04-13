@@ -1,3 +1,46 @@
+### [OVH VPS SSD 1](https://ovh.pl/)
+
+_04/13/2017 - Cloud KVM VPS SSD 1- France - Ubuntu16.04 LTS - @pbajno
+```
+CPU model:  Intel Core Processor (Haswell, no TSX)
+Number of cores: 1
+CPU frequency:  2394.454 MHz
+Total amount of RAM: 1952 MB
+Total amount of swap:  MB
+System uptime:   15 days, 15:57,
+I/O speed:  394 MB/s
+Bzip 25MB: 5.40s
+Download 100MB file: 10.3MB/s
+
+
+### [time4vps.eu](https://billing.time4vps.eu/?affid=1532)
+
+_04/13/2017 - S VPS PLAN - Lt, Vilnus - Ubuntu16.04 LTS- @pbajno_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2630L v4 @ 1.80GHz
+Number of cores: 2
+CPU frequency:  1797.882 MHz
+Total amount of RAM: 1024 MB
+Total amount of swap:  MB
+System uptime:   29 min,
+I/O speed:  59.2 MB/s
+Bzip 25MB: 6.75s
+Download 100MB file: 32.5MB/s
+```)
+
+_04/13/2017 - VMPLAN - DATACENTER - OS - AUTHOR_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2630L v4 @ 1.80GHz
+Number of cores: 2
+CPU frequency:  1797.882 MHz
+Total amount of RAM: 1024 MB
+Total amount of swap:  MB
+System uptime:   29 min,
+I/O speed:  59.2 MB/s
+Bzip 25MB: 6.75s
+Download 100MB file: 32.5MB/s
+```
+
 ### [Google Compute Engine](https://cloud.google.com/compute/)
 
 _09/03/2016 - n1-standard-1 (10GB SSD disk) - us-central1-b - Ubuntu 16.04.1 LTS - [ZE3kr](https://github.com/ZE3kr)_
