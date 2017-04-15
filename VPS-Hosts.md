@@ -1281,6 +1281,21 @@ Bzip 25MB: 12.01s
 Download 100MB file: 104MB/s
 ```
 
+
+_04/15/2017 - OpenVZ Linux VPS - 1GB (different node) - Los Angeles - Ubuntu 16.04 - [Nixes](https://github.com/Nixes)
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1240 v5 @ 3.50GHz
+Number of cores: 2
+CPU frequency:  3504.031 MHz
+Total amount of RAM: 1024 MB
+Total amount of swap:  MB
+System uptime:   3:09,
+I/O speed:  42.4 MB/s
+Bzip 25MB: 4.52s
+Download 100MB file: 99.7MB/s
+```
+
+
 ### [RamNode](http://www.ramnode.com/)
 04/14/2017 - RamNode 128MB SVZ - Los Angeles - Ubuntu 14.04 - [Nixes](https://github.com/Nixes)
 ```
