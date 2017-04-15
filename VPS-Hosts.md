@@ -1265,3 +1265,18 @@ I/O speed:  59.0 MB/s
 Bzip 25MB: 5.30s
 Download 100MB file: 2.50MB/s
 ```
+
+### [WootHosting] (https://www.woothosting.com)
+
+_04/14/2017 - OpenVZ Linux VPS - 1GB - Los Angeles - Ubuntu 16.04 - [Nixes](https://github.com/Nixes)
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1240 v5 @ 3.50GHz
+Number of cores: 2
+CPU frequency:  3504.036 MHz
+Total amount of RAM: 1024 MB
+Total amount of swap:  MB
+System uptime:   3 min,
+I/O speed:  16.4 MB/s
+Bzip 25MB: 12.01s
+Download 100MB file: 104MB/s
+```
