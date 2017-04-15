@@ -26,7 +26,7 @@ System uptime:   29 min,
 I/O speed:  59.2 MB/s
 Bzip 25MB: 6.75s
 Download 100MB file: 32.5MB/s
-```)
+```
 
 _04/13/2017 - VMPLAN - DATACENTER - OS - AUTHOR_
 ```
