@@ -1266,7 +1266,7 @@ Bzip 25MB: 5.30s
 Download 100MB file: 2.50MB/s
 ```
 
-### [WootHosting] (https://www.woothosting.com)
+### [WootHosting](https://www.woothosting.com)
 
 _04/14/2017 - OpenVZ Linux VPS - 1GB - Los Angeles - Ubuntu 16.04 - [Nixes](https://github.com/Nixes)
 ```
