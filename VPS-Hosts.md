@@ -1280,3 +1280,16 @@ I/O speed:  16.4 MB/s
 Bzip 25MB: 12.01s
 Download 100MB file: 104MB/s
 ```
+
+04/14/2017 - RamNode 128MB SVZ - Los Angeles - Ubuntu 14.04 - [Nixes](https://github.com/Nixes)
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1240 V2 @ 3.40GHz
+Number of cores: 1
+CPU frequency:  3400.149 MHz
+Total amount of RAM: 128 MB
+Total amount of swap: 64 MB
+System uptime:   186 days, 18:40,
+I/O speed:  575 MB/s
+Bzip 25MB: 4.94s
+Download 100MB file: 67.6MB/s
+```
