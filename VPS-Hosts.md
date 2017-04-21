@@ -1310,7 +1310,7 @@ Bzip 25MB: 4.94s
 Download 100MB file: 67.6MB/s
 ```
 
-# [ByteMark](https://www.bytemark.co.uk/cloud-hosting/)
+### [ByteMark](https://www.bytemark.co.uk/cloud-hosting/)
 
 _04/21/2017 - 1 Core, 1GiB Memory, 25GiB SSD - YO1, York - Debian jessie (Symbiosis) - @tjvr
 ```
