@@ -1309,3 +1309,18 @@ I/O speed:  575 MB/s
 Bzip 25MB: 4.94s
 Download 100MB file: 67.6MB/s
 ```
+
+# [ByteMark](https://www.bytemark.co.uk/cloud-hosting/)
+
+_04/21/2017 - 1 Core, 1GiB Memory, 25GiB SSD - YO1, York - Debian jessie (Symbiosis) - @tjvr
+```
+CPU model:  QEMU Virtual CPU version 2.1.3
+Number of cores: 1
+CPU frequency:  2599.996 MHz
+Total amount of RAM: 1000 MB
+Total amount of swap: 0 MB
+System uptime:   1 day, 21:02,       
+I/O speed:  413 MB/s
+Bzip 25MB: 4.86s
+Download 100MB file: 79.6MB/s
+```
