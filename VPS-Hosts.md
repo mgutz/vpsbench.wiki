@@ -1,6 +1,20 @@
+### [ArubaCloud Cloud VPS SMALL](https://www.arubacloud.com/vps/virtual-private-server-range.aspx)
+_07/20/2017 - SMALL - GERMANY - Ubuntu 16.04 LTS - [OBDE](https://github.com/OBDE)_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2650 v3 @ 2.30GHz
+Number of cores: 1
+CPU frequency:  2299.998 MHz
+Total amount of RAM: 992 MB
+Total amount of swap:  MB
+System uptime:   14 days, 22:05,       
+I/O speed:  1.1 GB/s
+Bzip 25MB: 6.21s
+Download 100MB file: 108MB/s
+```
+
 ### [OVH VPS SSD 1](https://ovh.pl/)
 
-_04/13/2017 - Cloud KVM VPS SSD 1- France - Ubuntu16.04 LTS - @pbajno
+_04/13/2017 - Cloud KVM VPS SSD 1- France - Ubuntu16.04 LTS - @pbajno_
 ```
 CPU model:  Intel Core Processor (Haswell, no TSX)
 Number of cores: 1
