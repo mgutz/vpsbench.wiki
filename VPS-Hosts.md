@@ -306,6 +306,19 @@ Download 100MB file: 80.4MB/s
 
 ### [netcup](https://www.netcup.de/)
 
+_11/17/2017 - VPS 1000 G7 SE - Debian GNU/Linux 8 - [davidak](https://github.com/davidak)_
+```
+CPU model:  QEMU Virtual CPU version 2.5+
+Number of cores: 4
+CPU frequency:  2297.338 MHz
+Total amount of RAM: 3965 MB
+Total amount of swap: 3899 MB
+System uptime:   11 min,       
+I/O speed:  621 MB/s
+Bzip 25MB: 8.23s
+Download 100MB file: 83.0MB/s
+```
+
 _02/25/2016 - Root-Server M 6GB RAM/120GB SSD - Karlsruhe/DE - Arch Linux - klingt.net
 
 ```
