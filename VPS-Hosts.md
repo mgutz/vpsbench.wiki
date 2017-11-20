@@ -12,21 +12,6 @@ Bzip 25MB: 6.21s
 Download 100MB file: 108MB/s
 ```
 
-### [OVH VPS SSD 1](https://ovh.pl/)
-
-_04/13/2017 - Cloud KVM VPS SSD 1- France - Ubuntu16.04 LTS - @pbajno_
-```
-CPU model:  Intel Core Processor (Haswell, no TSX)
-Number of cores: 1
-CPU frequency:  2394.454 MHz
-Total amount of RAM: 1952 MB
-Total amount of swap:  MB
-System uptime:   15 days, 15:57,
-I/O speed:  394 MB/s
-Bzip 25MB: 5.40s
-Download 100MB file: 10.3MB/s
-```
-
 ### [time4vps.eu](https://billing.time4vps.eu/?affid=1532)
 
 _04/13/2017 - S VPS PLAN - Lt, Vilnus - Ubuntu16.04 LTS- @pbajno_
@@ -158,7 +143,20 @@ Download 100MB file: 93.0MB/s
 
 ### [OVH](https://www.ovh.com/)
 
-_04/07/2016 - Enterprise SP-64 - 64G E5-1630v3 Server - CA- Debian 8.4 - [pi0] (https://github.com/pi0)_
+_04/13/2017 - Cloud KVM VPS SSD 1- France - Ubuntu16.04 LTS - @pbajno_
+```
+CPU model:  Intel Core Processor (Haswell, no TSX)
+Number of cores: 1
+CPU frequency:  2394.454 MHz
+Total amount of RAM: 1952 MB
+Total amount of swap:  MB
+System uptime:   15 days, 15:57,
+I/O speed:  394 MB/s
+Bzip 25MB: 5.40s
+Download 100MB file: 10.3MB/s
+```
+
+_04/07/2016 - Enterprise SP-64 - 64G E5-1630v3 Server - CA- Debian 8.4 - [pi0](https://github.com/pi0)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-1630 v3 @ 3.70GHz
 Number of cores: 8
@@ -210,8 +208,9 @@ Bzip 25MB: 8.58s
 Download 100MB file: 15.1MB/s
 ```
 
-### [ChicagoVPS] (https://Chicagovps.net)
-_04/05/2016 - Smart Dedicated SSD - NYC- Debian 8 - [pi0] (https://github.com/pi0)
+### [ChicagoVPS](https://Chicagovps.net)
+
+_04/05/2016 - Smart Dedicated SSD - NYC- Debian 8 - [pi0](https://github.com/pi0)_
 ```
 CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
 Number of cores: 2
@@ -223,7 +222,6 @@ I/O speed:  286 MB/s
 Bzip 25MB: 3.46s
 Download 100MB file: 30.7MB/s
 ```
-
 
 ### [HostUS](https://www.hostus.us/)
 _04/01/2016 - VMPLAN - DATACENTER - OS - AUTHOR_
@@ -265,7 +263,8 @@ I/O speed:  153 MB/s
 Bzip 25MB: 10.17s
 Download 100MB file: 106MB/s
 ```
-_04/16/2016 - VC1S - Paris, France - x86_64-debian-jessie-2016-03-16_17:04 - tux-00
+
+_04/16/2016 - VC1S - Paris, France - x86_64-debian-jessie-2016-03-16_17:04 - tux-00_
 ```
 CPU model:  Intel(R) Atom(TM) CPU  C2750  @ 2.40GHz
 Number of cores: 2
@@ -319,8 +318,7 @@ Bzip 25MB: 8.23s
 Download 100MB file: 83.0MB/s
 ```
 
-_02/25/2016 - Root-Server M 6GB RAM/120GB SSD - Karlsruhe/DE - Arch Linux - klingt.net
-
+_02/25/2016 - Root-Server M 6GB RAM/120GB SSD - Karlsruhe/DE - Arch Linux - klingt.net_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz
 Number of cores: 2
@@ -332,8 +330,6 @@ I/O speed:  1.6 GB/s
 Bzip 25MB: 5.56s
 Download 100MB file: 81.8MB/s
 ```
-
-### [netcup](https://www.netcup.de/)
 
 _02/02/2016 - Root-Server M SSD v6a2 12M - Ubuntu 14.04 - [davidak](https://github.com/davidak)_
 ```
@@ -348,8 +344,6 @@ Bzip 25MB: 8.43s
 Download 100MB file: 46,2MB/s
 ```
 
-### [netcup](https://www.netcup.de/)
-
 _2016-10-05 - Root-Server M SSD v6a2 6M - Debian GNU/Linux 8 - [n1trux](https://github.com/n1trux)_
 ```
 CPU model:  QEMU Virtual CPU version 1.1.2
@@ -363,7 +357,8 @@ Bzip 25MB: 9.29s
 Download 100MB file: 60.6MB/s
 ```
 
-### [CONTABO](https://contabo.com) 
+### [CONTABO](https://contabo.com)
+
 _01/17/2016 - VPS M SSD - Nuremberg, Germany - Debian 8 - oriste_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz
@@ -378,9 +373,9 @@ Download 100MB file: 12.0MB/s
 ```
 
 ### [Ytalk.us](http://ytalk.us)
+
 _08/30/2014 - VPS 1gbit - France - Debian 7.6 - toysareforboys_
  Using [THIS](http://freevps.us/downloads/bench.sh) script:
-
 ```
 CPU model :  Intel(R) Xeon(R) CPU E31220 @ 3.10GHz
 Number of cores : 4
@@ -402,6 +397,7 @@ I/O speed :  1.3 GB/s
 ```
 
 ### [WeLoveServers](http://www.weloveservers.net)
+
 _08/19/2014 - LEB 1GB - Orlando - Ubuntu 12.04 - fdiazsav_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E3-1270 V2 @ 3.50GHz
@@ -483,7 +479,8 @@ I/O speed:  22.1 MB/s
 Bzip 25MB: 7.86s
 Download 100MB file: 29.8MB/s
 ```
-_01/20/2015 - t2.small - EU-West (Ireland) - Ubuntu 14.04 64-bit - hansjorg
+
+_01/20/2015 - t2.small - EU-West (Ireland) - Ubuntu 14.04 64-bit - hansjorg_
 ```
 CPU model: Intel(R) Xeon(R) CPU E5-2670 v2 @ 2.50GHz
 Number of cores: 1
@@ -496,7 +493,7 @@ Bzip 25MB: 4.59s
 Download 100MB file: 31.1MB/s
 ```
 
-_01/20/2015 - t2.medium - EU-West (Ireland) - Ubuntu 14.04 64-bit - hansjorg
+_01/20/2015 - t2.medium - EU-West (Ireland) - Ubuntu 14.04 64-bit - hansjorg_
 ```
 CPU model: Intel(R) Xeon(R) CPU E5-2670 v2 @ 2.50GHz
 Number of cores: 2
@@ -524,7 +521,6 @@ Bzip 25MB: 11.91s
 Download 100MB file: 7.89MB/s
 ```
 
-
 _02/11/2016 - 4 Core 2 GB RAM 40 GB SSD - DC2 - Ubuntu 14.04.3 - [davidak](https://github.com/davidak)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU           E7450  @ 2.40GHz
@@ -551,7 +547,7 @@ Bzip 25MB: 17.96s
 Download 100MB file: 4.78MB/s
 ```
 
-_07/18/2014 - BigDog1 - ? - Centos 6.5 x64 - nerdzeu
+_07/18/2014 - BigDog1 - ? - Centos 6.5 x64 - nerdzeu_
 ```
 CPU model:  Intel(R) Xeon(R) CPU           L5520  @ 2.27GHz
 Number of cores: 4
@@ -656,7 +652,7 @@ Bzip 25MB: 15.95s
 Download 100MB file: 17.8MB/s
 ```
 
-_02/14/2015 - 1GB - NYC 3 - Debian 7 - cprompt
+_02/14/2015 - 1GB - NYC 3 - Debian 7 - cprompt_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz
 Number of cores: 1
@@ -710,8 +706,7 @@ Download 100MB file: 22.0 MB/s
 
 ### [Linode](http://linode.com)
 
-
-_04/19/2014 - 2048MB - Fremont CA - Debian 7.4 64-bit - scottlinux
+_04/19/2014 - 2048MB - Fremont CA - Debian 7.4 64-bit - scottlinux_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
 Number of cores: 2
@@ -736,7 +731,6 @@ I/O speed:  80.3 MB/s
 Bzip 25MB: 15.83s
 ```
 
-
 _01/22/2014 - 1024MB - Fremont CA - Ubuntu 12.04 64-bit - chathuraw_
 ```
 CPU model:  Intel(R) Xeon(R) CPU           L5520  @ 2.27GHz
@@ -749,7 +743,6 @@ I/O speed:  73.9 MB/s
 Bzip 25MB: 8.40s
 Download 100MB file: 51.6MB/s
 ```
-
 
 _02/19/2015 - 1024MB - Tokyo JP - Debian 7.8 x86_64 - zlm2012_
 ```
@@ -884,7 +877,7 @@ I/O speed:  20.6 MB/s
 Bzip 25MB: 9.74s
 ```
 
-### [VPSCheap] (http://vpscheap.net/)
+### [VPSCheap](http://vpscheap.net/)
 
 _2013/02/14 - OpenVZ 768MB - Ubuntu 12.04.2 LTS - zam89_
 ```
@@ -899,7 +892,7 @@ Bzip 25MB: 0:07.96S
 Download 100MB file: 3.37MB/s
 ```
 
-### [Audefy] (https://my.audefy.com/cart.php?a=confproduct&i=0)
+### [Audefy](https://my.audefy.com/cart.php?a=confproduct&i=0)
 
 _02/25/2013 - Audefy Xen VPS Red - Arch Linux i686 - nponeccop_
 ```
@@ -914,7 +907,8 @@ Bzip 25MB: 8.65s
 Download 100MB file: 20.7MB/s
 ```
 
-### [NodeDeploy] (https://nodedeploy.com/clients/cart.php?a=add&pid=6)
+### [NodeDeploy](https://nodedeploy.com/clients/cart.php?a=add&pid=6)
+
 _05/31/2013 - OpenVZ 512MB - Ubuntu 12.04.2 LTS - zam89_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E3-1230 V2 @ 3.30GHz
@@ -928,7 +922,8 @@ Bzip 25MB: 6.06s
 Download 100MB file: 76.6MB/s
 ```
 
-### [VPSRoom] (http://www.vpsroom.com/)
+### [VPSRoom](http://www.vpsroom.com/)
+
 _2013/06/05 - Linux VPS/VDS Basic Plan - Ubuntu 12.04.2 LTS - zam89_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5310  @ 1.60GHz
@@ -942,7 +937,8 @@ Bzip 25MB: 18.38s
 Download 100MB file: 891KB/s
 ```
 
-### [PaulVPS] (http://www.paulvps.com/)
+### [PaulVPS](http://www.paulvps.com/)
+
 _11/27/2013 - Dove 512M - ArchLinux i686 - nponeccop_
 ```
 CPU model:  Intel(R) Core(TM) i7-3770 CPU @ 3.40GHz
@@ -956,7 +952,8 @@ Bzip 25MB: 5.01s
 Download 100MB file: 8.66MB/s
 ```
 
-### [CloudVPS] (http://www.cloudvps.nl//)
+### [CloudVPS](http://www.cloudvps.nl/)
+
 _12/28/2013 - VPS3 - Equinix (Amsterdam) - Ubuntu 10.04 - Nozzzie_
 ```
 CPU model:  Xen Virtual CPU
@@ -970,7 +967,8 @@ Bzip 25MB: 1.18s
 Download 100MB file: 47.5MB/s
 ```
 
-### [BlueVM] (https://bluevm.com/)
+### [BlueVM](https://bluevm.com/)
+
 _01/01/2014 - BLUE2 - Chicago, Illinois - Debian 7 (32 bit) - joshluongo_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E3-1240 v3 @ 3.40GHz
@@ -984,8 +982,8 @@ Bzip 25MB: 6.71s
 Download 100MB file: 59.6MB/s
 ```
 
+### [BuyVM](http://buyvm.net/)
 
-### [BuyVM] (http://buyvm.net/)
 _01/22/2014 - LV BuyVM-128MB - Las Vegas, Nevada - Ubuntu 12.04 (x64) - chathuraw_
 ```
 CPU model:  Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz
@@ -999,7 +997,8 @@ Bzip 25MB: 9.87s
 Download 100MB file: 29.0MB/s
 ```
 
-### [HostUS] (http://hostus.us/)
+### [HostUS](http://hostus.us/)
+
 _01/22/2014 - OVZ2 - Atlanta, GA, Ubuntu 12.04 (x64) - chathuraw_
 ```
 CPU model:  Intel(R) Xeon(R) CPU           L5639  @ 2.13GHz
@@ -1013,7 +1012,8 @@ Bzip 25MB: 8.59s
 Download 100MB file: 77.0MB/s
 ```
 
-### [Mihosnet] (http://www.mihosnet.nl/)
+### [Mihosnet](http://www.mihosnet.nl/)
+
 _10/25/2014 - 2GB/2proc - Amsterdam - Ubuntu 12.04 (x64) - hongaar_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2620 v2 @ 2.10GHz
@@ -1027,8 +1027,9 @@ Bzip 25MB: 6.49s
 Download 100MB file: 9.51MB/s
 ```
 
-### [Host1Plus] (http://www.host1plus.com/)
-11/27/2014 - 256MB/1core - Brazil - Ubuntu 12.04 (x64) - joubertredrat
+### [Host1Plus](http://www.host1plus.com/)
+
+_11/27/2014 - 256MB/1core - Brazil - Ubuntu 12.04 (x64) - joubertredrat_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2440 0 @ 2.40GHz
 Number of cores: 1
@@ -1039,12 +1040,11 @@ System uptime:   13 days, 1:02,
 I/O speed:  333 MB/s
 Bzip 25MB: 17.30s
 Download 100MB file: 5,97MB/s
-
 ```
 
+### [Waveride (Edis)](http://www.waveride.at/)
 
-### [Waveride (Edis)] (http://www.waveride.at/)
-01/20/2015 - AMS-NL-MEGA-12GB - Amsterdam - Ubuntu 14.04 64bit - hansjorg
+_01/20/2015 - AMS-NL-MEGA-12GB - Amsterdam - Ubuntu 14.04 64bit - hansjorg_
 ```
 CPU model: Intel(R) Xeon(R) CPU E5649 @ 2.53GHz
 Number of cores: 4
@@ -1057,7 +1057,7 @@ Bzip 25MB: 6.70s
 Download 100MB file: 51,1MB/s
 ```
 
-### [Hosthatch] (https://hosthatch.com/)
+### [Hosthatch](https://hosthatch.com/)
 
 _01/21/2015 - KVM-SSD #2 - Stockholm, SE - Ubuntu 14.04 x86_64 - Svedin_
 ```
@@ -1085,7 +1085,7 @@ Bzip 25MB: 7.51s
 Download 100MB file: 56.4MB/s
 ```
 
-### [ABLENET] (http://www.ablenet.jp/vps/)
+### [ABLENET](http://www.ablenet.jp/vps/)
 
 _02/19/2015 - V1 - Osaka, Japan - Debian 7.8 x86_64 - zlm2012_
 ```
@@ -1101,6 +1101,7 @@ Download 100MB file: 28.2MB/s
 ```
 
 ### [Vultr](https://www.vultr.com/pricing/)
+
 _06/17/2015 - 768mb ram - NJ - Ubuntu 14.04 x64  - fkumro_
 ```
 CPU model:  Vultr Virtual CPU 2
@@ -1115,6 +1116,7 @@ Download 100MB file: 89.3MB/s
 ```
 
 ### [DigitalOcean](https://www.digitalocean.com/pricing)
+
 _08/07/2015 - 512MB - SG1 - Debian 8.1 - jembit_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz
@@ -1129,6 +1131,7 @@ Download 100MB file: 20.3MB/s
 ```
 
 ### [Profvds](https://profvds.com)
+
 _09/16/2015 - 512VDS - SPB - CentOS 6 - bytestore_
 ```
 CPU model:  AMD FX(tm)-4170 Quad-Core Processor
@@ -1143,6 +1146,7 @@ Download 100MB file: 8.29MB/s
 ```
 
 ### [e2enetworks](https://www.e2enetworks.com/)
+
 _09/23/2015 - VPS-SSD-A-S - Noida, India - Ubuntu 14.04 - rahul286_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E3-1231 v3 @ 3.40GHz
@@ -1157,6 +1161,7 @@ Download 100MB file: 9.51MB/s
 ```
 
 ### [Hetzner](https://www.hetzner.de/)
+
 _12/03/2015 - CX10 - Germany - Debian 8 - tigarsys_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-26xx (Sandy Bridge)
@@ -1170,7 +1175,7 @@ Bzip 25MB: 6.22s
 Download 100MB file: 21.3MB/s
 ```
 
-_02/02/2017 - CX20 - Germany - Debian 8 - davidak_
+_02/02/2017 - CX20 - Germany - Debian 8 - [davidak](https://github.com/davidak)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-26xx (Sandy Bridge)
 Number of cores: 2
@@ -1195,6 +1200,7 @@ I/O speed:  514 MB/s
 Bzip 25MB: 9.81s
 Download 100MB file: 45.2MB/s
 ```
+
 _10/29/2015 - VX11 - Germany - Debian 8 - 0xbb_
 ```
 CPU model:  Intel(R) Core(TM)2 Duo CPU     T7700  @ 2.40GHz
@@ -1207,6 +1213,7 @@ I/O speed:  58.9 MB/s
 Bzip 25MB: 4.27s
 Download 100MB file: 10.3MB/s
 ```
+
 _12/03/2015 - VQ7 - Germany - Debian 6 - tigarsys_
 ```
 CPU model:  QEMU Virtual CPU version 1.0
@@ -1221,6 +1228,7 @@ Download 100MB file: 9.46MB/s
 ```
 
 ### [BinaryLane](https://www.binarylane.com.au/)
+
 _01/25/2016 - BinaryLane - Sydney, Australia - Ubuntu 14.4 LTS - bbabich_
 ```
 CPU model:  Common KVM processor
@@ -1234,8 +1242,9 @@ Bzip 25MB: 6.22s
 Download 100MB file: 7.82MB/s
 ```
 
-### [Virtual Machine Solutions] (https://virmach.com/manage/cart.php?gid=1)
-19/09/2016 - Budget+ - Frankfurt, Germany- Ubuntu 14.04 x86 - [Baton34] (https://github.com/Baton34)
+### [Virtual Machine Solutions](https://virmach.com/manage/cart.php?gid=1)
+
+_19/09/2016 - Budget+ - Frankfurt, Germany- Ubuntu 14.04 x86 - [Baton34] (https://github.com/Baton34)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2620 v4 @ 2.10GHz
 Number of cores: 1
@@ -1295,7 +1304,7 @@ Download 100MB file: 2.50MB/s
 
 ### [WootHosting](https://www.woothosting.com)
 
-_04/14/2017 - OpenVZ Linux VPS - 1GB - Los Angeles - Ubuntu 16.04 - [Nixes](https://github.com/Nixes)
+_04/14/2017 - OpenVZ Linux VPS - 1GB - Los Angeles - Ubuntu 16.04 - [Nixes](https://github.com/Nixes)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E3-1240 v5 @ 3.50GHz
 Number of cores: 2
@@ -1308,8 +1317,7 @@ Bzip 25MB: 12.01s
 Download 100MB file: 104MB/s
 ```
 
-
-_04/15/2017 - OpenVZ Linux VPS - 1GB (different node) - Los Angeles - Ubuntu 16.04 - [Nixes](https://github.com/Nixes)
+_04/15/2017 - OpenVZ Linux VPS - 1GB (different node) - Los Angeles - Ubuntu 16.04 - [Nixes](https://github.com/Nixes)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E3-1240 v5 @ 3.50GHz
 Number of cores: 2
@@ -1322,9 +1330,9 @@ Bzip 25MB: 4.52s
 Download 100MB file: 99.7MB/s
 ```
 
-
 ### [RamNode](http://www.ramnode.com/)
-04/14/2017 - RamNode 128MB SVZ - Los Angeles - Ubuntu 14.04 - [Nixes](https://github.com/Nixes)
+
+_04/14/2017 - RamNode 128MB SVZ - Los Angeles - Ubuntu 14.04 - [Nixes](https://github.com/Nixes)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E3-1240 V2 @ 3.40GHz
 Number of cores: 1
@@ -1339,7 +1347,7 @@ Download 100MB file: 67.6MB/s
 
 ### [ByteMark](https://www.bytemark.co.uk/cloud-hosting/)
 
-_04/21/2017 - 1 Core, 1GiB Memory, 25GiB SSD - YO1, York - Debian jessie (Symbiosis) - @tjvr
+_04/21/2017 - 1 Core, 1GiB Memory, 25GiB SSD - YO1, York - Debian jessie (Symbiosis) - @tjvr_
 ```
 CPU model:  QEMU Virtual CPU version 2.1.3
 Number of cores: 1
