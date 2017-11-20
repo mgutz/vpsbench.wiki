@@ -1244,7 +1244,7 @@ Download 100MB file: 7.82MB/s
 
 ### [Virtual Machine Solutions](https://virmach.com/manage/cart.php?gid=1)
 
-_19/09/2016 - Budget+ - Frankfurt, Germany- Ubuntu 14.04 x86 - [Baton34] (https://github.com/Baton34)_
+_19/09/2016 - Budget+ - Frankfurt, Germany- Ubuntu 14.04 x86 - [Baton34](https://github.com/Baton34)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2620 v4 @ 2.10GHz
 Number of cores: 1
@@ -1259,7 +1259,7 @@ Download 100MB file: 61,5MB/s
 
 ### Networking4all
 
-_09/30/2016 - VPS2 - GlobalSwitch - Debian 8 - [binaryfigments] (https://github.com/binaryfigments)_
+_09/30/2016 - VPS2 - GlobalSwitch - Debian 8 - [binaryfigments](https://github.com/binaryfigments)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU           E5640  @ 2.67GHz
 Number of cores: 2
@@ -1287,7 +1287,7 @@ Bzip 25MB: 5.47s
 Download 100MB file: 51.4MB/s
 ```
 
-### [Time4VPS.eu] (https://www.time4vps.eu/)
+### [Time4VPS.eu](https://www.time4vps.eu/)
 
 _02/02/2017 - OpenVZ S Plan 1GB RAM - Lithuania - Ubuntu 16.04 - [fi0](https://github.com/fi0)_
 ```
