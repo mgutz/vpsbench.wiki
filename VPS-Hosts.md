@@ -1,3 +1,17 @@
+### [ServerCheap.net](https://servercheap.net/vps-pricing.html)
+_01/16/2018 - ProVM 2 - Chicago - CentOS 7.0 - AUTHOR_
+```
+CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
+Number of cores: 4
+CPU frequency:  2699.998 MHz
+Total amount of RAM: 3790 MB
+Total amount of swap:  MB
+System uptime:   5 days, 22:54,
+I/O speed:  195 MB/s
+Bzip 25MB: 6.04s
+Download 100MB file:
+```
+
 ### [Contabo VPS M SSD](https://contabo.com/?show=configurator&vserver_id=193)
 _01/07/2018 - VPS M SSD - Germany - Ubuntu 16.04 LTS - AUTHOR_
 ```
