@@ -1255,6 +1255,20 @@ Bzip 25MB: 3.68s
 Download 100MB file: 9.46MB/s
 ```
 
+_02/05/2018 - CX11 - DC3 Nuremberg - Debian 9.3 - glogiotatidis_
+```
+CPU model:  Intel Xeon Processor (Skylake, IBRS)
+Number of cores: 1
+CPU frequency:  2100.000 MHz
+Total amount of RAM: 1956 MB
+Total amount of swap:  MB
+System uptime:   4 min,       
+I/O speed:  205 MB/s
+Bzip 25MB: 3.84s
+Download 100MB file: 99.8MB/s
+```
+
+
 ### [BinaryLane](https://www.binarylane.com.au/)
 
 _01/25/2016 - BinaryLane - Sydney, Australia - Ubuntu 14.4 LTS - bbabich_
