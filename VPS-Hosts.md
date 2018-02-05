@@ -1112,6 +1112,20 @@ I/O speed:  39.6 MB/s
 Bzip 25MB: 7.51s
 Download 100MB file: 56.4MB/s
 ```
+_02/05/2018 - KVM Storage 250 - Amsterdam - Debian 9 - glogiotatidis_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz
+Number of cores: 1
+CPU frequency:  2399.900 MHz
+Total amount of RAM: 492 MB
+Total amount of swap:  MB
+System uptime:   6 min,       
+I/O speed:  155 MB/s
+Bzip 25MB: 12.50s
+Download 100MB file: 65.5MB/s
+```
+
+
 
 ### [ABLENET](http://www.ablenet.jp/vps/)
 
