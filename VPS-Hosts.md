@@ -261,6 +261,18 @@ Download 100MB file: 10.4MB/s
 
 ### [Scaleway](https://www.scaleway.com/)
 
+_04/09/2018 - VC1S - Paris, France - Debian 9 (Strech) - @geonanorch_
+```
+CPU model:  Intel(R) Atom(TM) CPU C3955 @ 2.10GHz
+Number of cores: 2
+CPU frequency:  2100.000 MHz
+Total amount of RAM: 2001 MB
+Total amount of swap:  MB
+System uptime:   5:39,
+I/O speed:  294 MB/s
+Bzip 25MB: 7.25s
+Download 100MB file: 95.0MB/s
+
 _09/18/2016 - VC1L - Paris, France - x86_64 debian jessie - @glogiotatidis_
 ```
 CPU model:  Intel(R) Atom(TM) CPU  C2750  @ 2.40GHz
