@@ -12,20 +12,6 @@ Bzip 25MB: 6.04s
 Download 100MB file:
 ```
 
-### [Contabo VPS M SSD](https://contabo.com/?show=configurator&vserver_id=193)
-_01/07/2018 - VPS M SSD - Germany - Ubuntu 16.04 LTS - AUTHOR_
-```
-CPU model:  Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz
-Number of cores: 4
-CPU frequency:  2399.992 MHz
-Total amount of RAM: 12015 MB
-Total amount of swap:  MB
-System uptime:   8 min,
-I/O speed:  87.2 MB/s
-Bzip 25MB: 8.37s
-Download 100MB file: 11.6MB/s
-```
-
 ### [ArubaCloud Cloud VPS SMALL](https://www.arubacloud.com/vps/virtual-private-server-range.aspx)
 _07/20/2017 - SMALL - GERMANY - Ubuntu 16.04 LTS - [OBDE](https://github.com/OBDE)_
 ```
@@ -386,6 +372,19 @@ Download 100MB file: 60.6MB/s
 ```
 
 ### [CONTABO](https://contabo.com)
+
+_01/07/2018 - VPS M SSD - Germany - Ubuntu 16.04 LTS - AUTHOR_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz
+Number of cores: 4
+CPU frequency:  2399.992 MHz
+Total amount of RAM: 12015 MB
+Total amount of swap:  MB
+System uptime:   8 min,
+I/O speed:  87.2 MB/s
+Bzip 25MB: 8.37s
+Download 100MB file: 11.6MB/s
+```
 
 _01/17/2016 - VPS M SSD - Nuremberg, Germany - Debian 8 - oriste_
 ```
