@@ -1,3 +1,10 @@
+## CONVENTIONS ##
+(conventions added April 2018)
+* providers sorted alphabetically (TODO !)
+* for each provider, most recent benchmark on top
+* US date format as per script: MM/DD/YYYY
+
+
 ### [ServerCheap.net](https://servercheap.net/vps-pricing.html)
 _01/16/2018 - ProVM 2 - Chicago - CentOS 7.0 - AUTHOR_
 ```
@@ -129,7 +136,7 @@ Download 100MB file: 5.42MB/s
 
 ### [TransIP BladeVPS](https://www.transip.eu/)
 
-_2016/09/29 - PureSSD X1 - Amsterdam, NL - Ubuntu 16.04 LTS - [yholkamp](https://github.com/yholkamp)_
+_09/29/2016 - PureSSD X1 - Amsterdam, NL - Ubuntu 16.04 LTS - [yholkamp](https://github.com/yholkamp)_
 ```
 CPU model:  Westmere E56xx/L56xx/X56xx (Nehalem-C)
 Number of cores: 1
@@ -209,7 +216,7 @@ Bzip 25MB: 4.01s
 Download 100MB file: 11.0MB/s
 ```
 
-_2015-11-28 - Classic 1024MB - Roubaix, FR - Ubuntu Server 14.04 x86_64 - [lcafaro](https://github.com/lcafaro)_
+_11/28/2015 - Classic 1024MB - Roubaix, FR - Ubuntu Server 14.04 x86_64 - [lcafaro](https://github.com/lcafaro)_
 ```
 CPU model:  AMD Opteron(tm) Processor 4386                 
 Number of cores: 1
@@ -250,32 +257,21 @@ I/O speed:  121 MB/s
 Bzip 25MB: 11.54s
 Download 100MB file: 10.4MB/s
 ```
+
+
 ### [Scaleway](https://www.scaleway.com/)
 
-_04/01/2016 - C1 - Paris, France - armv7l-ubuntu-trusty-2016-03-17_16:43 - Marvin Roger_
+_09/18/2016 - VC1L - Paris, France - x86_64 debian jessie - @glogiotatidis_
 ```
-CPU model:
-Number of cores:
-CPU frequency:  MHz
-Total amount of RAM: 2023 MB
-Total amount of swap: 0 MB
-System uptime:   6 min,
-I/O speed:  111 MB/s
-Bzip 25MB: 29.10s
-Download 100MB file: 75.2MB/s
-```
-
-_04/09/2016 - C2S - Paris, France - x86_64-debian-jessie-2016-03-16_17:04 - [jmelett](https://github.com/jmelett)_
-```
-CPU model:  Intel(R) Atom(TM) CPU  C2550  @ 2.40GHz
-Number of cores: 4
+CPU model:  Intel(R) Atom(TM) CPU  C2750  @ 2.40GHz
+Number of cores: 6
 CPU frequency:  2393.902 MHz
-Total amount of RAM: 7940 MB
-Total amount of swap: 0 MB
-System uptime:   6 min,
-I/O speed:  153 MB/s
-Bzip 25MB: 10.17s
-Download 100MB file: 106MB/s
+Total amount of RAM: 7977 MB
+Total amount of swap: 511 MB
+System uptime:   155 days, 20:53,       
+I/O speed:  165 MB/s
+Bzip 25MB: 12.67s
+Download 100MB file: 80.4MB/s
 ```
 
 _04/16/2016 - VC1S - Paris, France - x86_64-debian-jessie-2016-03-16_17:04 - tux-00_
@@ -291,6 +287,32 @@ Bzip 25MB: 11.93s
 Download 100MB file: 71.0MB/s
 ```
 
+_04/09/2016 - C2S - Paris, France - x86_64-debian-jessie-2016-03-16_17:04 - [jmelett](https://github.com/jmelett)_
+```
+CPU model:  Intel(R) Atom(TM) CPU  C2550  @ 2.40GHz
+Number of cores: 4
+CPU frequency:  2393.902 MHz
+Total amount of RAM: 7940 MB
+Total amount of swap: 0 MB
+System uptime:   6 min,
+I/O speed:  153 MB/s
+Bzip 25MB: 10.17s
+Download 100MB file: 106MB/s
+```
+
+_04/01/2016 - C1 - Paris, France - armv7l-ubuntu-trusty-2016-03-17_16:43 - Marvin Roger_
+```
+CPU model:
+Number of cores:
+CPU frequency:  MHz
+Total amount of RAM: 2023 MB
+Total amount of swap: 0 MB
+System uptime:   6 min,
+I/O speed:  111 MB/s
+Bzip 25MB: 29.10s
+Download 100MB file: 75.2MB/s
+```
+
 _04/01/2016 - VC1S - Paris, France - x86_64-ubuntu-trusty-2016-03-17_16:41 - Marvin Roger_
 ```
 CPU model:  Intel(R) Atom(TM) CPU  C2750  @ 2.40GHz
@@ -302,19 +324,6 @@ System uptime:   1 min,
 I/O speed:  76.8 MB/s
 Bzip 25MB: 12.11s
 Download 100MB file: 73.3MB/s
-```
-
-_09/18/2016 - VC1L - Paris, France - x86_64 debian jessie - @glogiotatidis_
-```
-CPU model:  Intel(R) Atom(TM) CPU  C2750  @ 2.40GHz
-Number of cores: 6
-CPU frequency:  2393.902 MHz
-Total amount of RAM: 7977 MB
-Total amount of swap: 511 MB
-System uptime:   155 days, 20:53,       
-I/O speed:  165 MB/s
-Bzip 25MB: 12.67s
-Download 100MB file: 80.4MB/s
 ```
 
 ### [netcup](https://www.netcup.de/)
@@ -330,6 +339,19 @@ System uptime:   11 min,
 I/O speed:  621 MB/s
 Bzip 25MB: 8.23s
 Download 100MB file: 83.0MB/s
+```
+
+_10/05/2016 - Root-Server M SSD v6a2 6M - Debian GNU/Linux 8 - [n1trux](https://github.com/n1trux)_
+```
+CPU model:  QEMU Virtual CPU version 1.1.2
+Number of cores: 2
+CPU frequency:  1995.189 MHz
+Total amount of RAM: 5983 MB
+Total amount of swap: 1806 MB
+System uptime:   185 days, 19:26,       
+I/O speed:  315 MB/s
+Bzip 25MB: 9.29s
+Download 100MB file: 60.6MB/s
 ```
 
 _02/25/2016 - Root-Server M 6GB RAM/120GB SSD - Karlsruhe/DE - Arch Linux - klingt.net_
@@ -358,20 +380,20 @@ Bzip 25MB: 8.43s
 Download 100MB file: 46,2MB/s
 ```
 
-_2016-10-05 - Root-Server M SSD v6a2 6M - Debian GNU/Linux 8 - [n1trux](https://github.com/n1trux)_
-```
-CPU model:  QEMU Virtual CPU version 1.1.2
-Number of cores: 2
-CPU frequency:  1995.189 MHz
-Total amount of RAM: 5983 MB
-Total amount of swap: 1806 MB
-System uptime:   185 days, 19:26,       
-I/O speed:  315 MB/s
-Bzip 25MB: 9.29s
-Download 100MB file: 60.6MB/s
-```
-
 ### [CONTABO](https://contabo.com)
+
+_04/09/2018 - VPS M - Munich, Germany - Debian 9 - @geonanorch
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz
+Number of cores: 2
+CPU frequency:  2399.996 MHz
+Total amount of RAM: 5971 MB
+Total amount of swap:  MB
+System uptime:   24 days, 20:15,
+I/O speed:  88.9 MB/s
+Bzip 25MB: 5.90s
+Download 100MB file: 11.9MB/s
+```
 
 _01/07/2018 - VPS M SSD - Germany - Ubuntu 16.04 LTS - AUTHOR_
 ```
@@ -455,7 +477,7 @@ Download 100MB file: 39.9MB/s
 
 ### Localhost
 
-_2013/02/02 - VMware 9 - Samsung 830 SSD - Ubuntu 12.04 32-bit - mgutz_
+_02/02/2013 - VMware 9 - Samsung 830 SSD - Ubuntu 12.04 32-bit - mgutz_
 ```
 CPU model:  Intel(R) Core(TM) i7-3770 CPU @ 3.40GHz
 Number of cores: 4
@@ -482,31 +504,6 @@ Download 100MB file: 6.44MB/s
 
 ### [Amazon EC2](http://aws.amazon.com/)
 
-_2013/02/02 - t1.micro - Ubuntu 12.04 32-bit - mgutz_
-```
-CPU model:  Intel(R) Xeon(R) CPU           E5430  @ 2.66GHz
-Number of cores: 1
-CPU frequency:  2659.998 MHz
-Total amount of RAM: 595 MB
-Total amount of swap: 0 MB
-System uptime:   14 min,       
-I/O speed:  32.8 MB/s
-Bzip 25MB: 11.84s
-```
-
-_01/22/2014 - m2.medium - US-West-2 (Oregon) - Ubuntu 12.04 64-bit - chathuraw_
-```
-CPU model:  Intel(R) Xeon(R) CPU E5-2650 0 @ 2.00GHz
-Number of cores: 1
-CPU frequency:  1799.999 MHz
-Total amount of RAM: 3750 MB
-Total amount of swap: 0 MB
-System uptime:   89 days, 8:35,       
-I/O speed:  22.1 MB/s
-Bzip 25MB: 7.86s
-Download 100MB file: 29.8MB/s
-```
-
 _01/20/2015 - t2.small - EU-West (Ireland) - Ubuntu 14.04 64-bit - hansjorg_
 ```
 CPU model: Intel(R) Xeon(R) CPU E5-2670 v2 @ 2.50GHz
@@ -532,6 +529,32 @@ I/O speed: 57.1 MB/s
 Bzip 25MB: 4.37s
 Download 100MB file: 9.48MB/s
 ```
+
+_01/22/2014 - m2.medium - US-West-2 (Oregon) - Ubuntu 12.04 64-bit - chathuraw_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2650 0 @ 2.00GHz
+Number of cores: 1
+CPU frequency:  1799.999 MHz
+Total amount of RAM: 3750 MB
+Total amount of swap: 0 MB
+System uptime:   89 days, 8:35,       
+I/O speed:  22.1 MB/s
+Bzip 25MB: 7.86s
+Download 100MB file: 29.8MB/s
+```
+
+_02/02/2013 - t1.micro - Ubuntu 12.04 32-bit - mgutz_
+```
+CPU model:  Intel(R) Xeon(R) CPU           E5430  @ 2.66GHz
+Number of cores: 1
+CPU frequency:  2659.998 MHz
+Total amount of RAM: 595 MB
+Total amount of swap: 0 MB
+System uptime:   14 min,       
+I/O speed:  32.8 MB/s
+Bzip 25MB: 11.84s
+```
+
 
 ### [CloudAtCost](https://www.cloudatcost.com/)
 
@@ -628,57 +651,6 @@ Bzip 25MB: 6.43s
 Download 100MB file: 73.6MB/s
 ```
 
-_05/01/2014 - 2048MB - NY1 - CentOS 6.5 x64 - theyak_
-```
-CPU model:  QEMU Virtual CPU version 1.0
-Number of cores: 2
-CPU frequency:  1999.997 MHz
-Total amount of RAM: 2006 MB
-Total amount of swap: 0 MB
-System uptime:   42 days, 23:21,
-I/O speed:  138 MB/s
-Bzip 25MB: 6.15s
-Download 100MB file: 56.7MB/s
-```
-
-_07/06/2013 - 1024MB - NY1 - CentOS 6.4 x32 - jamyn_
-```
-CPU model:  QEMU Virtual CPU version 1.0
-Number of cores: 1
-CPU frequency:  2299.998 MHz
-Total amount of RAM: 1006 MB
-Total amount of swap: 0 MB
-System uptime:   1:02,
-I/O speed:  13.7 MB/s
-Bzip 25MB: 9.08s
-Download 100MB file: 27.7MB/s
-```
-
-_2013/02/02 - 512MB - Ubuntu 12.04 32-bit - mgutz_
-```
-CPU model:  QEMU Virtual CPU version 1.0
-Number of cores: 1
-CPU frequency:  2260.998 MHz
-Total amount of RAM: 496 MB
-Total amount of swap: 0 MB
-System uptime:   8 days, 1:29,       
-I/O speed:  89.3 MB/s
-Bzip 25MB: 8.84s
-```
-
-_05/10/2013 - 512MB - New York 1 - Ubuntu 12.10 x86_64 - ceit_
-```
-CPU model:  QEMU Virtual CPU version 1.0
-Number of cores: 1
-CPU frequency:  2300.000 MHz
-Total amount of RAM: 491 MB
-Total amount of swap: 511 MB
-System uptime:   5 days, 4:00,
-I/O speed:  133 MB/s
-Bzip 25MB: 15.95s
-Download 100MB file: 17.8MB/s
-```
-
 _02/14/2015 - 1GB - NYC 3 - Debian 7 - cprompt_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz
@@ -692,30 +664,17 @@ Bzip 25MB: 8.69s
 Download 100MB file: 13.3MB/s
 ```
 
-_07/13/2013 - 512MB - San Francisco - Archlinux i686 - Lance_
+_05/01/2014 - 2048MB - NY1 - CentOS 6.5 x64 - theyak_
 ```
 CPU model:  QEMU Virtual CPU version 1.0
-Number of cores: 1 
-CPU frequency:  2299.998 MHz
-Total amount of RAM: 499 MB
-Total amount of swap: 1023 MB
-System uptime:   9:33,       
-I/O speed:  187 MB/s
-Bzip 25MB: 12.10s
-Download 100MB file: 31.7MB/s
-```
-
-_11/27/2013 - 512MB - AMS1 - Archlinux i686 - nponeccop_
-```
-CPU model:  QEMU Virtual CPU version 1.0
-Number of cores: 1
-CPU frequency:  1999.999 MHz
-Total amount of RAM: 499 MB
+Number of cores: 2
+CPU frequency:  1999.997 MHz
+Total amount of RAM: 2006 MB
 Total amount of swap: 0 MB
-System uptime:   49 days, 12:14,
-I/O speed:  377 MB/s
-Bzip 25MB: 19.44s
-Download 100MB file: 33.3MB/s
+System uptime:   42 days, 23:21,
+I/O speed:  138 MB/s
+Bzip 25MB: 6.15s
+Download 100MB file: 56.7MB/s
 ```
 
 _02/24/2014 - 1024MB - SGP1 - Debian 7 - TuanNH_
@@ -731,44 +690,83 @@ Bzip 25MB: 8.2s
 Download 100MB file: 22.0 MB/s
 ```
 
+_11/27/2013 - 512MB - AMS1 - Archlinux i686 - nponeccop_
+```
+CPU model:  QEMU Virtual CPU version 1.0
+Number of cores: 1
+CPU frequency:  1999.999 MHz
+Total amount of RAM: 499 MB
+Total amount of swap: 0 MB
+System uptime:   49 days, 12:14,
+I/O speed:  377 MB/s
+Bzip 25MB: 19.44s
+Download 100MB file: 33.3MB/s
+```
+
+_07/13/2013 - 512MB - San Francisco - Archlinux i686 - Lance_
+```
+CPU model:  QEMU Virtual CPU version 1.0
+Number of cores: 1 
+CPU frequency:  2299.998 MHz
+Total amount of RAM: 499 MB
+Total amount of swap: 1023 MB
+System uptime:   9:33,       
+I/O speed:  187 MB/s
+Bzip 25MB: 12.10s
+Download 100MB file: 31.7MB/s
+```
+
+_07/06/2013 - 1024MB - NY1 - CentOS 6.4 x32 - jamyn_
+```
+CPU model:  QEMU Virtual CPU version 1.0
+Number of cores: 1
+CPU frequency:  2299.998 MHz
+Total amount of RAM: 1006 MB
+Total amount of swap: 0 MB
+System uptime:   1:02,
+I/O speed:  13.7 MB/s
+Bzip 25MB: 9.08s
+Download 100MB file: 27.7MB/s
+```
+
+_05/10/2013 - 512MB - New York 1 - Ubuntu 12.10 x86_64 - ceit_
+```
+CPU model:  QEMU Virtual CPU version 1.0
+Number of cores: 1
+CPU frequency:  2300.000 MHz
+Total amount of RAM: 491 MB
+Total amount of swap: 511 MB
+System uptime:   5 days, 4:00,
+I/O speed:  133 MB/s
+Bzip 25MB: 15.95s
+Download 100MB file: 17.8MB/s
+```
+
+_02/02/2013 - 512MB - Ubuntu 12.04 32-bit - mgutz_
+```
+CPU model:  QEMU Virtual CPU version 1.0
+Number of cores: 1
+CPU frequency:  2260.998 MHz
+Total amount of RAM: 496 MB
+Total amount of swap: 0 MB
+System uptime:   8 days, 1:29,       
+I/O speed:  89.3 MB/s
+Bzip 25MB: 8.84s
+```
+
 ### [Linode](http://linode.com)
 
-_04/19/2014 - 2048MB - Fremont CA - Debian 7.4 64-bit - scottlinux_
+_11/28/2015 - 1024MB - Frankfurt, DE (frankfurt6/KVM) - Ubuntu Server 14.04 x86_64 - [lcafaro](https://github.com/lcafaro)_
 ```
-CPU model:  Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
-Number of cores: 2
-CPU frequency:  2800.056 MHz
-Total amount of RAM: 1993 MB
+CPU model:  Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz
+Number of cores: 1
+CPU frequency:  2499.980 MHz
+Total amount of RAM: 991 MB
 Total amount of swap: 255 MB
-System uptime:   1 day, 22:27,       
-I/O speed:  675 MB/s
-Bzip 25MB: 4.84s
-Download 100MB file: 144MB/s
-```
-
-_2013/02/12 - 1024MB - Fremont CA - Ubuntu 12.04 32-bit - mgutz_
-```
-CPU model:  Intel(R) Xeon(R) CPU           L5520  @ 2.27GHz
-Number of cores: 4
-CPU frequency:  2260.998 MHz
-Total amount of RAM: 1003 MB
-Total amount of swap: 255 MB
-System uptime:   108 days, 7:51,       
-I/O speed:  80.3 MB/s
-Bzip 25MB: 15.83s
-```
-
-_01/22/2014 - 1024MB - Fremont CA - Ubuntu 12.04 64-bit - chathuraw_
-```
-CPU model:  Intel(R) Xeon(R) CPU           L5520  @ 2.27GHz
-Number of cores: 8
-CPU frequency:  2266.788 MHz
-Total amount of RAM: 989 MB
-Total amount of swap: 255 MB
-System uptime:   11 days, 21 min,       
-I/O speed:  73.9 MB/s
-Bzip 25MB: 8.40s
-Download 100MB file: 51.6MB/s
+System uptime:   78 days, 11:23,       
+I/O speed:  741 MB/s
+Bzip 25MB: 5.40s
+Download 100MB file: 71.9MB/s
 ```
 
 _02/19/2015 - 1024MB - Tokyo JP - Debian 7.8 x86_64 - zlm2012_
@@ -784,20 +782,59 @@ Bzip 25MB: 7.46s
 Download 100MB file: 54.2MB/s
 ```
 
-_2015-11-28 - 1024MB - Frankfurt, DE (frankfurt6/KVM) - Ubuntu Server 14.04 x86_64 - [lcafaro](https://github.com/lcafaro)_
+_04/19/2014 - 2048MB - Fremont CA - Debian 7.4 64-bit - scottlinux_
 ```
-CPU model:  Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz
-Number of cores: 1
-CPU frequency:  2499.980 MHz
-Total amount of RAM: 991 MB
+CPU model:  Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
+Number of cores: 2
+CPU frequency:  2800.056 MHz
+Total amount of RAM: 1993 MB
 Total amount of swap: 255 MB
-System uptime:   78 days, 11:23,       
-I/O speed:  741 MB/s
-Bzip 25MB: 5.40s
-Download 100MB file: 71.9MB/s
+System uptime:   1 day, 22:27,       
+I/O speed:  675 MB/s
+Bzip 25MB: 4.84s
+Download 100MB file: 144MB/s
 ```
 
+_01/22/2014 - 1024MB - Fremont CA - Ubuntu 12.04 64-bit - chathuraw_
+```
+CPU model:  Intel(R) Xeon(R) CPU           L5520  @ 2.27GHz
+Number of cores: 8
+CPU frequency:  2266.788 MHz
+Total amount of RAM: 989 MB
+Total amount of swap: 255 MB
+System uptime:   11 days, 21 min,       
+I/O speed:  73.9 MB/s
+Bzip 25MB: 8.40s
+Download 100MB file: 51.6MB/s
+```
+
+_02/12/2013 - 1024MB - Fremont CA - Ubuntu 12.04 32-bit - mgutz_
+```
+CPU model:  Intel(R) Xeon(R) CPU           L5520  @ 2.27GHz
+Number of cores: 4
+CPU frequency:  2260.998 MHz
+Total amount of RAM: 1003 MB
+Total amount of swap: 255 MB
+System uptime:   108 days, 7:51,       
+I/O speed:  80.3 MB/s
+Bzip 25MB: 15.83s
+```
+
+
 ### [RamNode](http://www.ramnode.com/)
+
+_10/21/2016 - OpenVZ 256MB SSD - Ubuntu 14.04 LTS - mansoormajeed_
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1240 v5 @ 3.50GHz
+Number of cores: 1
+CPU frequency:  3504.028 MHz
+Total amount of RAM: 256 MB
+Total amount of swap: 128 MB
+System uptime:   153 days, 8:56,
+I/O speed:  166 MB/s
+Bzip 25MB: 4.48s
+Download 100MB file: 110MB/s
+```
 
 _02/29/2016 - KVM Standard 1024MB SSD - Seattle - Ubuntu 14.04 LTS - pacificsky_
 ```
@@ -810,18 +847,6 @@ System uptime:   23:45,
 I/O speed:  632 MB/s
 Bzip 25MB: 6.68s
 Download 100MB file: 76.0MB/s
-```
-
-_2013/02/02 - KVM 1024MB SSD - Ubuntu 12.04 32-bit - mgutz_
-```
-CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
-Number of cores: 4
-CPU frequency:  3400.022 MHz
-Total amount of RAM: 1001 MB
-Total amount of swap: 0 MB
-System uptime:   18:11,       
-I/O speed:  443 MB/s
-Bzip 25MB: 5.82s
 ```
 
 _05/10/2013 - KVM 512MB SSD - Atlanta - openSUSE 12.2 x86_64 - ceit_
@@ -837,6 +862,19 @@ Bzip 25MB: 7.12s
 Download 100MB file: 44.4MB/s
 ```
 
+_02/14/2013 - OpenVZ 512MB SSD - Ubuntu 12.04.2 LTS - zam89_
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1240 V2 @ 3.40GHz
+Number of cores: 2
+CPU frequency:  3400.139 MHz
+Total amount of RAM: 512 MB
+Total amount of swap: 512 MB
+System uptime:   51 days, 1:36,
+I/O speed:  274 MB/s
+Bzip 25MB: 0:07.30S
+Download 100MB file: 47.0MB/s
+```
+
 _02/13/2013 - KVM 2GB SSD - Atlanta - Ubuntu 12.04 32-bit - mgutz_
 ```
 CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
@@ -850,35 +888,21 @@ Bzip 25MB: 6.07s
 Download 100MB file: 19.1MB/s
 ```
 
-_2013/02/14 - OpenVZ 512MB SSD - Ubuntu 12.04.2 LTS - zam89_
+_02/02/2013 - KVM 1024MB SSD - Ubuntu 12.04 32-bit - mgutz_
 ```
-CPU model:  Intel(R) Xeon(R) CPU E3-1240 V2 @ 3.40GHz
-Number of cores: 2
-CPU frequency:  3400.139 MHz
-Total amount of RAM: 512 MB
-Total amount of swap: 512 MB
-System uptime:   51 days, 1:36,
-I/O speed:  274 MB/s
-Bzip 25MB: 0:07.30S
-Download 100MB file: 47.0MB/s
-```
-
-_2016/10/21 - OpenVZ 256MB SSD - Ubuntu 14.04 LTS - mansoormajeed_
-```
-CPU model:  Intel(R) Xeon(R) CPU E3-1240 v5 @ 3.50GHz
-Number of cores: 1
-CPU frequency:  3504.028 MHz
-Total amount of RAM: 256 MB
-Total amount of swap: 128 MB
-System uptime:   153 days, 8:56,
-I/O speed:  166 MB/s
-Bzip 25MB: 4.48s
-Download 100MB file: 110MB/s
+CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
+Number of cores: 4
+CPU frequency:  3400.022 MHz
+Total amount of RAM: 1001 MB
+Total amount of swap: 0 MB
+System uptime:   18:11,       
+I/O speed:  443 MB/s
+Bzip 25MB: 5.82s
 ```
 
 ### [BudgetVM](http://www.budgetvm.com/)
 
-_2013/02/03 - Xen 768MB - Arch Linux 32-bit - nponeccop_
+_02/03/2013 - Xen 768MB - Arch Linux 32-bit - nponeccop_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2620 0 @ 2.00GHz
 Number of cores: 3
@@ -892,7 +916,7 @@ Bzip 25MB: 11.23s
 
 ### [Rackspace Cloud](http://www.rackspace.com/)
 
-_2013/02/03 - 256MB old gen - Arch Linux 64-bit - nponeccop_
+_02/03/2013 - 256MB old gen - Arch Linux 64-bit - nponeccop_
 ```
 CPU model:  Quad-Core AMD Opteron(tm) Processor 2374 HE
 Number of cores: 4
@@ -906,7 +930,7 @@ Bzip 25MB: 9.74s
 
 ### [VPSCheap](http://vpscheap.net/)
 
-_2013/02/14 - OpenVZ 768MB - Ubuntu 12.04.2 LTS - zam89_
+_02/14/2013 - OpenVZ 768MB - Ubuntu 12.04.2 LTS - zam89_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E3-1270 V2 @ 3.50GHz
 Number of cores: 4
@@ -1086,31 +1110,6 @@ Download 100MB file: 51,1MB/s
 
 ### [Hosthatch](https://hosthatch.com/)
 
-_01/21/2015 - KVM-SSD #2 - Stockholm, SE - Ubuntu 14.04 x86_64 - Svedin_
-```
-CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
-Number of cores: 2
-CPU frequency:  3499.998 MHz
-Total amount of RAM: 993 MB
-Total amount of swap: 127 MB
-System uptime:   14 min,
-I/O speed:  359 MB/s
-Bzip 25MB: 6.51s
-Download 100MB file: 25.3MB/s
-```
-
-_2015-11-28 - KVM-Storage #1 - Amsterdam, NL - Debian 8 x86_64 - [lcafaro](https://github.com/lcafaro)_
-```
-CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
-Number of cores: 1
-CPU frequency:  2399.996 MHz
-Total amount of RAM: 494 MB
-Total amount of swap: 511 MB
-System uptime:   2:20,       
-I/O speed:  39.6 MB/s
-Bzip 25MB: 7.51s
-Download 100MB file: 56.4MB/s
-```
 _02/05/2018 - KVM Storage 250 - Amsterdam - Debian 9 - glogiotatidis_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz
@@ -1124,6 +1123,31 @@ Bzip 25MB: 12.50s
 Download 100MB file: 65.5MB/s
 ```
 
+_11/28/2015 - KVM-Storage #1 - Amsterdam, NL - Debian 8 x86_64 - [lcafaro](https://github.com/lcafaro)_
+```
+CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
+Number of cores: 1
+CPU frequency:  2399.996 MHz
+Total amount of RAM: 494 MB
+Total amount of swap: 511 MB
+System uptime:   2:20,       
+I/O speed:  39.6 MB/s
+Bzip 25MB: 7.51s
+Download 100MB file: 56.4MB/s
+```
+
+_01/21/2015 - KVM-SSD #2 - Stockholm, SE - Ubuntu 14.04 x86_64 - Svedin_
+```
+CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
+Number of cores: 2
+CPU frequency:  3499.998 MHz
+Total amount of RAM: 993 MB
+Total amount of swap: 127 MB
+System uptime:   14 min,
+I/O speed:  359 MB/s
+Bzip 25MB: 6.51s
+Download 100MB file: 25.3MB/s
+```
 
 
 ### [ABLENET](http://www.ablenet.jp/vps/)
@@ -1203,17 +1227,17 @@ Download 100MB file: 9.51MB/s
 
 ### [Hetzner](https://www.hetzner.de/)
 
-_12/03/2015 - CX10 - Germany - Debian 8 - tigarsys_
+_02/05/2018 - CX11 - DC3 Nuremberg - Debian 9.3 - glogiotatidis_
 ```
-CPU model:  Intel(R) Xeon(R) CPU E5-26xx (Sandy Bridge)
+CPU model:  Intel Xeon Processor (Skylake, IBRS)
 Number of cores: 1
-CPU frequency:  2099.998 MHz
-Total amount of RAM: 1000 MB
-Total amount of swap: 0 MB
-System uptime:   2:52,
-I/O speed:  529 MB/s
-Bzip 25MB: 6.22s
-Download 100MB file: 21.3MB/s
+CPU frequency:  2100.000 MHz
+Total amount of RAM: 1956 MB
+Total amount of swap:  MB
+System uptime:   4 min,       
+I/O speed:  205 MB/s
+Bzip 25MB: 3.84s
+Download 100MB file: 99.8MB/s
 ```
 
 _02/02/2017 - CX20 - Germany - Debian 8 - [davidak](https://github.com/davidak)_
@@ -1227,6 +1251,32 @@ System uptime:   5:40,
 I/O speed:  403 MB/s
 Bzip 25MB: 6.68s
 Download 100MB file: 112MB/s
+```
+
+_12/03/2015 - CX10 - Germany - Debian 8 - tigarsys_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-26xx (Sandy Bridge)
+Number of cores: 1
+CPU frequency:  2099.998 MHz
+Total amount of RAM: 1000 MB
+Total amount of swap: 0 MB
+System uptime:   2:52,
+I/O speed:  529 MB/s
+Bzip 25MB: 6.22s
+Download 100MB file: 21.3MB/s
+```
+
+_12/03/2015 - VQ7 - Germany - Debian 6 - tigarsys_
+```
+CPU model:  QEMU Virtual CPU version 1.0
+Number of cores: 1
+CPU frequency:  3400.022 MHz
+Total amount of RAM: 496 MB
+Total amount of swap: 2046 MB
+System uptime:   22 days, 11:25,
+I/O speed:  60.9 MB/s
+Bzip 25MB: 3.68s
+Download 100MB file: 9.46MB/s
 ```
 
 _10/29/2015 - CX30 - Germany - Debian 8 - 0xbb_
@@ -1253,32 +1303,6 @@ System uptime:   15:51,
 I/O speed:  58.9 MB/s
 Bzip 25MB: 4.27s
 Download 100MB file: 10.3MB/s
-```
-
-_12/03/2015 - VQ7 - Germany - Debian 6 - tigarsys_
-```
-CPU model:  QEMU Virtual CPU version 1.0
-Number of cores: 1
-CPU frequency:  3400.022 MHz
-Total amount of RAM: 496 MB
-Total amount of swap: 2046 MB
-System uptime:   22 days, 11:25,
-I/O speed:  60.9 MB/s
-Bzip 25MB: 3.68s
-Download 100MB file: 9.46MB/s
-```
-
-_02/05/2018 - CX11 - DC3 Nuremberg - Debian 9.3 - glogiotatidis_
-```
-CPU model:  Intel Xeon Processor (Skylake, IBRS)
-Number of cores: 1
-CPU frequency:  2100.000 MHz
-Total amount of RAM: 1956 MB
-Total amount of swap:  MB
-System uptime:   4 min,       
-I/O speed:  205 MB/s
-Bzip 25MB: 3.84s
-Download 100MB file: 99.8MB/s
 ```
 
 
@@ -1359,6 +1383,19 @@ Download 100MB file: 2.50MB/s
 
 ### [WootHosting](https://www.woothosting.com)
 
+_04/15/2017 - OpenVZ Linux VPS - 1GB (different node) - Los Angeles - Ubuntu 16.04 - [Nixes](https://github.com/Nixes)_
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1240 v5 @ 3.50GHz
+Number of cores: 2
+CPU frequency:  3504.031 MHz
+Total amount of RAM: 1024 MB
+Total amount of swap:  MB
+System uptime:   3:09,
+I/O speed:  42.4 MB/s
+Bzip 25MB: 4.52s
+Download 100MB file: 99.7MB/s
+```
+
 _04/14/2017 - OpenVZ Linux VPS - 1GB - Los Angeles - Ubuntu 16.04 - [Nixes](https://github.com/Nixes)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E3-1240 v5 @ 3.50GHz
@@ -1372,18 +1409,6 @@ Bzip 25MB: 12.01s
 Download 100MB file: 104MB/s
 ```
 
-_04/15/2017 - OpenVZ Linux VPS - 1GB (different node) - Los Angeles - Ubuntu 16.04 - [Nixes](https://github.com/Nixes)_
-```
-CPU model:  Intel(R) Xeon(R) CPU E3-1240 v5 @ 3.50GHz
-Number of cores: 2
-CPU frequency:  3504.031 MHz
-Total amount of RAM: 1024 MB
-Total amount of swap:  MB
-System uptime:   3:09,
-I/O speed:  42.4 MB/s
-Bzip 25MB: 4.52s
-Download 100MB file: 99.7MB/s
-```
 
 ### [RamNode](http://www.ramnode.com/)
 
