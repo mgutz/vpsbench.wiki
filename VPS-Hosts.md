@@ -272,6 +272,7 @@ System uptime:   5:39,
 I/O speed:  294 MB/s
 Bzip 25MB: 7.25s
 Download 100MB file: 95.0MB/s
+```
 
 _09/18/2016 - VC1L - Paris, France - x86_64 debian jessie - @glogiotatidis_
 ```
