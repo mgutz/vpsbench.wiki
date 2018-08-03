@@ -5,6 +5,20 @@
 * US date format as per script: MM/DD/YYYY
 
 
+### [HiFormance](https://hiformance.com)
+_08/03/2018 - VMPLAN - DATACENTER - OS - AUTHOR_
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1240 v3 @ 3.40GHz
+Number of cores: 2
+CPU frequency:  3401.000 MHz
+Total amount of RAM: 2048 MB
+Total amount of swap: 2048 MB
+System uptime:   22 days, 7 min,
+I/O speed:  407 MB/s
+Bzip 25MB: 8.51s
+Download 100MB file: 76.1MB/s
+```
+
 ### [ServerCheap.net](https://servercheap.net/vps-pricing.html)
 _01/16/2018 - ProVM 2 - Chicago - CentOS 7.0 - AUTHOR_
 ```
