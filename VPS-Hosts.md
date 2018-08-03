@@ -6,7 +6,7 @@
 
 
 ### [HiFormance](https://hiformance.com)
-_08/03/2018 - VMPLAN - DATACENTER - OS - AUTHOR_
+_08/03/2018 - 2 TB Traffic, 2 Cores, 2GB Ram, 20GB SSD - Buffalo - Debian 9.0 X86 64 Minimal - [nailujx86](https://github.com/nailujx86)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E3-1240 v3 @ 3.40GHz
 Number of cores: 2
