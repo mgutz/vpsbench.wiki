@@ -1192,6 +1192,22 @@ Bzip 25MB: 7.03s
 Download 100MB file: 28.2MB/s
 ```
 
+### [vultr](https://www.vultr.com/pricing/)
+
+_08/20/2018 - 25GBSSD 1CPU 1024MB 1TB $5/mo - Frankfurt, Germany- Ubuntu 18.04 x86 - [Baton34](https://github.com/Baton34)_
+```
+CPU model:  Virtual CPU 82d9ed4018dd
+Number of cores: 1
+CPU frequency:  2600.000 MHz
+Total amount of RAM: 985 MB
+Total amount of swap:  MB
+System uptime:   3 days, 17:15,
+I/O speed:  489 MB/s
+Bzip 25MB: 3.68s
+Download 100MB file: 173MB/s
+```
+
+
 ### [Vultr](https://www.vultr.com/pricing/)
 
 _06/17/2015 - 768mb ram - NJ - Ubuntu 14.04 x64  - fkumro_
