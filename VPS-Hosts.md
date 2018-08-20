@@ -1207,9 +1207,6 @@ Bzip 25MB: 3.68s
 Download 100MB file: 173MB/s
 ```
 
-
-### [Vultr](https://www.vultr.com/pricing/)
-
 _06/17/2015 - 768mb ram - NJ - Ubuntu 14.04 x64  - fkumro_
 ```
 CPU model:  Vultr Virtual CPU 2
