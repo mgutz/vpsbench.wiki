@@ -1194,7 +1194,7 @@ Download 100MB file: 28.2MB/s
 
 ### [vultr](https://www.vultr.com/pricing/)
 
-_08/20/2018 - 25GBSSD 1CPU 1024MB 1TB $5/mo - Frankfurt, Germany- Ubuntu 18.04 x86 - [Baton34](https://github.com/Baton34)_
+_08/20/2018 - 25GBSSD 1CPU 1024MB 1TB $5/mo - Frankfurt, Germany- Ubuntu 18.04 x64 - [Baton34](https://github.com/Baton34)_
 ```
 CPU model:  Virtual CPU 82d9ed4018dd
 Number of cores: 1
