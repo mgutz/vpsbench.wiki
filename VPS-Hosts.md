@@ -1364,6 +1364,8 @@ Download 100MB file: 7.82MB/s
 ### [Virtual Machine Solutions](https://virmach.com/manage/cart.php?gid=1)
 
 _19/09/2016 - Budget+ - Frankfurt, Germany- Ubuntu 14.04 x86 - [Baton34](https://github.com/Baton34)_
+
+
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2620 v4 @ 2.10GHz
 Number of cores: 1
@@ -1478,4 +1480,19 @@ System uptime:   1 day, 21:02,
 I/O speed:  413 MB/s
 Bzip 25MB: 4.86s
 Download 100MB file: 79.6MB/s
+```
+
+### [OMGSERV](https://www.omgserv.com/)
+
+_12/23/2018 - STR-250 France - x86_64 debian stretch - @glogiotatidis_
+```
+CPU model:  Intel(R) Xeon(R) CPU           L5630  @ 2.13GHz
+Number of cores: 1
+CPU frequency:  2134.000 MHz
+Total amount of RAM: 2048 MB
+Total amount of swap:  MB
+System uptime:   5 min,       
+I/O speed:  618 MB/s
+Bzip 25MB: 10.82s
+Download 100MB file: 22.7MB/s
 ```
