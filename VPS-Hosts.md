@@ -1075,6 +1075,19 @@ Bzip 25MB: 9.87s
 Download 100MB file: 29.0MB/s
 ```
 
+_01/09/2019 - SLICE 1024 - Las Vegas - x86_64 debian stretch - @glogiotatidis_
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1270 v3 @ 3.50GHz
+Number of cores: 1
+CPU frequency:  3500.014 MHz
+Total amount of RAM: 996 MB
+Total amount of swap:  MB
+System uptime:   8 min,       
+I/O speed:  732 MB/s
+Bzip 25MB: 4.81s
+Download 100MB file: 74.2MB/s
+```
+
 ### [HostUS](http://hostus.us/)
 
 _01/22/2014 - OVZ2 - Atlanta, GA, Ubuntu 12.04 (x64) - chathuraw_
@@ -1496,3 +1509,4 @@ I/O speed:  618 MB/s
 Bzip 25MB: 10.82s
 Download 100MB file: 22.7MB/s
 ```
+
