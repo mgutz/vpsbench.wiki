@@ -4,6 +4,19 @@
 * for each provider, most recent benchmark on top
 * US date format as per script: MM/DD/YYYY
 
+### [TragicServers](https://tragicservers.com)
+_04/18/2019 - OVZ - HDD - 1024MB - Los Angeles, CA - Debian 9.8 - loopism_
+```
+CPU model:  Intel(R) Xeon(R) CPU           E5620  @ 2.40GHz
+Number of cores: 4
+CPU frequency:  2400.331 MHz
+Total amount of RAM: 1024 MB
+Total amount of swap:  MB
+System uptime:   3 days, 39 min,
+I/O speed:  154 MB/s
+Bzip 25MB: 8.50s
+Download 100MB file: 76.6MB/s
+```
 
 ### [HiFormance](https://hiformance.com)
 _08/03/2018 - 2 TB Traffic, 2 Cores, 2GB Ram, 20GB SSD - Buffalo - Debian 9.0 X86 64 Minimal - [nailujx86](https://github.com/nailujx86)_
