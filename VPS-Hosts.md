@@ -4,6 +4,20 @@
 * for each provider, most recent benchmark on top
 * US date format as per script: MM/DD/YYYY
 
+### [SolvedByData](https://www.solvedbydata.com)
+_08/23/2019 - 3GB SSD VPS - Los Angeles, CA - Ubuntu 16.04 64bit - [SinSiXX](https://github.com/sinsixx)
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1240 v3 @ 3.40GHz
+Number of cores: 2
+CPU frequency:  3392.338 MHz
+Total amount of RAM: 3072 MB
+Total amount of swap:  MB
+System uptime:   6:36,
+I/O speed:  245 MB/s
+Bzip 25MB: 5.65s
+Download 100MB file: 73.5MB/s
+```
+
 ### [TragicServers](https://tragicservers.com)
 _04/18/2019 - OVZ - HDD - 1024MB - Los Angeles, CA - Debian 9.8 - loopism_
 ```
