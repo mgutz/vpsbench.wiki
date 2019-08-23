@@ -5,7 +5,7 @@
 * US date format as per script: MM/DD/YYYY
 
 ### [SolvedByData](https://www.solvedbydata.com)
-08/23/2019 - 3GB SSD VPS - Los Angeles, CA - Ubuntu 16.04 64bit - [SinSiXX](https://github.com/sinsixx)
+_08/23/2019 - 3GB SSD VPS - Los Angeles, CA - Ubuntu 16.04 64bit - [SinSiXX](https://github.com/sinsixx)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E3-1240 v3 @ 3.40GHz
 Number of cores: 2
