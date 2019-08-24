@@ -1088,18 +1088,17 @@ Download 100MB file: 59.6MB/s
 ```
 
 ### [BuyVM](http://buyvm.net/)
-
-_01/22/2014 - LV BuyVM-128MB - Las Vegas, Nevada - Ubuntu 12.04 (x64) - chathuraw_
+_08/24/2019 - SLICE 512 / LV E3-KVM 512MB - Las Vegas, NV - Ubuntu 18.04.2 64bit - [SinSiXX](https://github.com/sinsixx)_
 ```
-CPU model:  Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz
+CPU model:  Intel(R) Xeon(R) CPU E3-1270 v3 @ 3.50GHz
 Number of cores: 1
-CPU frequency:  2266.746 MHz
-Total amount of RAM: 128 MB
-Total amount of swap: 128 MB
-System uptime:   1 day, 23:24,       
-I/O speed:  254 MB/s
-Bzip 25MB: 9.87s
-Download 100MB file: 29.0MB/s
+CPU frequency:  3499.994 MHz
+Total amount of RAM: 481 MB
+Total amount of swap:  MB
+System uptime:   12 min,
+I/O speed:  315 MB/s
+Bzip 25MB: 3.52s
+Download 100MB file: 106MB/s
 ```
 
 _01/09/2019 - SLICE 1024 - Las Vegas - x86_64 debian stretch - @glogiotatidis_
@@ -1113,6 +1112,19 @@ System uptime:   8 min,
 I/O speed:  732 MB/s
 Bzip 25MB: 4.81s
 Download 100MB file: 74.2MB/s
+```
+
+_01/22/2014 - LV BuyVM-128MB - Las Vegas, Nevada - Ubuntu 12.04 (x64) - chathuraw_
+```
+CPU model:  Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz
+Number of cores: 1
+CPU frequency:  2266.746 MHz
+Total amount of RAM: 128 MB
+Total amount of swap: 128 MB
+System uptime:   1 day, 23:24,       
+I/O speed:  254 MB/s
+Bzip 25MB: 9.87s
+Download 100MB file: 29.0MB/s
 ```
 
 ### [HostUS](http://hostus.us/)
