@@ -43,6 +43,18 @@ I/O speed:  461 MB/s
 Bzip 25MB: 5.47s
 Download 100MB file: 102MB/s
 ```
+_08/24/2019 - High Frequency 32 GB NVMe - Miami, FL - Ubuntu 18.04 64bit - [SinSiXX](https://github.com/sinsixx)_
+```
+CPU model:  Virtual CPU 6db7dc0e7704
+Number of cores: 1
+CPU frequency:  3792.000 MHz
+Total amount of RAM: 985 MB
+Total amount of swap:  MB
+System uptime:   3 min,
+I/O speed:  912 MB/s
+Bzip 25MB: 3.10s
+Download 100MB file: 162MB/s
+```
 
 ### [TragicServers](https://tragicservers.com)
 _04/18/2019 - OVZ - HDD - 1024MB - Los Angeles, CA - Debian 9.8 - loopism_
