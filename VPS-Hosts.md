@@ -18,44 +18,6 @@ Bzip 25MB: 5.65s
 Download 100MB file: 73.5MB/s
 ```
 
-### [Vultr](https://www.vultr.com)
-_08/24/2019 - Cloud Compute 25 GB SSD - Silicon Valley, CA - Ubuntu 18.04 64bit - [SinSiXX](https://github.com/sinsixx)_
-```
-CPU model:  Virtual CPU 523cbcdd6ca4
-Number of cores: 1
-CPU frequency:  2399.996 MHz
-Total amount of RAM: 985 MB
-Total amount of swap:  MB
-System uptime:   2 min,
-I/O speed:  464 MB/s
-Bzip 25MB: 5.69s
-Download 100MB file: 47.5MB/s
-```
-_08/24/2019 - Cloud Compute 25 GB SSD - Tokyo - Ubuntu 18.04 64bit - [SinSiXX](https://github.com/sinsixx)_
-```
-CPU model:  Virtual CPU 714389bda930
-Number of cores: 1
-CPU frequency:  2399.996 MHz
-Total amount of RAM: 985 MB
-Total amount of swap:  MB
-System uptime:   2 min,
-I/O speed:  461 MB/s
-Bzip 25MB: 5.47s
-Download 100MB file: 102MB/s
-```
-_08/24/2019 - High Frequency 32 GB NVMe - Miami, FL - Ubuntu 18.04 64bit - [SinSiXX](https://github.com/sinsixx)_
-```
-CPU model:  Virtual CPU 6db7dc0e7704
-Number of cores: 1
-CPU frequency:  3792.000 MHz
-Total amount of RAM: 985 MB
-Total amount of swap:  MB
-System uptime:   3 min,
-I/O speed:  912 MB/s
-Bzip 25MB: 3.10s
-Download 100MB file: 162MB/s
-```
-
 ### [TragicServers](https://tragicservers.com)
 _04/18/2019 - OVZ - HDD - 1024MB - Los Angeles, CA - Debian 9.8 - loopism_
 ```
@@ -1270,7 +1232,44 @@ Bzip 25MB: 7.03s
 Download 100MB file: 28.2MB/s
 ```
 
-### [vultr](https://www.vultr.com/pricing/)
+### [Vultr](https://www.vultr.com/pricing/)
+
+_08/24/2019 - High Frequency 32 GB NVMe - Miami, FL - Ubuntu 18.04 64bit - [SinSiXX](https://github.com/sinsixx)_
+```
+CPU model:  Virtual CPU 6db7dc0e7704
+Number of cores: 1
+CPU frequency:  3792.000 MHz
+Total amount of RAM: 985 MB
+Total amount of swap:  MB
+System uptime:   3 min,
+I/O speed:  912 MB/s
+Bzip 25MB: 3.10s
+Download 100MB file: 162MB/s
+```
+_08/24/2019 - Cloud Compute 25 GB SSD - Silicon Valley, CA - Ubuntu 18.04 64bit - [SinSiXX](https://github.com/sinsixx)_
+```
+CPU model:  Virtual CPU 523cbcdd6ca4
+Number of cores: 1
+CPU frequency:  2399.996 MHz
+Total amount of RAM: 985 MB
+Total amount of swap:  MB
+System uptime:   2 min,
+I/O speed:  464 MB/s
+Bzip 25MB: 5.69s
+Download 100MB file: 47.5MB/s
+```
+_08/24/2019 - Cloud Compute 25 GB SSD - Tokyo - Ubuntu 18.04 64bit - [SinSiXX](https://github.com/sinsixx)_
+```
+CPU model:  Virtual CPU 714389bda930
+Number of cores: 1
+CPU frequency:  2399.996 MHz
+Total amount of RAM: 985 MB
+Total amount of swap:  MB
+System uptime:   2 min,
+I/O speed:  461 MB/s
+Bzip 25MB: 5.47s
+Download 100MB file: 102MB/s
+```
 
 _08/20/2018 - 25GBSSD 1CPU 1024MB 1TB $5/mo - Frankfurt, Germany- Ubuntu 18.04 x64 - [Baton34](https://github.com/Baton34)_
 ```
