@@ -124,7 +124,7 @@ I/O speed:  32.8 MB/s
 Bzip 25MB: 11.84s
 ```
 
-### [ArubaCloud Cloud VPS SMALL](https://www.arubacloud.com/vps/virtual-private-server-range.aspx)
+### [ArubaCloud](https://www.arubacloud.com/vps/virtual-private-server-range.aspx)
 _07/20/2017 - SMALL - GERMANY - Ubuntu 16.04 LTS - [OBDE](https://github.com/OBDE)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2650 v3 @ 2.30GHz
@@ -297,7 +297,7 @@ Download 100MB file: 47.5MB/s
 
 ### [CONTABO](https://contabo.com)
 
-_04/09/2018 - VPS M - Munich, Germany - Debian 9 - @geonanorch
+_04/09/2018 - VPS M - Munich, Germany - Debian 9 - @geonanorch_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz
 Number of cores: 2
@@ -935,7 +935,7 @@ I/O speed:  354 MB/s
 Bzip 25MB: 3.43s
 Download 100MB file: 102MB/s
 ```
-_03/07/2016 (MM/DD/YYYY) - VPS SSD 1 - Gravelines, France - Debian 8.3 - keranoz_
+_03/07/2016 - VPS SSD 1 - Gravelines, France - Debian 8.3 - keranoz_
 ```
 CPU model:  Intel Xeon E312xx (Sandy Bridge) (EDIT: CPU model incorrect because of QEMU, according to OVH website)
 Number of cores: 1
@@ -947,7 +947,7 @@ I/O speed:  447 MB/s
 Bzip 25MB: 4.81s
 Download 100MB file: 10.9MB/s
 ```
-_03/07/2016 (MM/DD/YYYY) - VPS Cloud 1 - Gravelines, France - Debian 8.3 - keranoz_
+_03/07/2016 - VPS Cloud 1 - Gravelines, France - Debian 8.3 - keranoz_
 ```
 CPU model:  Intel Xeon E312xx (Sandy Bridge) (EDIT: CPU model incorrect because of QEMU, according to OVH website)
 Number of cores: 1
