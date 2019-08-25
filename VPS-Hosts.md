@@ -1498,17 +1498,6 @@ I/O speed :  1.3 GB/s
 
 ### Localhost
 
-_02/02/2013 - VMware 9 - Samsung 830 SSD - Ubuntu 12.04 32-bit - mgutz_
-```
-CPU model:  Intel(R) Core(TM) i7-3770 CPU @ 3.40GHz
-Number of cores: 4
-CPU frequency:  3417.879 MHz
-Total amount of RAM: 3265 MB
-Total amount of swap: 1021 MB
-System uptime:   1:09,       
-I/O speed:  431 MB/s
-Bzip 25MB: 4.73s
-```
 _03/01/2013 - Samsung ARM Chromebook - LXDE (Crouton) - mgutz_
 ```
 CPU model: 
@@ -1520,4 +1509,15 @@ System uptime:   38 min,
 I/O speed:  11.8 MB/s
 Bzip 25MB: 22.31s
 Download 100MB file: 6.44MB/s
+```
+_02/02/2013 - VMware 9 - Samsung 830 SSD - Ubuntu 12.04 32-bit - mgutz_
+```
+CPU model:  Intel(R) Core(TM) i7-3770 CPU @ 3.40GHz
+Number of cores: 4
+CPU frequency:  3417.879 MHz
+Total amount of RAM: 3265 MB
+Total amount of swap: 1021 MB
+System uptime:   1:09,       
+I/O speed:  431 MB/s
+Bzip 25MB: 4.73s
 ```
