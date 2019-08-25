@@ -3,6 +3,7 @@
 * providers sorted alphabetically (TODO!)
 * for each provider, most recent benchmark on top
 * US date format as per script: MM/DD/YYYY
+
 (August 2019)
 * providers sorted alphabetically with recent benchmarks listed first, localhost at bottom
 
