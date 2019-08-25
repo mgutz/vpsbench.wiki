@@ -898,7 +898,20 @@ Download 100MB file: 22.7MB/s
 
 ### [OVH](https://www.ovh.com/)
 
-_04/13/2017 - Cloud KVM VPS SSD 1- France - Ubuntu16.04 LTS - @pbajno_
+_08/25/2019 - VPS 2018 SSD 1 - Beauharnois, Canada - Ubuntu 18.04 Server - [SinSiXX](https://github.com/sinsixx)_
+```
+CPU model:  Intel Core Processor (Haswell, no TSX)
+Number of cores: 1
+CPU frequency:  2095.076 MHz
+Total amount of RAM: 1945 MB
+Total amount of swap:  MB
+System uptime:   4 days, 4:03,
+I/O speed:  110 MB/s
+Bzip 25MB: 19.84s
+Download 100MB file: 11.6MB/s
+```
+
+_04/13/2017 - Cloud KVM VPS SSD 1 - France - Ubuntu16.04 LTS - @pbajno_
 ```
 CPU model:  Intel Core Processor (Haswell, no TSX)
 Number of cores: 1
@@ -910,7 +923,7 @@ I/O speed:  394 MB/s
 Bzip 25MB: 5.40s
 Download 100MB file: 10.3MB/s
 ```
-_04/07/2016 - Enterprise SP-64 - 64G E5-1630v3 Server - CA- Debian 8.4 - [pi0](https://github.com/pi0)_
+_04/07/2016 - Enterprise SP-64 - 64G E5-1630v3 Server - CA - Debian 8.4 - [pi0](https://github.com/pi0)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-1630 v3 @ 3.70GHz
 Number of cores: 8
