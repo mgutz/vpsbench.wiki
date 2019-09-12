@@ -5,7 +5,7 @@
 * US date format as per script: MM/DD/YYYY
 
 (August, September 2019)
-* providers sorted alphabetically with recent benchmarks listed first, list might include dedicated servers, localhost at bottom
+* providers sorted alphabetically with recent benchmarks listed first, list might include dedicated servers (but all providers offer/offered VPS service), localhost at bottom
 
 ***
 
