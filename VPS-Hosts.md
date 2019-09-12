@@ -899,7 +899,7 @@ Download 100MB file: 22.7MB/s
 
 ### [Online.net](https://www.online.net/en)
 
-_09/12/2019 - Intel Xeon E3-1220 - Paris - Ubuntu 16.04 LTS 64bit - [SinSiXX](https://github.com/sinsixx)_
+_09/12/2019 - Intel Xeon E3-1220 - Paris, France - Ubuntu 16.04 LTS 64bit - [SinSiXX](https://github.com/sinsixx)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E3-1220 V2 @ 3.10GHz
 Number of cores: 4
@@ -914,6 +914,30 @@ Download 100MB file: 112MB/s
 
 ### [OVH](https://www.ovh.com/)
 
+_09/12/2019 - KS-11 - Beauharnois, Canada - Ubuntu 16.04 Server - [SinSiXX](https://github.com/sinsixx)_
+```
+CPU model:  Intel(R) Xeon(R) CPU W3530 @ 2.80GHz
+Number of cores: 8
+CPU frequency:  1602.721 MHz
+Total amount of RAM: 16078 MB
+Total amount of swap:  MB
+System uptime:   4 days, 21:01,
+I/O speed:  145 MB/s
+Bzip 25MB: error
+Download 100MB file: 11.1MB/s
+```
+_09/12/2019 - KS-7 - Beauharnois, Canada - Ubuntu 16.04 Server - [SinSiXX](https://github.com/sinsixx)_
+```
+CPU model:  Intel(R) Core(TM) i3-2130 CPU @ 3.40GHz
+Number of cores: 4
+CPU frequency:  1704.648 MHz
+Total amount of RAM: 7890 MB
+Total amount of swap:  MB
+System uptime:   150 days, 6:56,
+I/O speed:  164 MB/s
+Bzip 25MB: error
+Download 100MB file: 11.2MB/s
+```
 _08/25/2019 - VPS 2018 SSD 1 - Beauharnois, Canada - Ubuntu 18.04 Server - [SinSiXX](https://github.com/sinsixx)_
 ```
 CPU model:  Intel Core Processor (Haswell, no TSX)
