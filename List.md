@@ -29,6 +29,7 @@
 * [Networking4all](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#networking4all)
 * [NodeDeploy](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#nodedeploy)
 * [OMGSERV](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#omgserv)
+* [Online.net](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#onlinenet)
 * [OVH](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#ovh)
 * [PaulVPS](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#paulvps)
 * [PCExtreme Aurora](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#pcextreme-aurora)
