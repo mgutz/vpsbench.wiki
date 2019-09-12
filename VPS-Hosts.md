@@ -4,8 +4,8 @@
 * for each provider, most recent benchmark on top
 * US date format as per script: MM/DD/YYYY
 
-(August 2019)
-* providers sorted alphabetically with recent benchmarks listed first, localhost at bottom
+(August, September 2019)
+* providers sorted alphabetically with recent benchmarks listed first, list might include dedicated servers, localhost at bottom
 
 ***
 
@@ -897,6 +897,21 @@ Bzip 25MB: 10.82s
 Download 100MB file: 22.7MB/s
 ```
 
+### [Online.net](https://www.online.net/en)
+
+_09/12/2019 - Intel Xeon E3-1220 - Paris - Ubuntu 16.04 LTS 64bit - [SinSiXX](https://github.com/sinsixx)_
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1220 V2 @ 3.10GHz
+Number of cores: 4
+CPU frequency:  1596.399 MHz
+Total amount of RAM: 7943 MB
+Total amount of swap:  MB
+System uptime:   2 days, 3:03,
+I/O speed:  180 MB/s
+Bzip 25MB: 3.99s
+Download 100MB file: 112MB/s
+```
+
 ### [OVH](https://www.ovh.com/)
 
 _08/25/2019 - VPS 2018 SSD 1 - Beauharnois, Canada - Ubuntu 18.04 Server - [SinSiXX](https://github.com/sinsixx)_
@@ -912,7 +927,7 @@ Bzip 25MB: 19.84s
 Download 100MB file: 11.6MB/s
 ```
 
-_04/13/2017 - Cloud KVM VPS SSD 1 - France - Ubuntu16.04 LTS - @pbajno_
+_04/13/2017 - Cloud KVM VPS SSD 1 - France - Ubuntu 16.04 LTS - @pbajno_
 ```
 CPU model:  Intel Core Processor (Haswell, no TSX)
 Number of cores: 1
