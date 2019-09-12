@@ -911,6 +911,18 @@ I/O speed:  180 MB/s
 Bzip 25MB: 3.99s
 Download 100MB file: 112MB/s
 ```
+_09/12/2019 - Intel Atom C2350 - Paris, France - Ubuntu 14.04 LTS 64bit - [SinSiXX](https://github.com/sinsixx)_
+```
+CPU model:  Intel(R) Atom(TM) CPU  C2350  @ 1.74GHz
+Number of cores: 2
+CPU frequency:  1745.624 MHz
+Total amount of RAM: 3915 MB
+Total amount of swap: 1048 MB
+System uptime:   20 days, 14:17,
+I/O speed:  61.5 MB/s
+Bzip 25MB: 14.13s
+Download 100MB file: 112MB/s
+```
 
 ### [OVH](https://www.ovh.com/)
 
