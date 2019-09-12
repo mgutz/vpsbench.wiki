@@ -933,21 +933,21 @@ Number of cores: 8
 CPU frequency:  1602.721 MHz
 Total amount of RAM: 16078 MB
 Total amount of swap:  MB
-System uptime:   4 days, 21:01,
+System uptime:   4 days, 21:24,
 I/O speed:  145 MB/s
-Bzip 25MB: error
+Bzip 25MB: 5.69s
 Download 100MB file: 11.1MB/s
 ```
 _09/12/2019 - KS-7 - Beauharnois, Canada - Ubuntu 16.04 Server - [SinSiXX](https://github.com/sinsixx)_
 ```
 CPU model:  Intel(R) Core(TM) i3-2130 CPU @ 3.40GHz
 Number of cores: 4
-CPU frequency:  1704.648 MHz
+CPU frequency:  1702.523 MHz
 Total amount of RAM: 7890 MB
 Total amount of swap:  MB
-System uptime:   150 days, 6:56,
-I/O speed:  164 MB/s
-Bzip 25MB: error
+System uptime:   150 days, 7:23,
+I/O speed:  178 MB/s
+Bzip 25MB: 4.16s
 Download 100MB file: 11.2MB/s
 ```
 _08/25/2019 - VPS 2018 SSD 1 - Beauharnois, Canada - Ubuntu 18.04 Server - [SinSiXX](https://github.com/sinsixx)_
