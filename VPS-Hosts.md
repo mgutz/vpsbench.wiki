@@ -199,6 +199,18 @@ Bzip 25MB: 11.23s
 ```
 
 ### [BuyVM](http://buyvm.net/)
+_09/14/2019 - SLICE 512 / NY E3-KVM 512MB - New York, NY - Ubuntu 18.04.3 64bit - [SinSiXX](https://github.com/sinsixx)_
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1241 v3 @ 3.50GHz
+Number of cores: 1
+CPU frequency:  3499.980 MHz
+Total amount of RAM: 481 MB
+Total amount of swap:  MB
+System uptime:   11 min,
+I/O speed:  391 MB/s
+Bzip 25MB: 4.12s
+Download 100MB file: 17.0MB/s
+```
 _08/24/2019 - SLICE 512 / LV E3-KVM 512MB - Las Vegas, NV - Ubuntu 18.04.2 64bit - [SinSiXX](https://github.com/sinsixx)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E3-1270 v3 @ 3.50GHz
