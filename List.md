@@ -43,6 +43,7 @@
 * [Time4VPS.eu](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#time4vpseu)
 * [TragicServers](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#tragicservers)
 * [TransIP BladeVPS](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#transip-bladevps)
+* [Veesp](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#veesp)
 * [Virtual Machine Solutions](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#virtual-machine-solutions)
 * [VPSCheap](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#vpscheap)
 * [VPSRoom](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#vpsroom)
