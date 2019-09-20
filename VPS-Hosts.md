@@ -1370,6 +1370,21 @@ Bzip 25MB: 4.68s
 Download 100MB file: 93.0MB/s
 ```
 
+### [Veesp](https://veesp.com/)
+
+_09/20/2019 - HDD Sandbox VPS - St Petersburg, Russia - Debian Buster 10 64 bit - [SinSiXX](https://github.com/sinsixx)_
+```
+CPU model:  QEMU Virtual CPU version (cpu64-rhel6)
+Number of cores: 1
+CPU frequency:  2666.760 MHz
+Total amount of RAM: 483 MB
+Total amount of swap:  MB
+System uptime:   8 min,
+I/O speed:  154 MB/s
+Bzip 25MB: 6.65s
+Download 100MB file: 22.3MB/s
+```
+
 ### [Virtual Machine Solutions](https://virmach.com/manage/cart.php?gid=1)
 
 _19/09/2016 - Budget+ - Frankfurt, Germany - Ubuntu 14.04 x86 - [Baton34](https://github.com/Baton34)_
