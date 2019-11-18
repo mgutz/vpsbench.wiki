@@ -948,6 +948,21 @@ Bzip 25MB: 14.13s
 Download 100MB file: 112MB/s
 ```
 
+### [OnetSolutions](https://onetsolutions.net)
+
+_11/18/2019 - LC-2 - France - Ubuntu 18.04 - Baton34_
+```
+CPU model:  Common KVM processor
+Number of cores: 1
+CPU frequency:  2933.436 MHz
+Total amount of RAM: 1944 MB
+Total amount of swap:  MB
+System uptime:   1:15,
+I/O speed:  110 MB/s
+Bzip 25MB: 12.73s
+Download 100MB file: 14,3MB/s
+```
+
 ### [OVH](https://www.ovh.com/)
 
 _09/12/2019 - KS-11 - Beauharnois, Canada - Ubuntu 16.04 Server - [SinSiXX](https://github.com/sinsixx)_
