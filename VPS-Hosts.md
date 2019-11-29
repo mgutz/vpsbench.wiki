@@ -323,6 +323,19 @@ Download 100MB file: 47.5MB/s
 
 ### [CONTABO](https://contabo.com)
 
+_11/29/2019 - VPS S - Munich, Germany - Debian 9 - @geonanorch_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2630 v4 @ 2.20GHz
+Number of cores: 4
+CPU frequency:  2199.998 MHz
+Total amount of RAM: 7987 MB
+Total amount of swap:  MB
+System uptime:   5:56,
+I/O speed:  170 MB/s
+Bzip 25MB: 8.37s
+Download 100MB file: 23.1MB/s
+```
+
 _04/09/2018 - VPS M - Munich, Germany - Debian 9 - @geonanorch_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz
