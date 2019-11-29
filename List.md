@@ -39,6 +39,7 @@
 * [Scaleway](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#scaleway)
 * [ServerCheap.net](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#servercheapnet)
 * [SolvedByData](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#solvedbydata)
+* [SpryServers](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#spryservers)
 * [SSDnodes](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#ssdnodes)
 * [Time4VPS.eu](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#time4vpseu)
 * [TragicServers](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#tragicservers)
