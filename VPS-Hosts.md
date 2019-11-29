@@ -198,7 +198,8 @@ I/O speed:  336 MB/s
 Bzip 25MB: 11.23s
 ```
 
-### [BuyVM](http://buyvm.net/)
+### [BuyVM](https://buyvm.net)
+
 _10/06/2019 - SLICE 1024/NY E3-KVM 1GB - New York, NY - Debian 10 64bit - [SinSiXX](https://github.com/sinsixx)_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E3-1241 v3 @ 3.50GHz
@@ -1311,6 +1312,21 @@ System uptime:   6:36,
 I/O speed:  245 MB/s
 Bzip 25MB: 5.65s
 Download 100MB file: 73.5MB/s
+```
+
+### [SpryServers](https://www.spryservers.net)
+
+_11/29/2019 - SSD KVM Nano - Dallas, TX - Ubuntu 18.04 Server 64-bit - [SinSiXX](https://github.com/sinsixx)_
+```
+CPU model: Intel(R) Xeon(R) CPU E5-2680 0 @ 2.70GHz
+Number of cores: 1
+CPU frequency:  2693.508 MHz
+Total amount of RAM: 481 MB
+Total amount of swap:  MB
+System uptime:   34 min,
+I/O speed:  505 MB/s
+Bzip 25MB: 5.02s
+Download 100MB file: 11.7MB/s
 ```
 
 ### [SSDnodes](https://www.ssdnodes.com/)
