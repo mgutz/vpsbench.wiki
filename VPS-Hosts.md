@@ -1,6 +1,6 @@
 ## CONVENTIONS ##
 (conventions added April 2018)
-* providers sorted alphabetically (TODO!)
+* providers sorted alphabetically
 * for each provider, most recent benchmark on top
 * US date format as per script: MM/DD/YYYY
 
@@ -321,9 +321,22 @@ Bzip 25MB: 1.18s
 Download 100MB file: 47.5MB/s
 ```
 
-### [CONTABO](https://contabo.com)
+### [CONTABO](https://contabo.com/?show=vps)
 
-_11/29/2019 - VPS S - Munich, Germany - Debian 9 - @geonanorch_
+_11/29/2019 - VPS M SSD - Munich, Germany - Debian 9 - @geonanorch_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2630 v4 @ 2.20GHz
+Number of cores: 4
+CPU frequency:  2199.998 MHz
+Total amount of RAM: 12019 MB
+Total amount of swap:  MB
+System uptime:   177 days, 3:49,
+I/O speed:  153 MB/s
+Bzip 25MB: 8.97s
+Download 100MB file: 11.9MB/s
+```
+
+_11/29/2019 - VPS S SSD - Munich, Germany - Debian 9 - @geonanorch_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2630 v4 @ 2.20GHz
 Number of cores: 4
@@ -348,6 +361,7 @@ I/O speed:  88.9 MB/s
 Bzip 25MB: 5.90s
 Download 100MB file: 11.9MB/s
 ```
+
 _01/07/2018 - VPS M SSD - Germany - Ubuntu 16.04 LTS - AUTHOR_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz
@@ -360,6 +374,7 @@ I/O speed:  87.2 MB/s
 Bzip 25MB: 8.37s
 Download 100MB file: 11.6MB/s
 ```
+
 _01/17/2016 - VPS M SSD - Nuremberg, Germany - Debian 8 - oriste_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz
