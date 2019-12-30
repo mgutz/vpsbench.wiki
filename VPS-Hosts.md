@@ -1239,6 +1239,19 @@ Bzip 25MB: 5.82s
 
 ### [Scaleway](https://www.scaleway.com/)
 
+_12/30/2019 - DEV1-S - Amsterdam, Netherlands (AMS1) - Ubuntu 16.04.6 LTS - @Xeyame
+```
+CPU model:  AMD EPYC 7281 16-Core Processor
+Number of cores: 2
+CPU frequency:  2096.060 MHz
+Total amount of RAM: 1996 MB
+Total amount of swap:  MB
+System uptime:   4 min,
+I/O speed:  280 MB/s
+Bzip 25MB: 7.47s
+Download 100MB file: 99.1MB/s
+```
+
 _04/09/2018 - VC1S - Paris, France - Debian 9 (Strech) - @geonanorch_
 ```
 CPU model:  Intel(R) Atom(TM) CPU C3955 @ 2.10GHz
