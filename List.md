@@ -21,6 +21,7 @@
 * [HiFormance](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#hiformance)
 * [Host1Plus](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#host1plus)
 * [Hosthatch](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#hosthatch)
+* [HostMaxim](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#HostMaxim)
 * [HostUS](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#hostus)
 * [Linode](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#linode)
 * [Localhost](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#localhost)
