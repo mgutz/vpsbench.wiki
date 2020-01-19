@@ -750,6 +750,21 @@ Bzip 25MB: 6.51s
 Download 100MB file: 25.3MB/s
 ```
 
+### [HostMaxim](https://hostmaxim.com)
+
+_01/19/2020 - VPS512 - HostMaxim - CentOS 8 x86_64 - [SinSiXX](https://github.com/sinsixx)_
+```
+CPU model:  QEMU Virtual CPU version 2.5+
+Number of cores: 1
+CPU frequency:  2000.000 MHz
+Total amount of RAM: 477 MB
+Total amount of swap:  MB
+System uptime:   2 days, 7:37,
+I/O speed:  277 MB/s
+Bzip 25MB: 6.51s
+Download 100MB file: 75.5MB/s
+```
+
 ### [HostUS](https://www.hostus.us/)
 
 _04/01/2016 - VMPLAN - DATACENTER - OS - AUTHOR_
