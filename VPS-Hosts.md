@@ -1340,21 +1340,6 @@ Bzip 25MB: 6.04s
 Download 100MB file:
 ```
 
-### [SolvedByData](https://www.solvedbydata.com)
-
-_08/23/2019 - 3GB SSD VPS - Los Angeles, CA - Ubuntu 16.04 64bit - [SinSiXX](https://github.com/sinsixx)_
-```
-CPU model:  Intel(R) Xeon(R) CPU E3-1240 v3 @ 3.40GHz
-Number of cores: 2
-CPU frequency:  3392.338 MHz
-Total amount of RAM: 3072 MB
-Total amount of swap:  MB
-System uptime:   6:36,
-I/O speed:  245 MB/s
-Bzip 25MB: 5.65s
-Download 100MB file: 73.5MB/s
-```
-
 ### [SpryServers](https://www.spryservers.net)
 
 _11/29/2019 - SSD KVM Nano - Dallas, TX - Ubuntu 18.04 Server 64-bit - [SinSiXX](https://github.com/sinsixx)_
