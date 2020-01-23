@@ -39,6 +39,7 @@
 * [RamNode](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#ramnode)
 * [Scaleway](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#scaleway)
 * [ServerCheap.net](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#servercheapnet)
+* [Sinholic](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#sinholic)
 * [Spry Servers](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#spry-servers)
 * [SSDnodes](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#ssdnodes)
 * [Time4VPS.eu](https://github.com/mgutz/vpsbench/wiki/VPS-Hosts#time4vpseu)
