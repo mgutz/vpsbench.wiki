@@ -156,6 +156,18 @@ Download 100MB file: 20.7MB/s
 
 ### [BinaryLane](https://www.binarylane.com.au/)
 
+_01/23/2020 - 1 VCPU, 1GB RAM, 20GB SSD, 1TB data - Sydney, Australia - Ubuntu 18.04 LTS (64bit) - [SinSiXX](https://github.com/sinsixx)_
+```
+CPU model:  Intel KVM Processor v2.2
+Number of cores: 1
+CPU frequency:  2199.996 MHz
+Total amount of RAM: 985 MB
+Total amount of swap:  MB
+System uptime:   22 min,
+I/O speed:  707 MB/s
+Bzip 25MB: 5.38s
+Download 100MB file: 45.4MB/s
+```
 _01/25/2016 - BinaryLane - Sydney, Australia - Ubuntu 14.4 LTS - bbabich_
 ```
 CPU model:  Common KVM processor
