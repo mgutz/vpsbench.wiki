@@ -1367,6 +1367,21 @@ Bzip 25MB: 6.04s
 Download 100MB file:
 ```
 
+### [Sinholic](https://sinholic.com/)
+
+_09/14/2019 - VPS 4cpu-8gb-160ssd - Atlanta, GA - Ubuntu 18.04 64bit_
+```
+CPU model:  Virtual CPU 82d9ed4018dd
+Number of cores: 4
+CPU frequency:  2600.000 MHz
+Total amount of RAM: 7976 MB
+Total amount of swap:  MB
+System uptime:   20 min,
+I/O speed:  47.6 MB/s
+Bzip 25MB: 4.45s
+Download 100MB file: 35.0MB/s
+```
+
 ### [Spry Servers](https://www.spryservers.net)
 
 _11/29/2019 - SSD KVM Nano - Dallas, TX - Ubuntu 18.04 Server 64-bit - [SinSiXX](https://github.com/sinsixx)_
@@ -1540,20 +1555,8 @@ Bzip 25MB: 18.38s
 Download 100MB file: 891KB/s
 ```
 
-### [Vultr](https://www.vultr.com/pricing/)
+### [Vultr](https://www.vultr.com/)
 
-_09/14/2019 - Cloud Compute 160 GB SSD - Atlanta, GA - Ubuntu 18.04 64bit - [SinSiXX](https://github.com/sinsixx)_
-```
-CPU model:  Virtual CPU 82d9ed4018dd
-Number of cores: 4
-CPU frequency:  2600.000 MHz
-Total amount of RAM: 7976 MB
-Total amount of swap:  MB
-System uptime:   5 min,
-I/O speed:  47.6 MB/s
-Bzip 25MB: 4.45s
-Download 100MB file: 35.0MB/s
-```
 _08/24/2019 - High Frequency 32 GB NVMe - Miami, FL - Ubuntu 18.04 64bit - [SinSiXX](https://github.com/sinsixx)_
 ```
 CPU model:  Virtual CPU 6db7dc0e7704
