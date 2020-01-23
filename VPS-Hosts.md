@@ -1367,7 +1367,7 @@ Bzip 25MB: 6.04s
 Download 100MB file:
 ```
 
-### [SpryServers](https://www.spryservers.net)
+### [Spry Servers](https://www.spryservers.net)
 
 _11/29/2019 - SSD KVM Nano - Dallas, TX - Ubuntu 18.04 Server 64-bit - [SinSiXX](https://github.com/sinsixx)_
 ```
@@ -1464,6 +1464,20 @@ System uptime:   5:32,
 I/O speed:  585 MB/s
 Bzip 25MB: 4.68s
 Download 100MB file: 93.0MB/s
+```
+
+### [UpCloud](https://upcloud.com/)
+_01/23/2020 - 1cpu-1gb - US-CHI1 - Ubuntu Server 18.04 LTS (64bit) - [SinSiXX](https://github.com/sinsixx)_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2687W v3 @ 3.10GHz
+Number of cores: 1
+CPU frequency:  3099.996 MHz
+Total amount of RAM: 985 MB
+Total amount of swap:  MB
+System uptime:   16 min,
+I/O speed:  413 MB/s
+Bzip 25MB: 6.67s
+Download 100MB file: 94.3MB/s
 ```
 
 ### [Veesp](https://veesp.com/)
