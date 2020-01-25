@@ -764,7 +764,7 @@ Download 100MB file: 25.3MB/s
 
 ### [HostMaxim](https://hostmaxim.com)
 
-_01/19/2020 - VPS512 - HostMaxim - CentOS 8.1.1911 x86_64 - [SinSiXX](https://github.com/sinsixx)_
+_01/19/2020 - VPS512 - Tampa, FL - HostMaxim - CentOS 8.1.1911 x86_64 - [SinSiXX](https://github.com/sinsixx)_
 ```
 CPU model:  QEMU Virtual CPU version 2.5+
 Number of cores: 1
@@ -776,7 +776,7 @@ I/O speed:  277 MB/s
 Bzip 25MB: 6.51s
 Download 100MB file: 75.5MB/s
 ```
-_01/25/2020 - VPS512 [Node Hardware Replaced, CPU Upgraded] - HostMaxim - CentOS 7.7.1908 x86_64 - [SinSiXX](https://github.com/sinsixx)_
+_01/25/2020 - VPS512 (Node Hardware Replaced, CPU Upgraded) - Tampa, FL - HostMaxim - CentOS 7.7.1908 x86_64 - [SinSiXX](https://github.com/sinsixx)_
 ```
 CPU model:  QEMU Virtual CPU version 2.5+
 Number of cores: 1
