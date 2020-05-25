@@ -576,6 +576,21 @@ Bzip 25MB: 3.27s
 Download 100MB file: 9.51MB/s
 ```
 
+### [Eternalhost](https://eternalhost.net)
+
+_05/20/2020 - 4 Cores, 4Gb RAM, NVMe - ETERNALHOST - Ubuntu 18.04 LTS - d_A_y_
+```
+CPU model:  QEMU Virtual CPU version 2.5+
+Number of cores: 4
+CPU frequency:  2799.998 MHz
+Total amount of RAM: 3944 MB
+Total amount of swap:  MB
+System uptime:   1:22,
+I/O speed:  185 MB/s
+Bzip 25MB: 7.79s
+Download 100MB file: 10.3MB/s
+```
+
 ### [Fuga.io](https://fuga.io)
 
 _01/24/2017 - OpenStack c1.medium - Amsterdam - Ubuntu 16.04.1 LTS - [gawin](https://github.com/gawin)_
@@ -1507,6 +1522,21 @@ Bzip 25MB: 6.67s
 Download 100MB file: 94.3MB/s
 ```
 
+### [VDSina](https://vdsina.ru/)
+
+_05/21/2020 - 2 Cores, 2GB RAM, 40Gb NVMe - Москва DataPro - Ubuntu 20.04 LTS - d_A_y_
+```
+CPU model:  Common KVM processor
+Number of cores: 2
+CPU frequency:  3312.000 MHz
+Total amount of RAM: 1987 MB
+Total amount of swap:  MB
+System uptime:   8:23,
+I/O speed:  994 MB/s
+Bzip 25MB: 2.59s
+Download 100MB file: 8.80MB/s
+```
+
 ### [Veesp](https://veesp.com/)
 
 _09/20/2019 - HDD Sandbox VPS - St Petersburg, Russia - Debian Buster 10 64 bit - [SinSiXX](https://github.com/sinsixx)_
@@ -1713,6 +1743,19 @@ I/O speed :  1.3 GB/s
 
 
 ### Localhost
+
+_04/24/2020 - Bare-metal desktop, Samsung SSD 960 EVO - KRS-IX - Ubuntu 18.04 LTS x64 - d_A_y_
+```
+CPU model:  Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz
+Number of cores: 4
+CPU frequency:  2790.625 MHz
+Total amount of RAM: 3620 MB
+Total amount of swap:  MB
+System uptime:   5 days, 21:39,
+I/O speed:  898 MB/s
+Bzip 25MB: 3.21s
+Download 100MB file: 6,55MB/s
+```
 
 _03/01/2013 - Samsung ARM Chromebook - LXDE (Crouton) - mgutz_
 ```
