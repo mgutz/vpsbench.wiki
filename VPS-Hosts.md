@@ -1409,6 +1409,21 @@ Bzip 25MB: 4.45s
 Download 100MB file: 35.0MB/s
 ```
 
+### [SharkServers](https://www.sharkserve.rs)
+
+_11/29/2019 - VPS 3 - Germany - CentOS 7.7 64-bit
+```
+CPU model:  Intel(R) Xeon(R) CPU E3-1275 v5 @ 3.60GHz
+Number of cores: 8
+CPU frequency:  1386.914 MHz
+Total amount of RAM: 64040 MB
+Total amount of swap:  MB
+System uptime:   1 day, 3:46,
+I/O speed:  1.1 GB/s
+Bzip 25MB: 2.71s
+Download 100MB file: 99.2MB/s
+```
+
 ### [Spry Servers](https://www.spryservers.net)
 
 _11/29/2019 - SSD KVM Nano - Dallas, TX - Ubuntu 18.04 Server 64-bit - [SinSiXX](https://github.com/sinsixx)_
