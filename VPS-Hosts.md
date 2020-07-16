@@ -1411,7 +1411,7 @@ Download 100MB file: 35.0MB/s
 
 ### [SharkServers](https://www.sharkserve.rs)
 
-_11/29/2019 - VPS 3 - Germany - CentOS 7.7 64-bit
+_07/16/2020 - VPS 3 - Germany - CentOS 7.7 64-bit
 ```
 CPU model:  Intel(R) Xeon(R) CPU E3-1275 v5 @ 3.60GHz
 Number of cores: 8
