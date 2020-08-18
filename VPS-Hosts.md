@@ -635,6 +635,18 @@ Download 100MB file: 14.6MB/s
 
 ### [Hetzner](https://www.hetzner.de/)
 
+_08/18/2020 - CPX11 - Nuremberg nbg1-dc3- Debian 10.5 - geonanorch_
+```
+CPU model:  AMD EPYC Processor (with IBPB)
+Number of cores: 2
+CPU frequency:  2495.310 MHz
+Total amount of RAM: 1947 MB
+Total amount of swap:  MB
+System uptime:   10 min,
+I/O speed:  391-1100 MB/s
+Bzip 25MB: 4.26-6.30s
+Download 100MB file: 79.7-99.2MB/s
+```
 _02/05/2018 - CX11 - DC3 Nuremberg - Debian 9.3 - glogiotatidis_
 ```
 CPU model:  Intel Xeon Processor (Skylake, IBRS)
