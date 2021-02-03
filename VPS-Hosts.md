@@ -1203,6 +1203,21 @@ Bzip 25MB: 5.73s
 Download 100MB file: 8.29MB/s
 ```
 
+### [RackNerd](https://racknerd.com/)
+
+_02/03/2021 - Black Friday 512MB KVM VPS - Atlanta, GA - Ubuntu 18.04 64Bit - [SinSiXX](https://github.com/sinsixx)_
+```
+CPU model:  Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
+Number of cores: 1
+CPU frequency:  2799.998 MHz
+Total amount of RAM: 481 MB
+Total amount of swap:  MB
+System uptime:   2:40,
+I/O speed:  578 MB/s
+Bzip 25MB: 6.00s
+Download 100MB file: 70.2MB/s
+```
+
 ### [Rackspace Cloud](http://www.rackspace.com/)
 
 _02/03/2013 - 256MB old gen - Arch Linux 64-bit - nponeccop_
@@ -1404,21 +1419,6 @@ System uptime:   5 days, 22:54,
 I/O speed:  195 MB/s
 Bzip 25MB: 6.04s
 Download 100MB file:
-```
-
-### [Sinholic](https://sinholic.com/)
-
-_09/14/2019 - VPS 4cpu-8gb-160ssd - Atlanta, GA - Ubuntu 18.04 64bit_
-```
-CPU model:  Virtual CPU 82d9ed4018dd
-Number of cores: 4
-CPU frequency:  2600.000 MHz
-Total amount of RAM: 7976 MB
-Total amount of swap:  MB
-System uptime:   20 min,
-I/O speed:  47.6 MB/s
-Bzip 25MB: 4.45s
-Download 100MB file: 35.0MB/s
 ```
 
 ### [SharkServers](https://www.sharkserve.rs)
