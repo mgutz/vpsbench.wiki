@@ -335,6 +335,19 @@ Download 100MB file: 47.5MB/s
 
 ### [CONTABO](https://contabo.com/?show=vps)
 
+_10/05/2021 - VPS S SSD - Nuremberg, Germany - Debian 11 - @geonanorch_
+```
+CPU model:  AMD EPYC 7282 16-Core Processor
+Number of cores: 4
+CPU frequency:  2794.554 MHz
+Total amount of RAM: 7956 MB
+Total amount of swap:  MB
+System uptime:   1:19,
+I/O speed:  175 MB/s
+Bzip 25MB: 4.63s
+Download 100MB file: 23.4MB/s
+```
+
 _11/29/2019 - VPS M SSD - Munich, Germany - Debian 9 - @geonanorch_
 ```
 CPU model:  Intel(R) Xeon(R) CPU E5-2630 v4 @ 2.20GHz
